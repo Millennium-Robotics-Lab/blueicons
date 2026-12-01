@@ -1,0 +1,18 @@
+.ba-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  mask: var(--ba-icon) center / contain no-repeat;
+}
+
+.ba-quick-formation { --ba-icon: url("./icons/quick-formation.svg"); }
+.ba-starting-skill { --ba-icon: url("./icons/starting-skill.svg"); }
+.ba-unit-info { --ba-icon: url("./icons/unit-info.svg"); }
+.ba-formation-presets { --ba-icon: url("./icons/formation-presets.svg"); }
+.ba-edit { --ba-icon: url("./icons/edit.svg"); }
+.ba-gifts { --ba-icon: url("./icons/gifts.svg"); }
+.ba-furniture { --ba-icon: url("./icons/furniture.svg"); }
+.ba-cafe-presets { --ba-icon: url("./icons/cafe-presets.svg"); }
+.ba-store-all { --ba-icon: url("./icons/store-all.svg"); }

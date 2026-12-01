@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Archive icon library</title>
+<link rel="stylesheet" href="library.css">
+<header><div class="mast"><span class="mark" aria-hidden="true">✧</span> Blue Archive <span class="sub"> / Asset library</span></div><a href="README.md">Source notes ↗</a></header>
+<main>
+<h1>Icon library</h1>
+<form id="filters" role="search">
+<label>Collection<select id="collection"></select></label>
+<label>Find an icon<input type="search" id="query" placeholder="Search names, screens, and source files" autocomplete="off"></label>
+</form>
+<div class="bar"><output id="count" aria-live="polite"></output><label class="tone"><input type="checkbox" id="light"> Light tiles</label></div>
+<section id="grid" aria-label="Icon results"></section>
+<nav aria-label="Result pages"><button id="previous">Previous</button><span id="page"></span><button id="next">Next</button></nav>
+</main>
+<dialog id="details"><button class="close" aria-label="Close" autofocus>×</button><div class="sample"><img id="sample" alt=""></div><h2 id="name"></h2><p id="meta"></p><div class="actions"><a id="download" download>Save image</a><a id="vector" download>Save SVG</a></div><section id="sheet-tools" hidden><p>Click the sheet to set the top-left corner, or enter its coordinates. Set the crop size in source pixels.</p><div class="sheet-scroll"><img id="sheet-picker" alt="Full-size source sheet"></div><div class="coords"><label>X<input type="number" id="cx" min="0" value="0"></label><label>Y<input type="number" id="cy" min="0" value="0"></label><label>Width<input type="number" id="cw" min="1" value="64"></label><label>Height<input type="number" id="ch" min="1" value="64"></label></div><div id="crop-preview"><span></span></div></section><label>HTML<input id="snippet" readonly></label><details><summary>Source files</summary><ul id="origins"></ul></details></dialog>
+<script src="catalog.js"></script><script src="library.js"></script>
+</html>

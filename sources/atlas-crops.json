@@ -1,0 +1,13656 @@
+[
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2261,
+   2,
+   59,
+   51
+  ],
+  "omit": [],
+  "name": "voice-message"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2430,
+   3,
+   51,
+   51
+  ],
+  "omit": [],
+  "name": "pushpin-gold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2626,
+   3,
+   38,
+   38
+  ],
+  "omit": [],
+  "name": "clock-flat"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2666,
+   3,
+   37,
+   38
+  ],
+  "omit": [],
+  "name": "pushpin"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2324,
+   6,
+   47,
+   36
+  ],
+  "omit": [],
+  "name": "check-glow-green"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1528,
+   11,
+   91,
+   98
+  ],
+  "omit": [],
+  "name": "megaphone"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   267,
+   23,
+   187,
+   144
+  ],
+  "omit": [],
+  "name": "notebook-notes"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2534,
+   24,
+   29,
+   51
+  ],
+  "omit": [
+   [
+    2555,
+    47,
+    23,
+    25
+   ]
+  ],
+  "name": "pawn"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1626,
+   26,
+   168,
+   82
+  ],
+  "omit": [],
+  "name": "speech-wide"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2483,
+   27,
+   49,
+   48
+  ],
+  "omit": [],
+  "name": "plus-slanted"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   832,
+   28,
+   167,
+   150
+  ],
+  "omit": [],
+  "name": "speech-rounded"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1004,
+   31,
+   176,
+   151
+  ],
+  "omit": [],
+  "name": "documents"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2585,
+   43,
+   38,
+   39
+  ],
+  "omit": [],
+  "name": "clock-pink"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2555,
+   47,
+   23,
+   25
+  ],
+  "omit": [
+   [
+    2534,
+    24,
+    29,
+    51
+   ]
+  ],
+  "name": "plus-bold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2259,
+   58,
+   57,
+   57
+  ],
+  "omit": [],
+  "name": "prohibited"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2536,
+   78,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "undo-dark"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2584,
+   85,
+   43,
+   42
+  ],
+  "omit": [],
+  "name": "star-gold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   642,
+   106,
+   16,
+   17
+  ],
+  "omit": [],
+  "name": "close-small"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1389,
+   108,
+   101,
+   129
+  ],
+  "omit": [],
+  "name": "rabbit"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1499,
+   113,
+   124,
+   117
+  ],
+  "omit": [],
+  "name": "checklist-pencil"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1625,
+   113,
+   123,
+   115
+  ],
+  "omit": [],
+  "name": "kiosk"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2535,
+   119,
+   47,
+   50
+  ],
+  "omit": [],
+  "name": "enemy"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2261,
+   124,
+   44,
+   51
+  ],
+  "omit": [],
+  "name": "person"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2584,
+   129,
+   44,
+   41
+  ],
+  "omit": [],
+  "name": "affection"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1361,
+   135,
+   16,
+   25
+  ],
+  "omit": [],
+  "name": "play-small"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1903,
+   153,
+   42,
+   35
+  ],
+  "omit": [],
+  "name": "calendar-day"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2580,
+   171,
+   42,
+   51
+  ],
+  "omit": [],
+  "name": "share"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2426,
+   184,
+   54,
+   46
+  ],
+  "omit": [],
+  "name": "triangle-orange"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   266,
+   191,
+   187,
+   144
+  ],
+  "omit": [],
+  "name": "notebook-sprout"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2054,
+   190,
+   46,
+   40
+  ],
+  "omit": [],
+  "name": "caution-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2583,
+   226,
+   46,
+   44
+  ],
+  "omit": [],
+  "name": "alert-red"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2434,
+   230,
+   38,
+   49
+  ],
+  "omit": [],
+  "name": "document"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1501,
+   232,
+   123,
+   123
+  ],
+  "omit": [],
+  "name": "tablet-stylus"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1628,
+   234,
+   106,
+   131
+  ],
+  "omit": [],
+  "name": "clipboard-grid"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2380,
+   243,
+   38,
+   33
+  ],
+  "omit": [
+   [
+    2370,
+    228,
+    25,
+    21
+   ],
+   [
+    2377,
+    255,
+    4,
+    5
+   ]
+  ],
+  "name": "bullets"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1286,
+   269,
+   37,
+   32
+  ],
+  "omit": [],
+  "name": "arrow-down-left"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2267,
+   271,
+   49,
+   65
+  ],
+  "omit": [],
+  "name": "arrow-down-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2585,
+   281,
+   36,
+   48
+  ],
+  "omit": [],
+  "name": "lock"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2624,
+   287,
+   40,
+   45
+  ],
+  "omit": [],
+  "name": "stopwatch"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1245,
+   304,
+   37,
+   32
+  ],
+  "omit": [],
+  "name": "arrow-up-right"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2528,
+   314,
+   55,
+   43
+  ],
+  "omit": [
+   [
+    2582,
+    334,
+    47,
+    44
+   ]
+  ],
+  "name": "profile-cards-pink"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2487,
+   329,
+   39,
+   28
+  ],
+  "omit": [],
+  "name": "caret-down-cyan"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2381,
+   349,
+   33,
+   30
+  ],
+  "omit": [],
+  "name": "link"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2388,
+   382,
+   36,
+   51
+  ],
+  "omit": [
+   [
+    2417,
+    398,
+    11,
+    11
+   ]
+  ],
+  "name": "unpack"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2437,
+   383,
+   40,
+   28
+  ],
+  "omit": [
+   [
+    2472,
+    383,
+    12,
+    15
+   ]
+  ],
+  "name": "handshake"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   513,
+   406,
+   179,
+   176
+  ],
+  "omit": [],
+  "name": "speech-square"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   741,
+   408,
+   43,
+   37
+  ],
+  "omit": [],
+  "name": "trend-up"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2321,
+   408,
+   54,
+   62
+  ],
+  "omit": [],
+  "name": "book-dark"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   787,
+   425,
+   46,
+   56
+  ],
+  "omit": [
+   [
+    796,
+    423,
+    28,
+    8
+   ]
+  ],
+  "reference": "unit-info",
+  "name": "checklist"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2491,
+   431,
+   39,
+   46
+  ],
+  "omit": [
+   [
+    2528,
+    435,
+    17,
+    21
+   ],
+   [
+    2527,
+    464,
+    12,
+    13
+   ]
+  ],
+  "name": "sparkle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2377,
+   438,
+   32,
+   61
+  ],
+  "omit": [],
+  "name": "chevron-right-thin"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2092,
+   465,
+   68,
+   59
+  ],
+  "omit": [],
+  "name": "discount"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2256,
+   472,
+   67,
+   64
+  ],
+  "omit": [],
+  "name": "star-amber"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2325,
+   473,
+   50,
+   26
+  ],
+  "omit": [],
+  "name": "halo-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1570,
+   492,
+   55,
+   38
+  ],
+  "omit": [],
+  "name": "squad-leader"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   223,
+   509,
+   32,
+   38
+  ],
+  "omit": [],
+  "name": "bookmark-book"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2093,
+   524,
+   65,
+   73
+  ],
+  "omit": [],
+  "name": "alert-diamond"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1569,
+   531,
+   127,
+   94
+  ],
+  "omit": [],
+  "name": "profile-settings"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1697,
+   532,
+   50,
+   51
+  ],
+  "omit": [
+   [
+    1734,
+    532,
+    50,
+    51
+   ]
+  ],
+  "name": "chevron-right-bold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2230,
+   538,
+   65,
+   64
+  ],
+  "omit": [],
+  "name": "check-lime"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2298,
+   538,
+   24,
+   20
+  ],
+  "omit": [],
+  "name": "heart-flat"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2172,
+   544,
+   45,
+   43
+  ],
+  "omit": [],
+  "name": "heal"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   481,
+   549,
+   28,
+   34
+  ],
+  "omit": [],
+  "name": "student-halo"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2448,
+   552,
+   39,
+   34
+  ],
+  "omit": [
+   [
+    2455,
+    543,
+    23,
+    11
+   ]
+  ],
+  "name": "pistol-sparkle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2302,
+   560,
+   61,
+   61
+  ],
+  "omit": [],
+  "name": "face-smile"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   948,
+   585,
+   41,
+   36
+  ],
+  "omit": [],
+  "name": "rewind"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2107,
+   603,
+   41,
+   65
+  ],
+  "omit": [],
+  "name": "energy"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2180,
+   617,
+   35,
+   42
+  ],
+  "omit": [],
+  "name": "shield-half"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1528,
+   626,
+   98,
+   113
+  ],
+  "omit": [],
+  "name": "shopping-bag"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1065,
+   634,
+   128,
+   129
+  ],
+  "omit": [],
+  "name": "speech-oval"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2002,
+   636,
+   86,
+   87
+  ],
+  "omit": [],
+  "name": "enemy-bubble"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2306,
+   641,
+   61,
+   61
+  ],
+  "omit": [],
+  "name": "face-heart-eyes"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1199,
+   644,
+   145,
+   114
+  ],
+  "omit": [],
+  "name": "chat-notification"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2401,
+   650,
+   31,
+   50
+  ],
+  "omit": [
+   [
+    2372,
+    657,
+    31,
+    47
+   ]
+  ],
+  "name": "undo-circle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2372,
+   657,
+   31,
+   47
+  ],
+  "omit": [
+   [
+    2401,
+    650,
+    31,
+    50
+   ]
+  ],
+  "name": "turn-right"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1782,
+   665,
+   60,
+   37
+  ],
+  "omit": [],
+  "name": "chevron-up"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2091,
+   673,
+   79,
+   83
+  ],
+  "omit": [],
+  "reference": "gifts",
+  "name": "gifts"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2180,
+   700,
+   53,
+   44
+  ],
+  "omit": [],
+  "name": "gears"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2245,
+   705,
+   61,
+   61
+  ],
+  "omit": [],
+  "name": "face-happy"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1348,
+   711,
+   94,
+   93
+  ],
+  "omit": [
+   [
+    1435,
+    759,
+    61,
+    60
+   ]
+  ],
+  "name": "gear-silver"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   740,
+   716,
+   156,
+   154
+  ],
+  "omit": [],
+  "name": "door-return"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1937,
+   730,
+   84,
+   84
+  ],
+  "omit": [],
+  "name": "info-outline"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1435,
+   759,
+   61,
+   60
+  ],
+  "omit": [
+   [
+    1348,
+    711,
+    94,
+    93
+   ]
+  ],
+  "name": "gear-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2027,
+   758,
+   81,
+   79
+  ],
+  "omit": [],
+  "name": "check-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2110,
+   758,
+   85,
+   75
+  ],
+  "omit": [],
+  "reference": "store-all",
+  "name": "store-all"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2199,
+   772,
+   32,
+   42
+  ],
+  "omit": [
+   [
+    2226,
+    793,
+    32,
+    41
+   ]
+  ],
+  "name": "arrow-up-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2267,
+   775,
+   61,
+   61
+  ],
+  "omit": [],
+  "name": "face-laugh"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2333,
+   776,
+   54,
+   45
+  ],
+  "omit": [],
+  "name": "warning"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2226,
+   793,
+   32,
+   41
+  ],
+  "omit": [
+   [
+    2199,
+    772,
+    32,
+    42
+   ]
+  ],
+  "name": "arrow-down-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1796,
+   806,
+   80,
+   77
+  ],
+  "omit": [
+   [
+    1813,
+    791,
+    46,
+    20
+   ]
+  ],
+  "name": "profile"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1333,
+   822,
+   124,
+   131
+  ],
+  "omit": [],
+  "name": "books"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2192,
+   839,
+   86,
+   66
+  ],
+  "omit": [],
+  "name": "filter"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1977,
+   840,
+   81,
+   79
+  ],
+  "omit": [],
+  "name": "check-pink"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2120,
+   846,
+   59,
+   60
+  ],
+  "omit": [],
+  "name": "gear"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1742,
+   885,
+   87,
+   95
+  ],
+  "omit": [],
+  "name": "music"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2060,
+   917,
+   80,
+   80
+  ],
+  "omit": [],
+  "name": "close-bold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   898,
+   920,
+   150,
+   154
+  ],
+  "omit": [],
+  "name": "door-person"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1060,
+   920,
+   143,
+   154
+  ],
+  "omit": [],
+  "name": "door-help"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1463,
+   921,
+   101,
+   113
+  ],
+  "omit": [],
+  "name": "blue-journal"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1833,
+   922,
+   90,
+   69
+  ],
+  "omit": [],
+  "name": "check"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   345,
+   927,
+   32,
+   32
+  ],
+  "omit": [],
+  "name": "pushpin-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1397,
+   963,
+   41,
+   42
+  ],
+  "omit": [
+   [
+    1338,
+    989,
+    79,
+    43
+   ]
+  ],
+  "name": "u-turn"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1710,
+   985,
+   93,
+   85
+  ],
+  "omit": [],
+  "reference": "formation-presets",
+  "name": "formation-presets"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2227,
+   987,
+   60,
+   53
+  ],
+  "omit": [],
+  "name": "check-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1338,
+   989,
+   79,
+   43
+  ],
+  "omit": [],
+  "name": "phone-landscape"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2143,
+   989,
+   82,
+   70
+  ],
+  "omit": [],
+  "name": "flower-plus"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1810,
+   1006,
+   84,
+   84
+  ],
+  "omit": [],
+  "name": "info-solid"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2099,
+   1007,
+   36,
+   49
+  ],
+  "omit": [],
+  "name": "unlock"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   345,
+   1039,
+   33,
+   41
+  ],
+  "omit": [],
+  "name": "share-curved"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1452,
+   1038,
+   115,
+   106
+  ],
+  "omit": [],
+  "name": "bag"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1569,
+   1061,
+   108,
+   87
+  ],
+  "omit": [],
+  "name": "folder-download"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1911,
+   1066,
+   62,
+   62
+  ],
+  "omit": [],
+  "name": "triangle-down-outline"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1877,
+   1111,
+   20,
+   28
+  ],
+  "omit": [
+   [
+    1859,
+    1095,
+    27,
+    38
+   ]
+  ],
+  "name": "moon"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1989,
+   1137,
+   60,
+   36
+  ],
+  "omit": [],
+  "name": "id-card"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1949,
+   1140,
+   35,
+   45
+  ],
+  "omit": [],
+  "name": "return-gold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1561,
+   1150,
+   85,
+   79
+  ],
+  "omit": [
+   [
+    1555,
+    1227,
+    49,
+    16
+   ],
+   [
+    1608,
+    1227,
+    45,
+    16
+   ]
+  ],
+  "name": "spade"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1507,
+   1156,
+   44,
+   56
+  ],
+  "omit": [],
+  "name": "caret-left"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1948,
+   1187,
+   85,
+   47
+  ],
+  "omit": [
+   [
+    1963,
+    1206,
+    53,
+    62
+   ]
+  ],
+  "name": "chevron-up-wide"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1231,
+   1195,
+   96,
+   131
+  ],
+  "omit": [],
+  "name": "coffee-mug"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1963,
+   1206,
+   53,
+   62
+  ],
+  "omit": [
+   [
+    1948,
+    1187,
+    85,
+    47
+   ]
+  ],
+  "name": "home"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2035,
+   1223,
+   78,
+   79
+  ],
+  "omit": [],
+  "name": "gear-small"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1854,
+   1224,
+   69,
+   99
+  ],
+  "omit": [],
+  "name": "chevron-left-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1330,
+   1250,
+   120,
+   104
+  ],
+  "omit": [],
+  "name": "photos"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1503,
+   1268,
+   48,
+   48
+  ],
+  "omit": [
+   [
+    1454,
+    1247,
+    91,
+    58
+   ]
+  ],
+  "name": "clock-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1166,
+   1271,
+   62,
+   56
+  ],
+  "omit": [],
+  "name": "face-speak"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1937,
+   1282,
+   62,
+   61
+  ],
+  "omit": [],
+  "name": "triangle-down-gold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1728,
+   1304,
+   86,
+   95
+  ],
+  "omit": [],
+  "name": "megaphone-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1454,
+   1320,
+   85,
+   114
+  ],
+  "omit": [],
+  "name": "phone-profile"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2093,
+   1321,
+   76,
+   75
+  ],
+  "omit": [],
+  "name": "face-distressed"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1165,
+   1332,
+   122,
+   102
+  ],
+  "omit": [],
+  "name": "boss"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1817,
+   1332,
+   71,
+   99
+  ],
+  "omit": [],
+  "name": "chevron-left"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1888,
+   1354,
+   85,
+   84
+  ],
+  "omit": [],
+  "reference": "quick-formation",
+  "name": "unit-marker"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1975,
+   1354,
+   35,
+   29
+  ],
+  "omit": [],
+  "name": "flag"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1562,
+   1369,
+   63,
+   90
+  ],
+  "omit": [],
+  "name": "heart-door"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1404,
+   1378,
+   45,
+   54
+  ],
+  "omit": [],
+  "name": "shield-striped"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2073,
+   1397,
+   76,
+   77
+  ],
+  "omit": [
+   [
+    2148,
+    1443,
+    86,
+    92
+   ]
+  ],
+  "name": "face-sad"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2265,
+   1397,
+   48,
+   62
+  ],
+  "omit": [],
+  "name": "crystal"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1739,
+   1406,
+   59,
+   47
+  ],
+  "omit": [],
+  "name": "profile-tile"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   851,
+   1409,
+   46,
+   46
+  ],
+  "omit": [],
+  "name": "enemy-mask"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2396,
+   1408,
+   65,
+   69
+  ],
+  "omit": [],
+  "name": "clover-bonus"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1646,
+   1415,
+   90,
+   72
+  ],
+  "omit": [],
+  "name": "typing-pink"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2547,
+   1424,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "crosshair"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   979,
+   1433,
+   129,
+   103
+  ],
+  "omit": [],
+  "name": "search-heart"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1408,
+   1436,
+   95,
+   108
+  ],
+  "omit": [],
+  "name": "profile-flag"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1121,
+   1439,
+   88,
+   109
+  ],
+  "omit": [],
+  "name": "shield-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1809,
+   1440,
+   86,
+   86
+  ],
+  "omit": [],
+  "name": "tile-grid"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2148,
+   1443,
+   86,
+   92
+  ],
+  "omit": [
+   [
+    2136,
+    1514,
+    73,
+    75
+   ]
+  ],
+  "name": "flowers-bonus"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   851,
+   1457,
+   45,
+   50
+  ],
+  "omit": [],
+  "name": "books-flat"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2672,
+   1460,
+   66,
+   56
+  ],
+  "omit": [],
+  "name": "heart-pink"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1906,
+   1469,
+   39,
+   45
+  ],
+  "omit": [
+   [
+    1930,
+    1474,
+    39,
+    45
+   ]
+  ],
+  "name": "redo"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1930,
+   1474,
+   39,
+   45
+  ],
+  "omit": [
+   [
+    1906,
+    1469,
+    39,
+    45
+   ]
+  ],
+  "name": "turn-back"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1979,
+   1477,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "face-smile-green"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2057,
+   1477,
+   76,
+   75
+  ],
+  "omit": [],
+  "name": "face-laugh-green"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2315,
+   1480,
+   67,
+   65
+  ],
+  "omit": [],
+  "name": "sparkle-coin"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2383,
+   1480,
+   71,
+   68
+  ],
+  "omit": [
+   [
+    2382,
+    1516,
+    35,
+    32
+   ]
+  ],
+  "name": "tools"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2456,
+   1480,
+   68,
+   68
+  ],
+  "omit": [],
+  "name": "face-smile-outline"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2534,
+   1491,
+   51,
+   47
+  ],
+  "omit": [],
+  "name": "halo-sparkle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2599,
+   1515,
+   56,
+   33
+  ],
+  "omit": [
+   [
+    2629,
+    1509,
+    12,
+    12
+   ]
+  ],
+  "name": "landscape"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1508,
+   1524,
+   98,
+   34
+  ],
+  "omit": [
+   [
+    1550,
+    1514,
+    16,
+    11
+   ]
+  ],
+  "name": "open-book"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1809,
+   1528,
+   86,
+   86
+  ],
+  "omit": [],
+  "name": "landscape-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2209,
+   1537,
+   76,
+   73
+  ],
+  "omit": [],
+  "name": "play-circle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   979,
+   1544,
+   105,
+   128
+  ],
+  "omit": [],
+  "name": "id-book"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2292,
+   1550,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "crystal-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1384,
+   1552,
+   96,
+   96
+  ],
+  "omit": [],
+  "name": "pin-circle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2236,
+   1555,
+   32,
+   38
+  ],
+  "omit": [],
+  "name": "play"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1206,
+   1556,
+   108,
+   115
+  ],
+  "omit": [],
+  "name": "sword"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2429,
+   1557,
+   62,
+   63
+  ],
+  "omit": [],
+  "name": "sprout-bonus"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1687,
+   1569,
+   87,
+   88
+  ],
+  "omit": [],
+  "name": "search"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2632,
+   1588,
+   66,
+   60
+  ],
+  "omit": [],
+  "name": "trophy-pixel"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2063,
+   1591,
+   76,
+   76
+  ],
+  "omit": [
+   [
+    2000,
+    1653,
+    115,
+    92
+   ]
+  ],
+  "name": "face-neutral"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1868,
+   1617,
+   86,
+   86
+  ],
+  "omit": [],
+  "name": "home-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2357,
+   1623,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "gem-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2428,
+   1623,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "gem-gray"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1783,
+   1624,
+   77,
+   66
+  ],
+  "omit": [],
+  "name": "heart-glow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2230,
+   1624,
+   87,
+   52
+  ],
+  "omit": [],
+  "name": "speech-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1591,
+   1628,
+   91,
+   107
+  ],
+  "omit": [],
+  "name": "list-tablet"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2037,
+   1630,
+   21,
+   37
+  ],
+  "omit": [],
+  "name": "exclamation"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2494,
+   1633,
+   62,
+   60
+  ],
+  "omit": [],
+  "name": "sprout"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2629,
+   1650,
+   59,
+   65
+  ],
+  "omit": [],
+  "name": "sword-gold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2000,
+   1653,
+   115,
+   92
+  ],
+  "omit": [
+   [
+    2063,
+    1591,
+    76,
+    76
+   ],
+   [
+    1959,
+    1627,
+    73,
+    35
+   ],
+   [
+    2037,
+    1630,
+    21,
+    37
+   ],
+   [
+    1946,
+    1709,
+    87,
+    86
+   ]
+  ],
+  "name": "face-sunglasses"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1319,
+   1665,
+   113,
+   81
+  ],
+  "omit": [],
+  "name": "cafe-cup"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1434,
+   1674,
+   123,
+   88
+  ],
+  "omit": [],
+  "name": "mailbox"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2116,
+   1676,
+   78,
+   60
+  ],
+  "omit": [
+   [
+    2115,
+    1684,
+    33,
+    22
+   ],
+   [
+    2153,
+    1714,
+    41,
+    32
+   ]
+  ],
+  "name": "curved-arrow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2196,
+   1681,
+   83,
+   65
+  ],
+  "omit": [],
+  "name": "arrow-left"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2281,
+   1681,
+   66,
+   70
+  ],
+  "omit": [],
+  "name": "help-square"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2827,
+   1683,
+   27,
+   28
+  ],
+  "omit": [],
+  "name": "arrow-up"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2353,
+   1699,
+   68,
+   65
+  ],
+  "omit": [],
+  "name": "token-green"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2424,
+   1701,
+   67,
+   60
+  ],
+  "omit": [],
+  "name": "ticket-gold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2494,
+   1703,
+   62,
+   63
+  ],
+  "omit": [],
+  "name": "flower-stem"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1858,
+   1705,
+   87,
+   87
+  ],
+  "omit": [],
+  "name": "city-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2567,
+   1707,
+   54,
+   38
+  ],
+  "omit": [],
+  "name": "city"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1946,
+   1709,
+   87,
+   86
+  ],
+  "omit": [],
+  "reference": "edit",
+  "name": "move"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2153,
+   1714,
+   41,
+   32
+  ],
+  "omit": [
+   [
+    2116,
+    1676,
+    78,
+    60
+   ]
+  ],
+  "name": "arrow-bend"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2807,
+   1739,
+   64,
+   53
+  ],
+  "omit": [],
+  "name": "profile-cards-purple"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2035,
+   1747,
+   76,
+   81
+  ],
+  "omit": [],
+  "reference": "furniture",
+  "name": "furniture"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2113,
+   1748,
+   54,
+   64
+  ],
+  "omit": [],
+  "name": "volume-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2201,
+   1751,
+   54,
+   61
+  ],
+  "omit": [],
+  "name": "book-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2257,
+   1755,
+   65,
+   80
+  ],
+  "omit": [],
+  "reference": "cafe-presets",
+  "name": "bookmark-star"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1651,
+   1777,
+   118,
+   83
+  ],
+  "omit": [],
+  "name": "gamepad"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2623,
+   1786,
+   66,
+   61
+  ],
+  "omit": [],
+  "name": "rifle-orange"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1171,
+   1796,
+   39,
+   63
+  ],
+  "omit": [],
+  "name": "location"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1946,
+   1797,
+   86,
+   87
+  ],
+  "omit": [],
+  "name": "weather-haze"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1440,
+   1808,
+   82,
+   129
+  ],
+  "omit": [],
+  "name": "book-seal"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2190,
+   1814,
+   65,
+   83
+  ],
+  "omit": [],
+  "name": "lock-gray"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2125,
+   1819,
+   62,
+   68
+  ],
+  "omit": [],
+  "name": "checked-book-yellow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2269,
+   1836,
+   65,
+   43
+  ],
+  "omit": [
+   [
+    2257,
+    1861,
+    65,
+    43
+   ]
+  ],
+  "name": "turn-down"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2492,
+   1853,
+   42,
+   50
+  ],
+  "omit": [],
+  "name": "yen"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2672,
+   1854,
+   67,
+   61
+  ],
+  "omit": [],
+  "name": "rifle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1525,
+   1856,
+   112,
+   88
+  ],
+  "omit": [],
+  "name": "speech"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2610,
+   1856,
+   56,
+   50
+  ],
+  "omit": [],
+  "name": "heart-bordered"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2807,
+   1859,
+   60,
+   62
+  ],
+  "omit": [],
+  "name": "close"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2257,
+   1861,
+   65,
+   43
+  ],
+  "omit": [
+   [
+    2269,
+    1836,
+    65,
+    43
+   ]
+  ],
+  "name": "turn-up"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2875,
+   1863,
+   44,
+   42
+  ],
+  "omit": [
+   [
+    2869,
+    1900,
+    24,
+    27
+   ],
+   [
+    2900,
+    1900,
+    25,
+    26
+   ]
+  ],
+  "name": "star-circle"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1641,
+   1864,
+   126,
+   80
+  ],
+  "omit": [],
+  "name": "handshake-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1297,
+   1871,
+   79,
+   96
+  ],
+  "omit": [],
+  "name": "clover"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1855,
+   1885,
+   116,
+   76
+  ],
+  "omit": [],
+  "name": "chat"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1972,
+   1892,
+   60,
+   70
+  ],
+  "omit": [
+   [
+    1983,
+    1886,
+    6,
+    15
+   ],
+   [
+    2000,
+    1886,
+    6,
+    15
+   ],
+   [
+    2016,
+    1886,
+    6,
+    15
+   ]
+  ],
+  "name": "notepad"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2537,
+   1915,
+   76,
+   60
+  ],
+  "omit": [],
+  "name": "back-pixel"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2615,
+   1919,
+   64,
+   60
+  ],
+  "omit": [],
+  "name": "check-bordered"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2847,
+   1922,
+   20,
+   30
+  ],
+  "omit": [],
+  "name": "droplet-small"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2886,
+   1928,
+   25,
+   29
+  ],
+  "omit": [],
+  "name": "question"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2809,
+   1930,
+   37,
+   56
+  ],
+  "omit": [],
+  "name": "droplet"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1398,
+   1947,
+   99,
+   101
+  ],
+  "omit": [],
+  "name": "pin-circle-gold"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1713,
+   1964,
+   120,
+   84
+  ],
+  "omit": [],
+  "name": "video"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1836,
+   1965,
+   68,
+   76
+  ],
+  "omit": [
+   [
+    1881,
+    1971,
+    69,
+    76
+   ]
+  ],
+  "name": "turn-right-outline"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1953,
+   1964,
+   92,
+   84
+  ],
+  "omit": [],
+  "name": "rotate-right"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1881,
+   1971,
+   69,
+   76
+  ],
+  "omit": [
+   [
+    1836,
+    1965,
+    68,
+    76
+   ]
+  ],
+  "name": "return-left"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2073,
+   1970,
+   59,
+   73
+  ],
+  "omit": [
+   [
+    2062,
+    1976,
+    24,
+    65
+   ]
+  ],
+  "reference": "starting-skill",
+  "name": "checked-card"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1326,
+   1976,
+   64,
+   69
+  ],
+  "omit": [],
+  "name": "search-square"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2219,
+   1978,
+   77,
+   70
+  ],
+  "omit": [],
+  "name": "rotate-red"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2615,
+   1983,
+   62,
+   65
+  ],
+  "omit": [
+   [
+    2608,
+    2034,
+    26,
+    14
+   ]
+  ],
+  "name": "u-turn-blue"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2298,
+   1984,
+   55,
+   64
+  ],
+  "omit": [],
+  "name": "speaker"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2745,
+   1985,
+   63,
+   63
+  ],
+  "omit": [],
+  "name": "plus-thin"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2685,
+   1995,
+   53,
+   43
+  ],
+  "omit": [],
+  "name": "home-outline"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2872,
+   1995,
+   66,
+   53
+  ],
+  "omit": [],
+  "name": "typing"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2357,
+   2004,
+   25,
+   25
+  ],
+  "omit": [],
+  "name": "close-cyan"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   401,
+   51,
+   61,
+   36
+  ],
+  "omit": [],
+  "name": "handheld-console"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   316,
+   175,
+   42,
+   50
+  ],
+  "omit": [],
+  "name": "currency-yen"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   268,
+   194,
+   27,
+   28
+  ],
+  "omit": [],
+  "name": "help"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   268,
+   237,
+   65,
+   83
+  ],
+  "omit": [],
+  "name": "padlock"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   341,
+   249,
+   60,
+   61
+  ],
+  "omit": [],
+  "name": "point-token"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   547,
+   334,
+   45,
+   46
+  ],
+  "omit": [],
+  "name": "checked-circle"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   594,
+   342,
+   54,
+   37
+  ],
+  "omit": [],
+  "name": "caution"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   886,
+   545,
+   45,
+   45
+  ],
+  "omit": [],
+  "name": "add"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   836,
+   546,
+   49,
+   45
+  ],
+  "omit": [],
+  "name": "back"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   933,
+   546,
+   44,
+   44
+  ],
+  "omit": [],
+  "name": "search-dark"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   836,
+   592,
+   178,
+   60
+  ],
+  "omit": [],
+  "name": "live"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   507,
+   439,
+   29,
+   20
+  ],
+  "omit": [
+   [
+    509,
+    456,
+    29,
+    20
+   ]
+  ],
+  "name": "left"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   509,
+   456,
+   29,
+   20
+  ],
+  "omit": [
+   [
+    507,
+    439,
+    29,
+    20
+   ]
+  ],
+  "name": "right"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   656,
+   461,
+   34,
+   41
+  ],
+  "omit": [],
+  "name": "shield"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   0,
+   482,
+   117,
+   120
+  ],
+  "omit": [],
+  "name": "settings-tile"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   726,
+   493,
+   32,
+   36
+  ],
+  "omit": [],
+  "name": "map-pin"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   770,
+   494,
+   40,
+   34
+  ],
+  "omit": [],
+  "name": "heal-heart"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   857,
+   518,
+   36,
+   30
+  ],
+  "omit": [],
+  "name": "box-open"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   757,
+   542,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "cost-up"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   804,
+   542,
+   44,
+   46
+  ],
+  "omit": [],
+  "name": "duration-up"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   381,
+   544,
+   115,
+   120
+  ],
+  "omit": [],
+  "name": "info-tile"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   904,
+   556,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "heart-blue"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   855,
+   561,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "attack-red"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   805,
+   595,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "party-red"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   756,
+   596,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "time-down"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   967,
+   601,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "heart-red"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   918,
+   618,
+   44,
+   38
+  ],
+  "omit": [],
+  "name": "lightning-purple"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1027,
+   636,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "cost-down"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   978,
+   660,
+   42,
+   48
+  ],
+  "omit": [],
+  "name": "attack-blue"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   256,
+   666,
+   121,
+   122
+  ],
+  "omit": [],
+  "name": "cup-emblem"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   378,
+   667,
+   118,
+   119
+  ],
+  "omit": [],
+  "name": "home-tile"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1171,
+   686,
+   42,
+   48
+  ],
+  "omit": [],
+  "name": "party-blue"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   543,
+   793,
+   55,
+   60
+  ],
+  "omit": [],
+  "name": "halo-head"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1166,
+   797,
+   48,
+   51
+  ],
+  "omit": [],
+  "name": "heal-hex"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   741,
+   808,
+   137,
+   121
+  ],
+  "omit": [],
+  "name": "list-tile"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   285,
+   818,
+   78,
+   79
+  ],
+  "omit": [],
+  "name": "sparkle-compass"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1425,
+   835,
+   49,
+   51
+  ],
+  "omit": [],
+  "name": "shield-hex"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1230,
+   837,
+   48,
+   49
+  ],
+  "omit": [],
+  "name": "sword-hex"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1953,
+   842,
+   58,
+   64
+  ],
+  "omit": [],
+  "name": "stamp"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1582,
+   846,
+   46,
+   47
+  ],
+  "omit": [],
+  "name": "hammer"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1366,
+   848,
+   48,
+   48
+  ],
+  "omit": [],
+  "name": "c-token"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1163,
+   852,
+   59,
+   69
+  ],
+  "omit": [],
+  "name": "chat-red"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1108,
+   867,
+   42,
+   45
+  ],
+  "omit": [],
+  "name": "refresh"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   26,
+   908,
+   75,
+   63
+  ],
+  "omit": [],
+  "name": "heal-heart-bold"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1834,
+   915,
+   37,
+   45
+  ],
+  "omit": [],
+  "name": "duplicate"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1379,
+   917,
+   38,
+   35
+  ],
+  "omit": [],
+  "name": "fast-forward"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   958,
+   928,
+   137,
+   121
+  ],
+  "omit": [],
+  "name": "pause"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1763,
+   948,
+   48,
+   41
+  ],
+  "omit": [],
+  "name": "chat-dots"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1457,
+   956,
+   59,
+   49
+  ],
+  "omit": [],
+  "name": "demon"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1381,
+   968,
+   72,
+   72
+  ],
+  "omit": [],
+  "name": "back-circle"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1904,
+   976,
+   43,
+   44
+  ],
+  "omit": [],
+  "name": "campfire"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1483,
+   1014,
+   72,
+   72
+  ],
+  "omit": [],
+  "name": "dot"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1602,
+   1024,
+   92,
+   81
+  ],
+  "omit": [],
+  "name": "oval"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   239,
+   1038,
+   86,
+   86
+  ],
+  "omit": [],
+  "name": "reload"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1282,
+   1040,
+   94,
+   93
+  ],
+  "omit": [],
+  "name": "enemy-blue"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1845,
+   1047,
+   30,
+   44
+  ],
+  "omit": [],
+  "name": "hourglass"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   572,
+   1064,
+   80,
+   135
+  ],
+  "omit": [],
+  "name": "next-glow"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   349,
+   1070,
+   90,
+   74
+  ],
+  "omit": [],
+  "name": "back-glow"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1828,
+   1103,
+   77,
+   59
+  ],
+  "omit": [],
+  "name": "cloud-return"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   860,
+   1108,
+   62,
+   57
+  ],
+  "omit": [],
+  "name": "arrow-right"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1917,
+   1111,
+   44,
+   38
+  ],
+  "omit": [],
+  "name": "turn-right"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1001,
+   1372,
+   44,
+   27
+  ],
+  "omit": [],
+  "name": "chevron-down"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1640,
+   1393,
+   27,
+   22
+  ],
+  "omit": [],
+  "name": "heart-green"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   620,
+   11,
+   58,
+   54
+  ],
+  "omit": [],
+  "name": "check-shop"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1012,
+   370,
+   46,
+   54
+  ],
+  "omit": [],
+  "name": "gem-outline"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1013,
+   558,
+   56,
+   45
+  ],
+  "omit": [
+   [
+    1027,
+    552,
+    5,
+    14
+   ],
+   [
+    1050,
+    552,
+    5,
+    14
+   ]
+  ],
+  "name": "calendar-month-gold"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1058,
+   641,
+   56,
+   45
+  ],
+  "omit": [
+   [
+    1072,
+    635,
+    5,
+    14
+   ],
+   [
+    1095,
+    635,
+    5,
+    14
+   ]
+  ],
+  "name": "calendar-month"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   770,
+   688,
+   54,
+   33
+  ],
+  "omit": [
+   [
+    781,
+    680,
+    33,
+    10
+   ]
+  ],
+  "name": "leaves"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   907,
+   878,
+   45,
+   53
+  ],
+  "omit": [],
+  "name": "like"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   551,
+   943,
+   109,
+   149
+  ],
+  "omit": [],
+  "name": "gem-faceted"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   550,
+   1188,
+   148,
+   143
+  ],
+  "omit": [],
+  "name": "seal"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   702,
+   1847,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "energy-tile"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   778,
+   1847,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "card-tile"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   854,
+   1847,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "card-line-tile"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1135,
+   1855,
+   17,
+   17
+  ],
+  "omit": [
+   [
+    1121,
+    1871,
+    15,
+    15
+   ]
+  ],
+  "name": "arrow-northeast"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1259,
+   1855,
+   46,
+   57
+  ],
+  "omit": [],
+  "name": "shopping-bag-outline"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1188,
+   1856,
+   54,
+   54
+  ],
+  "omit": [
+   [
+    1224,
+    1892,
+    22,
+    22
+   ]
+  ],
+  "name": "smile-outline"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1135,
+   1869,
+   44,
+   44
+  ],
+  "omit": [
+   [
+    1135,
+    1855,
+    17,
+    17
+   ],
+   [
+    1121,
+    1871,
+    15,
+    15
+   ]
+  ],
+  "name": "blocks"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   929,
+   1907,
+   46,
+   54
+  ],
+  "omit": [],
+  "name": "gem-outline-blue"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1201,
+   1921,
+   17,
+   17
+  ],
+  "omit": [
+   [
+    1187,
+    1937,
+    15,
+    15
+   ]
+  ],
+  "name": "arrow-northeast-green"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1133,
+   1923,
+   35,
+   27
+  ],
+  "omit": [],
+  "name": "heart-outline"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1254,
+   1922,
+   54,
+   54
+  ],
+  "omit": [
+   [
+    1290,
+    1958,
+    22,
+    22
+   ]
+  ],
+  "name": "smile-green-outline"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   870,
+   1929,
+   41,
+   37
+  ],
+  "omit": [],
+  "name": "back-bent"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1290,
+   1958,
+   22,
+   22
+  ],
+  "omit": [
+   [
+    1254,
+    1922,
+    54,
+    54
+   ]
+  ],
+  "name": "add-green"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1051,
+   1987,
+   46,
+   57
+  ],
+  "omit": [],
+  "name": "shopping-bag-cyan"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1300,
+   3,
+   76,
+   25
+  ],
+  "omit": [],
+  "name": "sunglasses"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   964,
+   4,
+   34,
+   32
+  ],
+  "omit": [],
+  "name": "spiral"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1619,
+   14,
+   44,
+   37
+  ],
+  "omit": [],
+  "name": "briefcase"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   373,
+   21,
+   86,
+   97
+  ],
+  "omit": [],
+  "name": "cover"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   665,
+   24,
+   57,
+   60
+  ],
+  "omit": [],
+  "name": "recharge"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   843,
+   41,
+   27,
+   31
+  ],
+  "omit": [
+   [
+    812,
+    3,
+    73,
+    59
+   ],
+   [
+    859,
+    44,
+    28,
+    32
+   ]
+  ],
+  "name": "turn-clockwise"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   859,
+   44,
+   28,
+   32
+  ],
+  "omit": [
+   [
+    812,
+    3,
+    73,
+    59
+   ],
+   [
+    843,
+    41,
+    27,
+    31
+   ]
+  ],
+  "name": "turn-anticlockwise"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1681,
+   93,
+   28,
+   25
+  ],
+  "omit": [],
+  "name": "plus-outlined"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   653,
+   96,
+   80,
+   80
+  ],
+  "omit": [],
+  "name": "ring-red"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1625,
+   153,
+   31,
+   12
+  ],
+  "omit": [],
+  "name": "ellipsis"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   374,
+   159,
+   58,
+   75
+  ],
+  "omit": [],
+  "name": "thumbs-up"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1624,
+   166,
+   38,
+   38
+  ],
+  "omit": [],
+  "name": "heal-bubble"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1663,
+   171,
+   19,
+   53
+  ],
+  "omit": [],
+  "name": "cartridge"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1617,
+   206,
+   36,
+   42
+  ],
+  "omit": [],
+  "name": "shield-silhouette"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   677,
+   308,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "smile"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1664,
+   315,
+   35,
+   36
+  ],
+  "omit": [],
+  "name": "spin"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   509,
+   320,
+   96,
+   95
+  ],
+  "omit": [],
+  "name": "take-cover"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   757,
+   341,
+   65,
+   72
+  ],
+  "omit": [],
+  "name": "reset-ring"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1656,
+   354,
+   45,
+   53
+  ],
+  "omit": [],
+  "name": "shield-striped-gray"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1680,
+   406,
+   47,
+   57
+  ],
+  "omit": [
+   [
+    1704,
+    381,
+    34,
+    27
+   ]
+  ],
+  "name": "shield-striped-small"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   424,
+   443,
+   136,
+   117
+  ],
+  "omit": [],
+  "name": "chat-bubble"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   580,
+   473,
+   91,
+   93
+  ],
+  "omit": [],
+  "name": "sun-glow"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1513,
+   473,
+   45,
+   41
+  ],
+  "omit": [],
+  "name": "search-tile"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1274,
+   479,
+   38,
+   41
+  ],
+  "omit": [],
+  "name": "profile-card"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1318,
+   478,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "plus-green"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   968,
+   491,
+   57,
+   65
+  ],
+  "omit": [],
+  "name": "crowned-enemy"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   681,
+   502,
+   76,
+   77
+  ],
+  "omit": [],
+  "name": "sunglasses-face"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1026,
+   515,
+   62,
+   63
+  ],
+  "omit": [],
+  "name": "cross-red"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1090,
+   528,
+   51,
+   61
+  ],
+  "omit": [],
+  "name": "horned-enemy-red"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   828,
+   539,
+   70,
+   70
+  ],
+  "omit": [],
+  "name": "ghost"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   42,
+   570,
+   170,
+   120
+  ],
+  "omit": [],
+  "name": "video-camera"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   981,
+   586,
+   55,
+   57
+  ],
+  "omit": [],
+  "name": "enemy-bubble-dark"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1086,
+   591,
+   57,
+   52
+  ],
+  "omit": [],
+  "name": "cap-face-red"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   438,
+   597,
+   65,
+   70
+  ],
+  "omit": [],
+  "name": "loading-dark"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   546,
+   597,
+   66,
+   69
+  ],
+  "omit": [],
+  "name": "loading-light"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   739,
+   608,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "grin"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   961,
+   614,
+   17,
+   33
+  ],
+  "omit": [],
+  "name": "golf-club"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1041,
+   617,
+   43,
+   45
+  ],
+  "omit": [],
+  "name": "triangle-marker"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1783,
+   623,
+   30,
+   30
+  ],
+  "omit": [],
+  "name": "reticle-ring"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1146,
+   645,
+   46,
+   54
+  ],
+  "omit": [],
+  "name": "shield-outline"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1086,
+   646,
+   57,
+   52
+  ],
+  "omit": [],
+  "name": "cap-face-green"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   961,
+   649,
+   78,
+   51
+  ],
+  "omit": [],
+  "name": "layers"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   929,
+   721,
+   94,
+   62
+  ],
+  "omit": [],
+  "name": "eye-purple"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   752,
+   722,
+   81,
+   93
+  ],
+  "omit": [],
+  "name": "checked-pin"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   438,
+   732,
+   85,
+   100
+  ],
+  "omit": [],
+  "name": "mascot"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1093,
+   748,
+   78,
+   51
+  ],
+  "omit": [],
+  "name": "time"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1011,
+   790,
+   76,
+   75
+  ],
+  "omit": [],
+  "name": "frown"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1089,
+   811,
+   63,
+   57
+  ],
+  "omit": [
+   [
+    1111,
+    800,
+    36,
+    48
+   ]
+  ],
+  "name": "profile-return"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1015,
+   870,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "neutral"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   816,
+   928,
+   20,
+   22
+  ],
+  "omit": [],
+  "name": "twinkle"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   611,
+   936,
+   67,
+   72
+  ],
+  "omit": [],
+  "name": "sun-green"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   706,
+   943,
+   104,
+   81
+  ],
+  "omit": [],
+  "name": "pointing-left"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1014,
+   949,
+   77,
+   75
+  ],
+  "omit": [],
+  "name": "distressed"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   933,
+   953,
+   76,
+   71
+  ],
+  "omit": [],
+  "name": "pointing-right"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1828,
+   978,
+   46,
+   46
+  ],
+  "omit": [],
+  "name": "enemy-white"
+ },
+ {
+  "sheet": "Concentration.png",
+  "rect": [
+   175,
+   24,
+   127,
+   129
+  ],
+  "omit": [],
+  "name": "card-pair-red"
+ },
+ {
+  "sheet": "Concentration.png",
+  "rect": [
+   5,
+   84,
+   162,
+   163
+  ],
+  "omit": [],
+  "name": "back-circle-blue"
+ },
+ {
+  "sheet": "Concentration.png",
+  "rect": [
+   306,
+   230,
+   88,
+   68
+  ],
+  "omit": [],
+  "name": "checked-frame"
+ },
+ {
+  "sheet": "Concentration.png",
+  "rect": [
+   306,
+   301,
+   87,
+   79
+  ],
+  "omit": [],
+  "name": "mystery-cards"
+ },
+ {
+  "sheet": "Concentration.png",
+  "rect": [
+   268,
+   382,
+   126,
+   129
+  ],
+  "omit": [],
+  "name": "card-pair"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   428,
+   11,
+   32,
+   29
+  ],
+  "omit": [],
+  "name": "book"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   303,
+   17,
+   56,
+   76
+  ],
+  "omit": [],
+  "name": "wrench"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   427,
+   42,
+   57,
+   60
+  ],
+  "omit": [],
+  "name": "checked-scroll"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   244,
+   78,
+   57,
+   76
+  ],
+  "omit": [],
+  "name": "sword-flat"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   313,
+   95,
+   70,
+   64
+  ],
+  "omit": [],
+  "name": "crate"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   175,
+   152,
+   66,
+   71
+  ],
+  "omit": [],
+  "name": "alert-blue"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   241,
+   156,
+   70,
+   68
+  ],
+  "omit": [],
+  "name": "stacked-tiles"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   458,
+   162,
+   43,
+   70
+  ],
+  "omit": [],
+  "name": "flag-triangle"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   391,
+   165,
+   60,
+   60
+  ],
+  "omit": [],
+  "name": "point-pink"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   317,
+   166,
+   67,
+   60
+  ],
+  "omit": [],
+  "name": "ticket"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   295,
+   11,
+   76,
+   49
+  ],
+  "omit": [],
+  "name": "controller-rb"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   0,
+   24,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "controller-triangle"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   78,
+   24,
+   73,
+   76
+  ],
+  "omit": [],
+  "name": "controller-rt"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   153,
+   29,
+   71,
+   71
+  ],
+  "omit": [],
+  "name": "controller-r2"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   226,
+   38,
+   67,
+   67
+  ],
+  "omit": [],
+  "name": "controller-a"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   373,
+   49,
+   60,
+   60
+  ],
+  "omit": [],
+  "name": "controller-menu"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   435,
+   49,
+   60,
+   60
+  ],
+  "omit": [],
+  "name": "controller-view"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   295,
+   62,
+   76,
+   56
+  ],
+  "omit": [],
+  "name": "controller-r1"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   0,
+   102,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "controller-circle"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   78,
+   102,
+   74,
+   76
+  ],
+  "omit": [],
+  "name": "controller-lt"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   154,
+   107,
+   71,
+   71
+  ],
+  "omit": [],
+  "name": "controller-l2"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   373,
+   111,
+   76,
+   48
+  ],
+  "omit": [],
+  "name": "controller-lb"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   296,
+   161,
+   100,
+   38
+  ],
+  "omit": [],
+  "name": "controller-share"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   0,
+   180,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "controller-square"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   78,
+   180,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "controller-cross"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   156,
+   189,
+   67,
+   67
+  ],
+  "omit": [],
+  "name": "controller-b"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   294,
+   200,
+   76,
+   56
+  ],
+  "omit": [],
+  "name": "controller-l1"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "rect": [
+   372,
+   219,
+   100,
+   37
+  ],
+  "omit": [],
+  "name": "controller-options"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   239,
+   146,
+   34,
+   24
+  ],
+  "omit": [
+   [
+    239,
+    168,
+    70,
+    63
+   ]
+  ],
+  "name": "up-green"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   1,
+   217,
+   146,
+   150
+  ],
+  "omit": [],
+  "name": "back-purple"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   150,
+   242,
+   35,
+   22
+  ],
+  "omit": [],
+  "name": "down-red"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   424,
+   269,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "cake"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   424,
+   321,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "shining-profile"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   432,
+   375,
+   34,
+   33
+  ],
+  "omit": [],
+  "name": "double-up-green"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   468,
+   375,
+   34,
+   33
+  ],
+  "omit": [],
+  "name": "double-down-red"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   432,
+   410,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "microphone"
+ },
+ {
+  "sheet": "Dreammaker.png",
+  "rect": [
+   432,
+   462,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "students"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   84,
+   318,
+   50,
+   37
+  ],
+  "omit": [],
+  "name": "sweat"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   0,
+   331,
+   82,
+   116
+  ],
+  "omit": [],
+  "name": "idea"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   221,
+   349,
+   94,
+   51
+  ],
+  "omit": [],
+  "name": "mystery"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   687,
+   352,
+   92,
+   64
+  ],
+  "omit": [],
+  "name": "mystery-ticket"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   114,
+   364,
+   100,
+   116
+  ],
+  "omit": [],
+  "name": "notebook"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   936,
+   370,
+   66,
+   86
+  ],
+  "omit": [],
+  "name": "sweat-drop"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   594,
+   376,
+   91,
+   95
+  ],
+  "omit": [],
+  "name": "sleep"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   352,
+   386,
+   72,
+   68
+  ],
+  "omit": [],
+  "name": "mystery-note"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   477,
+   400,
+   75,
+   72
+  ],
+  "omit": [],
+  "name": "magnifier"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   243,
+   405,
+   105,
+   117
+  ],
+  "omit": [],
+  "name": "magazine"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   702,
+   420,
+   102,
+   101
+  ],
+  "omit": [],
+  "name": "momotalk"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   0,
+   447,
+   102,
+   147
+  ],
+  "omit": [],
+  "name": "question-orange"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   852,
+   457,
+   142,
+   122
+  ],
+  "omit": [],
+  "name": "breath"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   372,
+   465,
+   90,
+   109
+  ],
+  "omit": [],
+  "name": "stump"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   478,
+   472,
+   116,
+   106
+  ],
+  "omit": [],
+  "name": "heart"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   596,
+   475,
+   102,
+   101
+  ],
+  "omit": [],
+  "name": "spade-tile"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   719,
+   525,
+   133,
+   185
+  ],
+  "omit": [],
+  "name": "question-green"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   245,
+   532,
+   106,
+   121
+  ],
+  "omit": [],
+  "name": "sparkle-gold"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   462,
+   580,
+   172,
+   125
+  ],
+  "omit": [],
+  "name": "scribble"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   855,
+   580,
+   135,
+   130
+  ],
+  "omit": [],
+  "name": "melody"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   637,
+   592,
+   72,
+   113
+  ],
+  "omit": [],
+  "name": "water-drop"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   0,
+   597,
+   145,
+   203
+  ],
+  "omit": [],
+  "name": "frustration"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   149,
+   618,
+   87,
+   181
+  ],
+  "omit": [],
+  "name": "exclaim"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   302,
+   673,
+   101,
+   135
+  ],
+  "omit": [],
+  "name": "mint-ice-cream"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   719,
+   712,
+   188,
+   146
+  ],
+  "omit": [],
+  "name": "sigh"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   558,
+   719,
+   101,
+   136
+  ],
+  "omit": [],
+  "name": "vanilla-ice-cream"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   462,
+   720,
+   39,
+   39
+  ],
+  "omit": [],
+  "name": "circle-blue"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   912,
+   732,
+   102,
+   125
+  ],
+  "omit": [],
+  "name": "phone-call"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   463,
+   761,
+   43,
+   62
+  ],
+  "omit": [],
+  "name": "tear"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   1,
+   802,
+   253,
+   211
+  ],
+  "omit": [
+   [
+    210,
+    988,
+    35,
+    35
+   ]
+  ],
+  "name": "thought"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   256,
+   826,
+   254,
+   196
+  ],
+  "omit": [],
+  "name": "speech"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   792,
+   872,
+   101,
+   135
+  ],
+  "omit": [],
+  "name": "berry-ice-cream"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   953,
+   876,
+   57,
+   146
+  ],
+  "omit": [],
+  "name": "exclamation-orange"
+ },
+ {
+  "sheet": "Emoji.png",
+  "rect": [
+   532,
+   890,
+   194,
+   119
+  ],
+  "omit": [],
+  "name": "blush"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1176,
+   1346,
+   44,
+   56
+  ],
+  "omit": [],
+  "name": "like-solid"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1527,
+   1396,
+   52,
+   71
+  ],
+  "omit": [],
+  "name": "like-outline"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1962,
+   1402,
+   82,
+   102
+  ],
+  "omit": [],
+  "name": "map"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1760,
+   1407,
+   91,
+   111
+  ],
+  "omit": [],
+  "name": "mail-mobile"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1854,
+   1408,
+   88,
+   110
+  ],
+  "omit": [],
+  "name": "antenna"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1485,
+   1470,
+   98,
+   99
+  ],
+  "omit": [],
+  "name": "doorway"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1655,
+   1481,
+   102,
+   103
+  ],
+  "omit": [
+   [
+    1586,
+    1503,
+    70,
+    70
+   ]
+  ],
+  "name": "travel-settings"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   846,
+   1490,
+   114,
+   98
+  ],
+  "omit": [],
+  "name": "tower"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1314,
+   1490,
+   69,
+   46
+  ],
+  "omit": [],
+  "name": "tickets"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   998,
+   1493,
+   101,
+   111
+  ],
+  "omit": [],
+  "name": "mascot-face"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1586,
+   1503,
+   70,
+   70
+  ],
+  "omit": [
+   [
+    1655,
+    1481,
+    102,
+    103
+   ]
+  ],
+  "name": "hand-point"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1954,
+   1507,
+   85,
+   112
+  ],
+  "omit": [],
+  "name": "bucket"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1833,
+   1522,
+   112,
+   96
+  ],
+  "omit": [],
+  "name": "capsule-machine"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   0,
+   1616,
+   114,
+   127
+  ],
+  "omit": [],
+  "name": "mailbox-flag"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1898,
+   1622,
+   103,
+   107
+  ],
+  "omit": [],
+  "name": "die"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   117,
+   1629,
+   118,
+   114
+  ],
+  "omit": [],
+  "name": "crane"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   2004,
+   1717,
+   40,
+   61
+  ],
+  "omit": [],
+  "name": "alert-tag"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   6,
+   1747,
+   124,
+   121
+  ],
+  "omit": [],
+  "name": "television"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   133,
+   1761,
+   109,
+   115
+  ],
+  "omit": [],
+  "name": "camera"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   552,
+   1762,
+   90,
+   101
+  ],
+  "omit": [],
+  "name": "mystery-deck"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   666,
+   1763,
+   96,
+   100
+  ],
+  "omit": [],
+  "name": "price-tag"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   435,
+   1766,
+   99,
+   99
+  ],
+  "omit": [],
+  "name": "spiral-notebook"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1969,
+   1780,
+   68,
+   109
+  ],
+  "omit": [],
+  "name": "mystery-can"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   790,
+   1792,
+   96,
+   102
+  ],
+  "omit": [],
+  "name": "binder"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1025,
+   1827,
+   108,
+   99
+  ],
+  "omit": [],
+  "name": "task-complete"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   904,
+   1833,
+   113,
+   89
+  ],
+  "omit": [],
+  "name": "bulletin-board"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1260,
+   1844,
+   80,
+   101
+  ],
+  "omit": [],
+  "name": "clipboard"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   669,
+   1890,
+   104,
+   108
+  ],
+  "omit": [],
+  "name": "newspaper-box"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   777,
+   1894,
+   122,
+   103
+  ],
+  "omit": [],
+  "name": "snorkel"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1012,
+   1931,
+   111,
+   115
+  ],
+  "omit": [],
+  "name": "mystery-computer"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1127,
+   1937,
+   112,
+   108
+  ],
+  "omit": [],
+  "name": "mystery-cards"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1367,
+   1939,
+   107,
+   107
+  ],
+  "omit": [],
+  "name": "board-flag"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1243,
+   1946,
+   120,
+   100
+  ],
+  "omit": [],
+  "name": "open-case"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1476,
+   1947,
+   117,
+   100
+  ],
+  "omit": [],
+  "name": "open-notebook"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1714,
+   1947,
+   115,
+   99
+  ],
+  "omit": [],
+  "name": "tablet"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1608,
+   1950,
+   95,
+   95
+  ],
+  "omit": [],
+  "name": "mystery-screen"
+ },
+ {
+  "sheet": "Field_843.png",
+  "rect": [
+   390,
+   172,
+   44,
+   40
+  ],
+  "omit": [],
+  "name": "heart-outline"
+ },
+ {
+  "sheet": "Field_843.png",
+  "rect": [
+   390,
+   215,
+   43,
+   41
+  ],
+  "omit": [],
+  "name": "heart"
+ },
+ {
+  "sheet": "Field_90101000.png",
+  "rect": [
+   454,
+   73,
+   48,
+   48
+  ],
+  "omit": [],
+  "name": "sparkle"
+ },
+ {
+  "sheet": "Field_90101000.png",
+  "rect": [
+   453,
+   124,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "close"
+ },
+ {
+  "sheet": "Field_90101000.png",
+  "rect": [
+   390,
+   178,
+   76,
+   76
+  ],
+  "omit": [],
+  "name": "help-gold"
+ },
+ {
+  "sheet": "Floater.png",
+  "rect": [
+   255,
+   25,
+   36,
+   38
+  ],
+  "omit": [],
+  "name": "sparkle-amber"
+ },
+ {
+  "sheet": "Floater.png",
+  "rect": [
+   5,
+   152,
+   224,
+   104
+  ],
+  "omit": [],
+  "name": "impact"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   0,
+   216,
+   209,
+   137
+  ],
+  "omit": [],
+  "name": "crab"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   963,
+   362,
+   48,
+   38
+  ],
+  "omit": [
+   [
+    898,
+    399,
+    170,
+    104
+   ]
+  ],
+  "name": "fast-forward"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   898,
+   399,
+   170,
+   104
+  ],
+  "omit": [
+   [
+    963,
+    362,
+    48,
+    38
+   ]
+  ],
+  "name": "chat-orange"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   692,
+   499,
+   205,
+   133
+  ],
+  "omit": [],
+  "name": "crab-purple"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   900,
+   509,
+   173,
+   110
+  ],
+  "omit": [],
+  "name": "crab-purple-idle"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   814,
+   711,
+   77,
+   112
+  ],
+  "omit": [],
+  "name": "scissors-hand"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   1215,
+   1099,
+   82,
+   89
+  ],
+  "omit": [],
+  "name": "rock-hand"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   510,
+   1280,
+   104,
+   108
+  ],
+  "omit": [],
+  "name": "paper-hand"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   651,
+   1483,
+   58,
+   69
+  ],
+  "omit": [],
+  "name": "alert-speech"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   734,
+   1635,
+   29,
+   36
+  ],
+  "omit": [],
+  "name": "heart-shield"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   1479,
+   1701,
+   75,
+   40
+  ],
+  "omit": [],
+  "name": "triple-forward"
+ },
+ {
+  "sheet": "MinigameRhythm.png",
+  "rect": [
+   0,
+   121,
+   119,
+   119
+  ],
+  "omit": [],
+  "name": "left-note"
+ },
+ {
+  "sheet": "MinigameRhythm.png",
+  "rect": [
+   290,
+   153,
+   120,
+   119
+  ],
+  "omit": [],
+  "name": "double-note"
+ },
+ {
+  "sheet": "MinigameRhythm.png",
+  "rect": [
+   804,
+   184,
+   119,
+   120
+  ],
+  "omit": [],
+  "name": "right-note"
+ },
+ {
+  "sheet": "MinigameRhythm.png",
+  "rect": [
+   740,
+   308,
+   121,
+   165
+  ],
+  "omit": [],
+  "name": "left-hold-note"
+ },
+ {
+  "sheet": "MinigameRhythm.png",
+  "rect": [
+   864,
+   308,
+   120,
+   165
+  ],
+  "omit": [],
+  "name": "right-hold-note"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1817,
+   19,
+   117,
+   67
+  ],
+  "omit": [],
+  "name": "toggle-off"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1936,
+   18,
+   77,
+   68
+  ],
+  "omit": [],
+  "name": "chat-blue"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1398,
+   69,
+   199,
+   204
+  ],
+  "omit": [],
+  "name": "momotalk-color"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1611,
+   69,
+   198,
+   204
+  ],
+  "omit": [],
+  "name": "momotalk-muted"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   109,
+   168,
+   118,
+   66
+  ],
+  "omit": [],
+  "name": "toggle-on"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1939,
+   401,
+   43,
+   41
+  ],
+  "omit": [],
+  "name": "chat-circle"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1985,
+   400,
+   38,
+   41
+  ],
+  "omit": [],
+  "name": "verified"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1983,
+   444,
+   45,
+   39
+  ],
+  "omit": [],
+  "name": "like-outline"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1941,
+   484,
+   29,
+   33
+  ],
+  "omit": [
+   [
+    1952,
+    506,
+    29,
+    31
+   ]
+  ],
+  "name": "share"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1952,
+   506,
+   29,
+   31
+  ],
+  "omit": [
+   [
+    1941,
+    484,
+    29,
+    33
+   ]
+  ],
+  "name": "reply"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1852,
+   617,
+   45,
+   39
+  ],
+  "omit": [],
+  "name": "like-filled"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1852,
+   658,
+   100,
+   127
+  ],
+  "omit": [],
+  "name": "momotalk-mark"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1852,
+   787,
+   136,
+   107
+  ],
+  "omit": [],
+  "name": "sent-message"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1852,
+   897,
+   157,
+   126
+  ],
+  "omit": [],
+  "name": "received-message"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   2011,
+   972,
+   35,
+   52
+  ],
+  "omit": [],
+  "name": "bookmark"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1950,
+   796,
+   47,
+   37
+  ],
+  "omit": [],
+  "name": "mars"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1547,
+   831,
+   31,
+   53
+  ],
+  "omit": [],
+  "name": "saturn"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1481,
+   833,
+   39,
+   48
+  ],
+  "omit": [],
+  "name": "jupiter"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1606,
+   832,
+   34,
+   51
+  ],
+  "omit": [],
+  "name": "neptune"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1663,
+   836,
+   42,
+   42
+  ],
+  "omit": [],
+  "name": "earth"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1729,
+   836,
+   32,
+   42
+  ],
+  "omit": [],
+  "name": "moon"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1962,
+   849,
+   31,
+   52
+  ],
+  "omit": [],
+  "name": "venus"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1788,
+   851,
+   36,
+   32
+  ],
+  "omit": [
+   [
+    1794,
+    833,
+    25,
+    24
+   ]
+  ],
+  "name": "planet-cross"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1891,
+   850,
+   42,
+   42
+  ],
+  "omit": [],
+  "name": "sun"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1965,
+   912,
+   25,
+   49
+  ],
+  "omit": [],
+  "name": "mercury"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   162,
+   255,
+   120,
+   77
+  ],
+  "omit": [],
+  "name": "dagger-gold"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1480,
+   1057,
+   53,
+   67
+  ],
+  "omit": [],
+  "name": "lock-blue"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1148,
+   1140,
+   35,
+   36
+  ],
+  "omit": [],
+  "name": "blocked-cell"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   168,
+   1340,
+   54,
+   67
+  ],
+  "omit": [],
+  "name": "lock-gold"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1554,
+   1464,
+   42,
+   58
+  ],
+  "omit": [],
+  "name": "wisp"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1855,
+   1466,
+   162,
+   161
+  ],
+  "omit": [],
+  "name": "checked-cell"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1827,
+   1630,
+   170,
+   418
+  ],
+  "omit": [],
+  "name": "dagger-blue"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1623,
+   1635,
+   124,
+   65
+  ],
+  "omit": [],
+  "name": "dagger-red"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1753,
+   1635,
+   54,
+   67
+  ],
+  "omit": [],
+  "name": "lock-pink"
+ },
+ {
+  "sheet": "Treasure.png",
+  "rect": [
+   1297,
+   1790,
+   112,
+   93
+  ],
+  "omit": [],
+  "name": "dagger-green"
+ },
+ {
+  "sheet": "Worldraid.png",
+  "rect": [
+   277,
+   799,
+   219,
+   220
+  ],
+  "omit": [],
+  "name": "warning-seal"
+ },
+ {
+  "sheet": "Worldraid.png",
+  "rect": [
+   912,
+   864,
+   65,
+   83
+  ],
+  "omit": [],
+  "name": "lock"
+ },
+ {
+  "sheet": "Worldraid.png",
+  "rect": [
+   820,
+   945,
+   90,
+   69
+  ],
+  "omit": [],
+  "name": "confirm"
+ },
+ {
+  "sheet": "Worldraid.png",
+  "rect": [
+   916,
+   953,
+   68,
+   66
+  ],
+  "omit": [],
+  "name": "dial"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   390,
+   53,
+   139,
+   139
+  ],
+  "omit": [],
+  "name": "alert-frame"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1555,
+   94,
+   183,
+   160
+  ],
+  "omit": [],
+  "name": "vehicle"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1944,
+   195,
+   96,
+   99
+  ],
+  "omit": [],
+  "name": "tag"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1966,
+   314,
+   78,
+   94
+  ],
+  "omit": [],
+  "name": "clipboard"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1542,
+   323,
+   145,
+   150
+  ],
+  "omit": [],
+  "name": "drone"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1957,
+   556,
+   56,
+   56
+  ],
+  "omit": [],
+  "name": "info"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1957,
+   614,
+   68,
+   48
+  ],
+  "omit": [],
+  "name": "arrow-right"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1959,
+   666,
+   61,
+   56
+  ],
+  "omit": [],
+  "name": "warning-red"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1647,
+   729,
+   31,
+   39
+  ],
+  "omit": [],
+  "name": "shield"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1965,
+   771,
+   53,
+   43
+  ],
+  "omit": [],
+  "name": "house"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1776,
+   785,
+   35,
+   38
+  ],
+  "omit": [],
+  "name": "sword"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1968,
+   835,
+   48,
+   48
+  ],
+  "omit": [],
+  "name": "back"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1899,
+   839,
+   54,
+   38
+  ],
+  "omit": [],
+  "name": "city"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1845,
+   841,
+   35,
+   34
+  ],
+  "omit": [],
+  "name": "skip"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1777,
+   842,
+   48,
+   48
+  ],
+  "omit": [],
+  "name": "face-neutral"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1618,
+   920,
+   128,
+   72
+  ],
+  "omit": [
+   [
+    1711,
+    893,
+    32,
+    35
+   ]
+  ],
+  "name": "info-square"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1847,
+   976,
+   56,
+   34
+  ],
+  "omit": [
+   [
+    1877,
+    971,
+    12,
+    12
+   ]
+  ],
+  "name": "mountains"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1774,
+   1058,
+   74,
+   78
+  ],
+  "omit": [],
+  "name": "home"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   710,
+   1093,
+   155,
+   160
+  ],
+  "omit": [],
+  "name": "armor"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1615,
+   1130,
+   79,
+   79
+  ],
+  "omit": [],
+  "name": "settings"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1183,
+   1142,
+   98,
+   74
+  ],
+  "omit": [],
+  "name": "arrow-left"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1450,
+   1161,
+   68,
+   53
+  ],
+  "omit": [],
+  "name": "rank-up"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1783,
+   1166,
+   26,
+   42
+  ],
+  "omit": [],
+  "name": "chevron-left"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1317,
+   1310,
+   106,
+   90
+  ],
+  "omit": [],
+  "name": "book"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   867,
+   1352,
+   40,
+   45
+  ],
+  "omit": [],
+  "name": "clock"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1786,
+   1357,
+   32,
+   32
+  ],
+  "omit": [],
+  "name": "alert-square"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   683,
+   1424,
+   192,
+   169
+  ],
+  "omit": [],
+  "name": "mech-head"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1404,
+   1427,
+   34,
+   39
+  ],
+  "omit": [],
+  "name": "bent-arrow"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1590,
+   1444,
+   50,
+   46
+  ],
+  "omit": [],
+  "name": "warning"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1474,
+   1554,
+   175,
+   175
+  ],
+  "omit": [],
+  "name": "target-vehicle"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1322,
+   1802,
+   52,
+   43
+  ],
+  "omit": [],
+  "name": "check-gold"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1570,
+   1852,
+   183,
+   194
+  ],
+  "omit": [],
+  "name": "compass"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   502,
+   178,
+   258,
+   258
+  ],
+  "omit": [],
+  "name": "trumpet-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   762,
+   178,
+   258,
+   258
+  ],
+  "omit": [],
+  "name": "compass-red"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1022,
+   230,
+   168,
+   168
+  ],
+  "omit": [],
+  "name": "star-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1524,
+   252,
+   94,
+   94
+  ],
+  "omit": [],
+  "name": "interlocking-hearts"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1852,
+   302,
+   94,
+   94
+  ],
+  "omit": [],
+  "name": "interlocking-hearts-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1620,
+   346,
+   94,
+   94
+  ],
+  "omit": [],
+  "name": "triangles-blue"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1524,
+   348,
+   94,
+   94
+  ],
+  "omit": [],
+  "name": "infinity-red"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1756,
+   396,
+   94,
+   94
+  ],
+  "omit": [],
+  "name": "triangles-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1878,
+   398,
+   94,
+   94
+  ],
+  "omit": [],
+  "name": "infinity-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   0,
+   434,
+   258,
+   258
+  ],
+  "omit": [],
+  "name": "banner-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   440,
+   438,
+   258,
+   258
+  ],
+  "omit": [],
+  "name": "trumpet-teal"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   700,
+   438,
+   258,
+   259
+  ],
+  "omit": [],
+  "name": "banner-blue"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1662,
+   446,
+   81,
+   106
+  ],
+  "omit": [],
+  "name": "search-card"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1768,
+   493,
+   104,
+   111
+  ],
+  "omit": [],
+  "name": "droplet-blue"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1920,
+   495,
+   104,
+   111
+  ],
+  "omit": [],
+  "name": "heart-coral"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1260,
+   564,
+   120,
+   120
+  ],
+  "omit": [],
+  "name": "coin-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1382,
+   564,
+   120,
+   120
+  ],
+  "omit": [],
+  "name": "coin-teal"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1524,
+   564,
+   120,
+   120
+  ],
+  "omit": [],
+  "name": "open-map-red"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1650,
+   564,
+   108,
+   107
+  ],
+  "omit": [],
+  "name": "search-heart"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1794,
+   612,
+   120,
+   120
+  ],
+  "omit": [],
+  "name": "trident-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1938,
+   616,
+   84,
+   108
+  ],
+  "omit": [],
+  "name": "search-drop"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1260,
+   686,
+   168,
+   169
+  ],
+  "omit": [],
+  "name": "star-teal"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1524,
+   686,
+   168,
+   169
+  ],
+  "omit": [],
+  "name": "tree-blue"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1794,
+   734,
+   120,
+   120
+  ],
+  "omit": [],
+  "name": "open-map-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1916,
+   734,
+   120,
+   120
+  ],
+  "omit": [],
+  "name": "trident-blue"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   942,
+   766,
+   258,
+   258
+  ],
+  "omit": [],
+  "name": "compass-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1260,
+   856,
+   168,
+   168
+  ],
+  "omit": [],
+  "name": "sun-red"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1694,
+   856,
+   168,
+   168
+  ],
+  "omit": [],
+  "name": "sun-silver"
+ },
+ {
+  "sheet": "Engrave.png",
+  "rect": [
+   1864,
+   856,
+   168,
+   168
+  ],
+  "omit": [],
+  "name": "tree-silver"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1587,
+   254,
+   90,
+   90
+  ],
+  "omit": [],
+  "name": "move"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1254,
+   453,
+   63,
+   78
+  ],
+  "omit": [],
+  "name": "alert-pin"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1461,
+   473,
+   133,
+   180
+  ],
+  "omit": [],
+  "name": "token-pin"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1620,
+   499,
+   143,
+   162
+  ],
+  "omit": [],
+  "name": "close-hex"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1025,
+   529,
+   221,
+   280
+  ],
+  "omit": [],
+  "name": "mascot-officer"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1253,
+   535,
+   63,
+   77
+  ],
+  "omit": [],
+  "name": "checked-pin"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   357,
+   562,
+   389,
+   462
+  ],
+  "omit": [],
+  "name": "mascot-egg"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   750,
+   585,
+   204,
+   224
+  ],
+  "omit": [],
+  "name": "mascot-explorer"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1252,
+   718,
+   62,
+   92
+  ],
+  "omit": [],
+  "name": "map-pin"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   3,
+   115,
+   295,
+   300
+  ],
+  "omit": [],
+  "name": "purple-die"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   416,
+   145,
+   273,
+   288
+  ],
+  "omit": [],
+  "name": "wooden-die"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   707,
+   198,
+   114,
+   136
+  ],
+  "omit": [],
+  "name": "monster-card"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   304,
+   215,
+   90,
+   98
+  ],
+  "omit": [],
+  "name": "sun-token"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   865,
+   250,
+   48,
+   46
+  ],
+  "omit": [],
+  "name": "heart-red"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   890,
+   299,
+   54,
+   57
+  ],
+  "omit": [],
+  "name": "cube-dark"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   707,
+   340,
+   115,
+   137
+  ],
+  "omit": [],
+  "name": "mech-card"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   900,
+   430,
+   130,
+   133
+  ],
+  "omit": [],
+  "name": "cancel-token"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   419,
+   453,
+   267,
+   284
+  ],
+  "omit": [],
+  "name": "gold-die"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   709,
+   486,
+   184,
+   202
+  ],
+  "omit": [],
+  "name": "cube"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   900,
+   566,
+   149,
+   127
+  ],
+  "omit": [],
+  "name": "board-map"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1489,
+   585,
+   156,
+   116
+  ],
+  "omit": [],
+  "name": "home-key"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1850,
+   660,
+   48,
+   46
+  ],
+  "omit": [],
+  "name": "heart-empty"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1653,
+   674,
+   82,
+   78
+  ],
+  "omit": [],
+  "name": "nested-heart"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1799,
+   694,
+   48,
+   46
+  ],
+  "omit": [],
+  "name": "heart-purple"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   706,
+   702,
+   29,
+   45
+  ],
+  "omit": [],
+  "name": "pin-yellow"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1570,
+   709,
+   29,
+   43
+  ],
+  "omit": [],
+  "name": "arrow-up"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1400,
+   712,
+   162,
+   164
+  ],
+  "omit": [],
+  "name": "back-key"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1740,
+   743,
+   115,
+   137
+  ],
+  "omit": [],
+  "name": "red-monster-card"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1575,
+   760,
+   156,
+   117
+  ],
+  "omit": [],
+  "name": "info-key"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1940,
+   858,
+   82,
+   77
+  ],
+  "omit": [],
+  "name": "double-heart"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1820,
+   885,
+   114,
+   137
+  ],
+  "omit": [],
+  "name": "turret-card"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1654,
+   902,
+   156,
+   117
+  ],
+  "omit": [],
+  "name": "settings-key"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   712,
+   640,
+   46,
+   81
+  ],
+  "omit": [],
+  "name": "finish-flag-light"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1005,
+   724,
+   11,
+   25
+  ],
+  "omit": [],
+  "name": "vertical-arrows"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1029,
+   724,
+   72,
+   72
+  ],
+  "omit": [],
+  "name": "warning-diamond"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1103,
+   724,
+   59,
+   59
+  ],
+  "omit": [],
+  "name": "gear-emblem"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1164,
+   734,
+   54,
+   49
+  ],
+  "omit": [],
+  "name": "plus"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1029,
+   798,
+   101,
+   104
+  ],
+  "omit": [],
+  "name": "service-garage"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1842,
+   824,
+   186,
+   158
+  ],
+  "omit": [],
+  "name": "speedometer"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1794,
+   862,
+   47,
+   82
+  ],
+  "omit": [],
+  "name": "finish-flag"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1842,
+   984,
+   186,
+   158
+  ],
+  "omit": [],
+  "name": "tank"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1707,
+   1464,
+   310,
+   310
+  ],
+  "omit": [],
+  "name": "start"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1809,
+   1820,
+   220,
+   222
+  ],
+  "omit": [],
+  "name": "scope"
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "name": "controller-x",
+  "rect": [
+   225,
+   120,
+   69,
+   68
+  ],
+  "omit": []
+ },
+ {
+  "sheet": "ControllerKeyImage.png",
+  "name": "controller-y",
+  "rect": [
+   225,
+   189,
+   69,
+   67
+  ],
+  "omit": []
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1381,
+   24,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-mystic-triangle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1431,
+   24,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-lightning-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1480,
+   24,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1332,
+   33,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1574,
+   37,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-blast",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1088,
+   49,
+   42,
+   39
+  ],
+  "omit": [],
+  "name": "badge-asterisk",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1186,
+   49,
+   42,
+   39
+  ],
+  "omit": [],
+  "name": "badge-framed-sword",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   892,
+   50,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-swirl",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   941,
+   50,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-waveform",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   990,
+   50,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-hammer",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1038,
+   50,
+   44,
+   38
+  ],
+  "omit": [],
+  "name": "badge-layers",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1137,
+   50,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-flower-trails",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1235,
+   51,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-reticle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1284,
+   51,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-target-ring",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1381,
+   80,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-case-cross",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1430,
+   80,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-boot",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1480,
+   80,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-party",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1332,
+   89,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-target-spin",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   885,
+   106,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-marked-profile",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   934,
+   106,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-glove",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   983,
+   106,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-counter-02",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1032,
+   106,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-present",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1081,
+   106,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-impact-down",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1130,
+   106,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-droplets",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1179,
+   106,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-counter-01",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1228,
+   107,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-radiant-profile",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1277,
+   116,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-freeze",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1431,
+   136,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-hooked-arrow",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1480,
+   136,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-plus",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1529,
+   136,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-cost-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1380,
+   142,
+   44,
+   38
+  ],
+  "omit": [],
+  "name": "badge-mask-sparkle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1578,
+   142,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-flower-plus",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1326,
+   145,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-cost-down",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1080,
+   160,
+   43,
+   40
+  ],
+  "omit": [],
+  "name": "badge-sword",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1129,
+   161,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-vehicle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   885,
+   162,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-cap",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   934,
+   162,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-console",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   983,
+   162,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-halo-person",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1032,
+   162,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-totem",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1179,
+   162,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-platform-strike",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1228,
+   164,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-crosshair",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1277,
+   172,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-cross",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   827,
+   183,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-timer",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1374,
+   190,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-glow",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1423,
+   192,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-ammo",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1473,
+   192,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-gold-shield",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1522,
+   192,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-swift-sword",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1571,
+   192,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-clover-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1326,
+   202,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-cost-lightning",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   973,
+   217,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-radiant",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   876,
+   218,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-ticket",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   924,
+   218,
+   44,
+   38
+  ],
+  "omit": [],
+  "name": "badge-target-person",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1023,
+   218,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-paired-profiles",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1072,
+   218,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-flower",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1121,
+   218,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-ex-ring",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1170,
+   218,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-wings",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1267,
+   219,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heal",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1218,
+   227,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-oblong",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   827,
+   238,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-radiant-mask",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1423,
+   246,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-cost-rewind",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1472,
+   248,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-starred-person",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1522,
+   248,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-solid",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1571,
+   248,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-time-minus",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1375,
+   254,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-zigzag",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1317,
+   266,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-unknown",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   876,
+   274,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-dot-grid",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   925,
+   274,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-keycard",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   974,
+   274,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-impact-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1023,
+   274,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-targeting",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1072,
+   274,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-double-bar",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1121,
+   274,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-swarm",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1170,
+   274,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-spark-flower",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1268,
+   275,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-cross-flare",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1218,
+   284,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-goggles",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   803,
+   295,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-bottle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1414,
+   301,
+   43,
+   48
+  ],
+  "omit": [],
+  "name": "badge-shield-violet",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1366,
+   302,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-purple",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1464,
+   304,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-balance",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1512,
+   304,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-cross-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1560,
+   304,
+   44,
+   47
+  ],
+  "omit": [],
+  "name": "badge-burst",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1317,
+   322,
+   42,
+   39
+  ],
+  "omit": [],
+  "name": "badge-ghost-purple",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   900,
+   329,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-flame",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   999,
+   329,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-tree",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   852,
+   330,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-crystals",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   950,
+   330,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-signal",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1048,
+   330,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-medal",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1097,
+   330,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-hex-return",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1146,
+   330,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-pistol-return",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1195,
+   340,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-barricade",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1244,
+   340,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-capsule",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1366,
+   357,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1415,
+   358,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-cyan",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1513,
+   358,
+   42,
+   49
+  ],
+  "omit": [],
+  "name": "badge-shield-red-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1464,
+   360,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-spiral-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1561,
+   360,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-droplets-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1611,
+   360,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-icy-shield",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1293,
+   369,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heal-spark",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   829,
+   386,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-crossed-orbits",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   878,
+   386,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-triangle-seal",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   927,
+   386,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-flower-seal",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   976,
+   386,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-signal-yellow",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1025,
+   386,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-shining-profile",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1074,
+   386,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-profile-target",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1123,
+   386,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-stamp",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1221,
+   395,
+   42,
+   39
+  ],
+  "omit": [],
+  "name": "badge-ex-cost-down",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1172,
+   396,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-oblong-split",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1440,
+   414,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-marked-shield",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1488,
+   416,
+   44,
+   48
+  ],
+  "omit": [],
+  "name": "badge-reticle-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1537,
+   416,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-glow-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1586,
+   416,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-book-down",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1636,
+   416,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-spiked-shield",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1341,
+   422,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-hearts",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1270,
+   434,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-medal-star",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1130,
+   452,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-lightning-split",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1179,
+   452,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-magnifier-star",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1416,
+   469,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-speed-sword",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1466,
+   470,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-yellow",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1564,
+   472,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-gold",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1613,
+   472,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-down",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1662,
+   472,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-target-arrow",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1368,
+   478,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-crossed-target",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1228,
+   490,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-flower-star",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1374,
+   525,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-eye-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1423,
+   525,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1326,
+   526,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-add-cost-down",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1473,
+   526,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-white",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1669,
+   527,
+   42,
+   48
+  ],
+  "omit": [],
+  "name": "badge-chevrons-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1522,
+   528,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-eye-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1571,
+   528,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-violet",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1620,
+   528,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-flames",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1277,
+   534,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-ex-plus",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1200,
+   545,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-backpack",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   900,
+   560,
+   78,
+   54
+  ],
+  "omit": [
+   [
+    894,
+    613,
+    63,
+    68
+   ]
+  ],
+  "name": "badge-ex",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1348,
+   581,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heart-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1446,
+   581,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-ammo-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1397,
+   582,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heal-sparks",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1494,
+   582,
+   48,
+   47
+  ],
+  "omit": [],
+  "name": "badge-ex-heal",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1543,
+   584,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-purple",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1592,
+   584,
+   44,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-cyan",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1642,
+   584,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-flames-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1691,
+   584,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-down",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1250,
+   589,
+   42,
+   39
+  ],
+  "omit": [],
+  "name": "badge-cost-null",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1299,
+   590,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-out",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1199,
+   602,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-missiles",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1344,
+   637,
+   45,
+   47
+  ],
+  "omit": [],
+  "name": "badge-hooked-arrow-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1395,
+   637,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-scales",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1542,
+   637,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-team",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1444,
+   638,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-crescent",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1492,
+   638,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-ammo-circle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1591,
+   640,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-ex-shatter",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1638,
+   640,
+   44,
+   47
+  ],
+  "omit": [],
+  "name": "badge-plus-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1689,
+   640,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-target-spin-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1248,
+   646,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-meter",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1297,
+   646,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-timer-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1199,
+   658,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-book-sparkle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1395,
+   694,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-crescent-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1443,
+   694,
+   44,
+   47
+  ],
+  "omit": [],
+  "name": "badge-target-glow",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1493,
+   694,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-wings-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1542,
+   694,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-reticle-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1591,
+   695,
+   42,
+   48
+  ],
+  "omit": [],
+  "name": "badge-weakness",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1639,
+   696,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heal-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1689,
+   696,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-team-aura",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1296,
+   701,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-stacked-bars",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1248,
+   702,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-wrapped-box",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1345,
+   702,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-strike",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1802,
+   707,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-slider-grid",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1372,
+   749,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-pickaxe",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1568,
+   749,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-plus-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1421,
+   750,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-ex-strike",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1518,
+   750,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heal-orbit",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1616,
+   752,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-ex-plus-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1666,
+   752,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-spiral-diamond",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1715,
+   752,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-profile-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1176,
+   758,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-map",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1225,
+   758,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-flag-star",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1273,
+   758,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-radiation",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1323,
+   758,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-timer-green",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1470,
+   758,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-lightning",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1811,
+   768,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-uv",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1402,
+   805,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-starred-person-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1548,
+   805,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-swift-sword-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1596,
+   805,
+   45,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-down-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1500,
+   806,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-cyan-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1647,
+   808,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-crosshair-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1696,
+   808,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-reticle-bold",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1745,
+   808,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-lightning-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1157,
+   814,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-spark-capsules",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1206,
+   814,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-gun",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1255,
+   814,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-target-allies",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1304,
+   814,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-crossed-tools",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1353,
+   814,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-projectile",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1451,
+   814,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-exclamation-purple",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1841,
+   839,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-cog",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1402,
+   861,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-radiant-profile-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1548,
+   861,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-book-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1597,
+   861,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-shield-solid-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1500,
+   862,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-crescent-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1647,
+   864,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-sword-red-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1696,
+   864,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heal-reticle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1743,
+   865,
+   45,
+   41
+  ],
+  "omit": [],
+  "name": "badge-unknown-gray",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1254,
+   869,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-cartridges",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1353,
+   869,
+   43,
+   39
+  ],
+  "omit": [],
+  "name": "badge-timer-gold",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1157,
+   870,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-projectiles",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1206,
+   870,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-wave",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1304,
+   870,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-bandage",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1450,
+   870,
+   44,
+   38
+  ],
+  "omit": [],
+  "name": "badge-bolt-purple",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1841,
+   884,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-orbital",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1439,
+   917,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-boot-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1536,
+   917,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-clock-cost",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1586,
+   917,
+   46,
+   47
+  ],
+  "omit": [],
+  "name": "badge-up-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1684,
+   920,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-case-up",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1733,
+   920,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-radiant-profile-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1782,
+   920,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-swift-strike",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1292,
+   925,
+   42,
+   39
+  ],
+  "omit": [],
+  "name": "badge-swift-bars",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1096,
+   926,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-heart-plus",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1145,
+   926,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-versus",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1194,
+   926,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-spark-trails",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1243,
+   926,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-traffic-signal",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1341,
+   926,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-hooded-eyes",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1390,
+   926,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-fire",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1488,
+   926,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-target-purple",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1635,
+   926,
+   43,
+   38
+  ],
+  "omit": [],
+  "name": "badge-face-cross",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1536,
+   973,
+   43,
+   47
+  ],
+  "omit": [],
+  "name": "badge-bloom",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1584,
+   973,
+   45,
+   47
+  ],
+  "omit": [],
+  "name": "badge-impact-star",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1635,
+   973,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-chevrons-red",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1439,
+   974,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-silhouette",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1684,
+   976,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-checked-shield",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1733,
+   976,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-heart-blue",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1782,
+   976,
+   42,
+   47
+  ],
+  "omit": [],
+  "name": "badge-radiant-head",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1096,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-hazard",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1145,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-projectiles-sparkle",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1194,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-cone",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1243,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-medical-book",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1292,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-sparkling-pet",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1341,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-rotating-box",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1390,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-column",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1488,
+   982,
+   42,
+   38
+  ],
+  "omit": [],
+  "name": "badge-bolt",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1878,
+   982,
+   44,
+   38
+  ],
+  "omit": [],
+  "name": "badge-chained-tools",
+  "group": "Combat effects"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1851,
+   652,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "violet-gem",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1929,
+   659,
+   48,
+   57
+  ],
+  "omit": [],
+  "name": "screw",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1705,
+   666,
+   67,
+   63
+  ],
+  "omit": [],
+  "name": "lemon",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1775,
+   666,
+   69,
+   64
+  ],
+  "omit": [],
+  "name": "cartridge-case",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1569,
+   677,
+   56,
+   69
+  ],
+  "omit": [],
+  "name": "sticker-sheet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1637,
+   679,
+   60,
+   67
+  ],
+  "omit": [],
+  "name": "rice-cake",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1863,
+   726,
+   41,
+   70
+  ],
+  "omit": [],
+  "name": "candy-cane",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1921,
+   730,
+   59,
+   61
+  ],
+  "omit": [],
+  "name": "whistle",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1492,
+   734,
+   67,
+   68
+  ],
+  "omit": [],
+  "name": "journal",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1709,
+   735,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "amber-gem",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1427,
+   736,
+   55,
+   67
+  ],
+  "omit": [],
+  "name": "doll",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1353,
+   741,
+   61,
+   70
+  ],
+  "omit": [],
+  "name": "booklet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1776,
+   740,
+   68,
+   61
+  ],
+  "omit": [],
+  "name": "pink-bun",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1065,
+   747,
+   68,
+   71
+  ],
+  "omit": [],
+  "name": "coin",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1145,
+   748,
+   50,
+   70
+  ],
+  "omit": [],
+  "name": "brush",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1211,
+   753,
+   61,
+   61
+  ],
+  "omit": [],
+  "name": "pennant",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1563,
+   752,
+   68,
+   68
+  ],
+  "omit": [],
+  "name": "sachet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1278,
+   759,
+   69,
+   58
+  ],
+  "omit": [],
+  "name": "conch",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1633,
+   761,
+   69,
+   48
+  ],
+  "omit": [],
+  "name": "weights",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1925,
+   798,
+   53,
+   71
+  ],
+  "omit": [],
+  "name": "tag",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1845,
+   804,
+   70,
+   59
+  ],
+  "omit": [],
+  "name": "cookie",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1491,
+   806,
+   69,
+   71
+  ],
+  "omit": [],
+  "name": "ticket-envelope",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   998,
+   809,
+   64,
+   59
+  ],
+  "omit": [],
+  "name": "pen",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1704,
+   809,
+   69,
+   69
+  ],
+  "omit": [],
+  "name": "banknote",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1776,
+   809,
+   67,
+   69
+  ],
+  "omit": [],
+  "name": "bandage",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1421,
+   810,
+   67,
+   65
+  ],
+  "omit": [],
+  "name": "token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1077,
+   820,
+   46,
+   71
+  ],
+  "omit": [],
+  "name": "stocking",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1138,
+   822,
+   65,
+   70
+  ],
+  "omit": [],
+  "name": "potion",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1352,
+   823,
+   62,
+   51
+  ],
+  "omit": [],
+  "name": "shell",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1567,
+   822,
+   62,
+   71
+  ],
+  "omit": [],
+  "name": "safety-pin",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1212,
+   825,
+   59,
+   63
+  ],
+  "omit": [],
+  "name": "rabbit-glove",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1633,
+   825,
+   68,
+   65
+  ],
+  "omit": [],
+  "name": "animal-coin",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1280,
+   827,
+   65,
+   60
+  ],
+  "omit": [],
+  "name": "pink-pouch",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   929,
+   841,
+   55,
+   60
+  ],
+  "omit": [],
+  "name": "goblet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1852,
+   877,
+   60,
+   61
+  ],
+  "omit": [],
+  "name": "point-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1420,
+   880,
+   69,
+   69
+  ],
+  "omit": [],
+  "name": "blue-crystals",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1918,
+   880,
+   68,
+   53
+  ],
+  "omit": [],
+  "name": "luggage-tags",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1498,
+   883,
+   57,
+   62
+  ],
+  "omit": [],
+  "name": "receipt",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1707,
+   882,
+   63,
+   69
+  ],
+  "omit": [],
+  "name": "ledger",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   0,
+   885,
+   69,
+   54
+  ],
+  "omit": [],
+  "name": "concert-ticket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   71,
+   884,
+   69,
+   54
+  ],
+  "omit": [],
+  "name": "pancakes",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   994,
+   886,
+   68,
+   53
+  ],
+  "omit": [],
+  "name": "marshmallow",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1781,
+   887,
+   60,
+   61
+  ],
+  "omit": [],
+  "name": "ink-stamp",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1349,
+   889,
+   69,
+   66
+  ],
+  "omit": [],
+  "name": "cloth-roll",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1284,
+   895,
+   59,
+   69
+  ],
+  "omit": [],
+  "name": "shopping-bag",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1145,
+   896,
+   52,
+   67
+  ],
+  "omit": [],
+  "name": "notes",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1635,
+   897,
+   65,
+   68
+  ],
+  "omit": [],
+  "name": "event-pass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1563,
+   903,
+   68,
+   56
+  ],
+  "omit": [],
+  "name": "blueprint",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   784,
+   910,
+   63,
+   64
+  ],
+  "omit": [],
+  "name": "file-folder",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1208,
+   911,
+   67,
+   38
+  ],
+  "omit": [],
+  "name": "admission-ticket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   856,
+   912,
+   62,
+   61
+  ],
+  "omit": [],
+  "name": "passport",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   144,
+   918,
+   65,
+   60
+  ],
+  "omit": [],
+  "name": "pillow",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   213,
+   918,
+   69,
+   59
+  ],
+  "omit": [],
+  "name": "stationery",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   287,
+   918,
+   63,
+   69
+  ],
+  "omit": [],
+  "name": "plush-box",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   923,
+   918,
+   68,
+   53
+  ],
+  "omit": [],
+  "name": "console",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   714,
+   945,
+   62,
+   65
+  ],
+  "omit": [],
+  "name": "frosted-cookies",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   356,
+   947,
+   67,
+   62
+  ],
+  "omit": [],
+  "name": "briefcase",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   73,
+   949,
+   62,
+   71
+  ],
+  "omit": [],
+  "name": "candy-bag",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   570,
+   948,
+   65,
+   59
+  ],
+  "omit": [],
+  "name": "sandwich",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1928,
+   949,
+   68,
+   63
+  ],
+  "omit": [],
+  "name": "envelope",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   426,
+   951,
+   69,
+   55
+  ],
+  "omit": [],
+  "name": "bento",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1007,
+   950,
+   43,
+   69
+  ],
+  "omit": [],
+  "name": "ink-bottle",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   3,
+   952,
+   64,
+   66
+  ],
+  "omit": [],
+  "name": "wooden-plaque",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   498,
+   953,
+   67,
+   48
+  ],
+  "omit": [],
+  "name": "egg",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   640,
+   952,
+   67,
+   52
+  ],
+  "omit": [],
+  "name": "whistle-red",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1495,
+   952,
+   61,
+   71
+  ],
+  "omit": [],
+  "name": "tablet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1716,
+   955,
+   65,
+   69
+  ],
+  "omit": [],
+  "name": "card-stack",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1791,
+   954,
+   57,
+   71
+  ],
+  "omit": [],
+  "name": "headband",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1422,
+   956,
+   65,
+   64
+  ],
+  "omit": [],
+  "name": "gold-coin",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1856,
+   956,
+   68,
+   47
+  ],
+  "omit": [],
+  "name": "hard-hat",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1356,
+   960,
+   55,
+   69
+  ],
+  "omit": [],
+  "name": "water-bottle",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1072,
+   967,
+   57,
+   67
+  ],
+  "omit": [],
+  "name": "checklist",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1210,
+   969,
+   63,
+   68
+  ],
+  "omit": [],
+  "name": "paw-coin",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1282,
+   971,
+   61,
+   62
+  ],
+  "omit": [],
+  "name": "pastry",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1572,
+   970,
+   69,
+   68
+  ],
+  "omit": [],
+  "name": "paper-bag",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1137,
+   972,
+   67,
+   61
+  ],
+  "omit": [],
+  "name": "pink-ticket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1643,
+   973,
+   69,
+   63
+  ],
+  "omit": [],
+  "name": "prawn",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   786,
+   980,
+   59,
+   71
+  ],
+  "omit": [],
+  "name": "festival-pass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   852,
+   983,
+   68,
+   66
+  ],
+  "omit": [],
+  "name": "white-pass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   149,
+   986,
+   57,
+   70
+  ],
+  "omit": [],
+  "name": "candelabra",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   219,
+   991,
+   58,
+   61
+  ],
+  "omit": [],
+  "name": "sprout-bag",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   286,
+   990,
+   66,
+   71
+  ],
+  "omit": [],
+  "name": "charm",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   924,
+   995,
+   67,
+   44
+  ],
+  "omit": [],
+  "name": "bank-draft",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   361,
+   1015,
+   55,
+   71
+  ],
+  "omit": [],
+  "name": "binoculars",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   430,
+   1015,
+   61,
+   70
+  ],
+  "omit": [],
+  "name": "ice-jar",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   572,
+   1015,
+   62,
+   71
+  ],
+  "omit": [],
+  "name": "blue-book",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   497,
+   1019,
+   69,
+   64
+  ],
+  "omit": [],
+  "name": "snack-wrapper",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1868,
+   1018,
+   65,
+   68
+  ],
+  "omit": [],
+  "name": "brass-tag",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1945,
+   1018,
+   53,
+   70
+  ],
+  "omit": [],
+  "name": "thread",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   710,
+   1021,
+   69,
+   58
+  ],
+  "omit": [],
+  "name": "red-pass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   999,
+   1024,
+   60,
+   67
+  ],
+  "omit": [],
+  "name": "flyer",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   640,
+   1026,
+   65,
+   51
+  ],
+  "omit": [],
+  "name": "stone",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1726,
+   1027,
+   66,
+   71
+  ],
+  "omit": [],
+  "name": "wrench",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1808,
+   1027,
+   47,
+   70
+  ],
+  "omit": [],
+  "name": "doll",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1436,
+   1029,
+   54,
+   64
+  ],
+  "omit": [],
+  "name": "milky-bottle",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1508,
+   1028,
+   57,
+   66
+  ],
+  "omit": [],
+  "name": "red-cards",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   5,
+   1030,
+   56,
+   57
+  ],
+  "omit": [],
+  "name": "vest",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1078,
+   1039,
+   44,
+   71
+  ],
+  "omit": [],
+  "name": "pen-black",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1359,
+   1039,
+   69,
+   58
+  ],
+  "omit": [],
+  "name": "doll-mask",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   72,
+   1040,
+   66,
+   39
+  ],
+  "omit": [],
+  "name": "sea-glass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1586,
+   1043,
+   62,
+   68
+  ],
+  "omit": [],
+  "name": "citrus-packet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1151,
+   1044,
+   59,
+   63
+  ],
+  "omit": [],
+  "name": "calendar",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1292,
+   1045,
+   62,
+   61
+  ],
+  "omit": [],
+  "name": "notepad",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1220,
+   1047,
+   63,
+   59
+  ],
+  "omit": [],
+  "name": "red-card-stack",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1653,
+   1054,
+   69,
+   46
+  ],
+  "omit": [],
+  "name": "banknote-blue",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   855,
+   1056,
+   64,
+   67
+  ],
+  "omit": [],
+  "name": "passport-red",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   146,
+   1059,
+   61,
+   69
+  ],
+  "omit": [],
+  "name": "crystal-rock",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   924,
+   1058,
+   67,
+   64
+  ],
+  "omit": [],
+  "name": "lace-cloth",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   788,
+   1061,
+   55,
+   55
+  ],
+  "omit": [],
+  "name": "cushion",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   214,
+   1064,
+   67,
+   60
+  ],
+  "omit": [],
+  "name": "wrapped-box",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   286,
+   1082,
+   66,
+   33
+  ],
+  "omit": [],
+  "name": "sunglasses",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   363,
+   1089,
+   49,
+   70
+  ],
+  "omit": [],
+  "name": "pump-bottle",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   431,
+   1088,
+   60,
+   70
+  ],
+  "omit": [],
+  "name": "kraft-envelope",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   570,
+   1089,
+   66,
+   70
+  ],
+  "omit": [],
+  "name": "blue-journal",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   645,
+   1091,
+   57,
+   66
+  ],
+  "omit": [],
+  "name": "data-card",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   509,
+   1093,
+   43,
+   59
+  ],
+  "omit": [],
+  "name": "shell-dark",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   711,
+   1094,
+   67,
+   61
+  ],
+  "omit": [],
+  "name": "worksheets",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   6,
+   1096,
+   59,
+   69
+  ],
+  "omit": [],
+  "name": "rose",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   72,
+   1096,
+   66,
+   69
+  ],
+  "omit": [],
+  "name": "green-book",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1001,
+   1097,
+   53,
+   68
+  ],
+  "omit": [],
+  "name": "character-pass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1954,
+   1096,
+   64,
+   59
+  ],
+  "omit": [],
+  "name": "supply-folder",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1881,
+   1099,
+   68,
+   58
+  ],
+  "omit": [],
+  "name": "leather-pouch",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1445,
+   1100,
+   60,
+   67
+  ],
+  "omit": [],
+  "name": "cake-square",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1513,
+   1104,
+   65,
+   59
+  ],
+  "omit": [],
+  "name": "disk-pack",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1741,
+   1106,
+   64,
+   59
+  ],
+  "omit": [],
+  "name": "folder-gold",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1812,
+   1106,
+   64,
+   59
+  ],
+  "omit": [],
+  "name": "folder-gray",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1369,
+   1108,
+   69,
+   65
+  ],
+  "omit": [],
+  "name": "fireworks",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1227,
+   1113,
+   69,
+   71
+  ],
+  "omit": [],
+  "name": "toy-rifle",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1300,
+   1113,
+   66,
+   71
+  ],
+  "omit": [],
+  "name": "lantern",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1168,
+   1116,
+   45,
+   65
+  ],
+  "omit": [],
+  "name": "lucky-doll",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1668,
+   1116,
+   67,
+   68
+  ],
+  "omit": [],
+  "name": "red-crystals",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1078,
+   1121,
+   62,
+   48
+  ],
+  "omit": [],
+  "name": "gold-ring",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1596,
+   1122,
+   69,
+   56
+  ],
+  "omit": [],
+  "name": "scroll",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   860,
+   1126,
+   53,
+   71
+  ],
+  "omit": [],
+  "name": "pamphlet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   927,
+   1128,
+   60,
+   69
+  ],
+  "omit": [],
+  "name": "ticket-bundle",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   784,
+   1132,
+   62,
+   62
+  ],
+  "omit": [],
+  "name": "crate",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   143,
+   1134,
+   67,
+   65
+  ],
+  "omit": [],
+  "name": "token-green",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   214,
+   1134,
+   67,
+   65
+  ],
+  "omit": [],
+  "name": "sparkle-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   294,
+   1140,
+   48,
+   62
+  ],
+  "omit": [],
+  "name": "crystal-blue",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   429,
+   1161,
+   61,
+   71
+  ],
+  "omit": [],
+  "name": "wax-seal",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   640,
+   1162,
+   67,
+   70
+  ],
+  "omit": [],
+  "name": "documents",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   355,
+   1164,
+   69,
+   66
+  ],
+  "omit": [],
+  "name": "blue-badge",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   497,
+   1164,
+   69,
+   66
+  ],
+  "omit": [],
+  "name": "silver-badge",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   713,
+   1165,
+   63,
+   64
+  ],
+  "omit": [],
+  "name": "purple-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   577,
+   1167,
+   50,
+   58
+  ],
+  "omit": [],
+  "name": "perfume",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1887,
+   1169,
+   67,
+   61
+  ],
+  "omit": [],
+  "name": "souvenir",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1957,
+   1169,
+   68,
+   58
+  ],
+  "omit": [],
+  "name": "fried-egg",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   3,
+   1171,
+   64,
+   65
+  ],
+  "omit": [],
+  "name": "helmet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   72,
+   1170,
+   67,
+   68
+  ],
+  "omit": [],
+  "name": "thermal-receipt",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1011,
+   1170,
+   56,
+   67
+  ],
+  "omit": [],
+  "name": "manga",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1456,
+   1172,
+   64,
+   69
+  ],
+  "omit": [],
+  "name": "packed-journal",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1527,
+   1174,
+   66,
+   66
+  ],
+  "omit": [],
+  "name": "star-gold",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1385,
+   1178,
+   65,
+   71
+  ],
+  "omit": [],
+  "name": "metal-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1747,
+   1178,
+   64,
+   62
+  ],
+  "omit": [],
+  "name": "wreath",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1816,
+   1183,
+   66,
+   53
+  ],
+  "omit": [],
+  "name": "calendar-grid",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1090,
+   1189,
+   58,
+   60
+  ],
+  "omit": [],
+  "name": "life-jacket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1172,
+   1191,
+   64,
+   60
+  ],
+  "omit": [],
+  "name": "cabin",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1247,
+   1192,
+   57,
+   59
+  ],
+  "omit": [],
+  "name": "die",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1608,
+   1192,
+   58,
+   61
+  ],
+  "omit": [],
+  "name": "lollipop",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1313,
+   1194,
+   67,
+   52
+  ],
+  "omit": [],
+  "name": "booklet-map",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1675,
+   1196,
+   65,
+   54
+  ],
+  "omit": [],
+  "name": "swim-ring",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   934,
+   1200,
+   68,
+   71
+  ],
+  "omit": [],
+  "name": "smartphone",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   853,
+   1203,
+   67,
+   64
+  ],
+  "omit": [],
+  "name": "card-fan",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   782,
+   1207,
+   67,
+   55
+  ],
+  "omit": [],
+  "name": "card-fan-green",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   143,
+   1208,
+   67,
+   59
+  ],
+  "omit": [],
+  "name": "expo-pass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   224,
+   1211,
+   49,
+   57
+  ],
+  "omit": [],
+  "name": "mushroom",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   284,
+   1218,
+   69,
+   55
+  ],
+  "omit": [],
+  "name": "gift-box",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   357,
+   1235,
+   66,
+   70
+  ],
+  "omit": [],
+  "name": "gift-ribbon",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   429,
+   1236,
+   64,
+   66
+  ],
+  "omit": [],
+  "name": "spray-can",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   649,
+   1237,
+   50,
+   65
+  ],
+  "omit": [],
+  "name": "soda-can",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   2,
+   1241,
+   65,
+   71
+  ],
+  "omit": [],
+  "name": "coin-hex",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   497,
+   1241,
+   69,
+   57
+  ],
+  "omit": [],
+  "name": "purple-powder",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   717,
+   1241,
+   56,
+   57
+  ],
+  "omit": [],
+  "name": "beach-ball",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1954,
+   1243,
+   68,
+   57
+  ],
+  "omit": [],
+  "name": "coupon",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   569,
+   1244,
+   68,
+   52
+  ],
+  "omit": [],
+  "name": "color-swatches",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1536,
+   1244,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "easel",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1017,
+   1247,
+   64,
+   58
+  ],
+  "omit": [],
+  "name": "strawberry-cake",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1884,
+   1249,
+   65,
+   65
+  ],
+  "omit": [],
+  "name": "collar",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   72,
+   1250,
+   68,
+   58
+  ],
+  "omit": [],
+  "name": "supply-case",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1391,
+   1251,
+   66,
+   71
+  ],
+  "omit": [],
+  "name": "jar",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1813,
+   1253,
+   65,
+   58
+  ],
+  "omit": [],
+  "name": "chocolate-card",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1462,
+   1256,
+   66,
+   48
+  ],
+  "omit": [],
+  "name": "bow-tie",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1177,
+   1261,
+   68,
+   69
+  ],
+  "omit": [],
+  "name": "amber-shards",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1680,
+   1260,
+   48,
+   71
+  ],
+  "omit": [],
+  "name": "candy-wrap",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1740,
+   1261,
+   69,
+   70
+  ],
+  "omit": [],
+  "name": "starfish",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1103,
+   1266,
+   61,
+   53
+  ],
+  "omit": [],
+  "name": "cake-slice",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1318,
+   1268,
+   69,
+   54
+  ],
+  "omit": [],
+  "name": "bouquet",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   867,
+   1273,
+   59,
+   70
+  ],
+  "omit": [],
+  "name": "key",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1247,
+   1273,
+   70,
+   43
+  ],
+  "omit": [],
+  "name": "rope",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   793,
+   1277,
+   67,
+   60
+  ],
+  "omit": [],
+  "name": "fish",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   144,
+   1278,
+   65,
+   70
+  ],
+  "omit": [],
+  "name": "packet-purple",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   946,
+   1284,
+   63,
+   49
+  ],
+  "omit": [],
+  "name": "pebble",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   286,
+   1286,
+   65,
+   64
+  ],
+  "omit": [],
+  "name": "bronze-coin",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   213,
+   1288,
+   68,
+   50
+  ],
+  "omit": [],
+  "name": "camera",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   516,
+   1307,
+   57,
+   71
+  ],
+  "omit": [],
+  "name": "tube",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   438,
+   1308,
+   66,
+   70
+  ],
+  "omit": [],
+  "name": "gold-ticket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   579,
+   1308,
+   68,
+   68
+  ],
+  "omit": [],
+  "name": "crackers",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   365,
+   1312,
+   68,
+   63
+  ],
+  "omit": [],
+  "name": "supply-stack",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   723,
+   1313,
+   62,
+   61
+  ],
+  "omit": [],
+  "name": "whistle-silver",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   651,
+   1314,
+   65,
+   57
+  ],
+  "omit": [],
+  "name": "telescope",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1,
+   1317,
+   67,
+   66
+  ],
+  "omit": [],
+  "name": "pink-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   72,
+   1317,
+   67,
+   66
+  ],
+  "omit": [],
+  "name": "green-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1854,
+   1319,
+   105,
+   89
+  ],
+  "omit": [],
+  "name": "blue-band",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1031,
+   1320,
+   64,
+   59
+  ],
+  "omit": [],
+  "name": "folder-black",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1457,
+   1327,
+   66,
+   65
+  ],
+  "omit": [],
+  "name": "sandwich-box",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1527,
+   1326,
+   69,
+   50
+  ],
+  "omit": [],
+  "name": "electronic-chip",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1598,
+   1326,
+   69,
+   54
+  ],
+  "omit": [],
+  "name": "concert-pass",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1109,
+   1331,
+   62,
+   71
+  ],
+  "omit": [],
+  "name": "battery-pair",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1247,
+   1332,
+   63,
+   71
+  ],
+  "omit": [],
+  "name": "mascot-charm",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1318,
+   1332,
+   61,
+   71
+  ],
+  "omit": [],
+  "name": "lucky-jar",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1390,
+   1332,
+   58,
+   70
+  ],
+  "omit": [],
+  "name": "paper-slip",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1770,
+   1337,
+   61,
+   64
+  ],
+  "omit": [],
+  "name": "wooden-baton",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1701,
+   1341,
+   59,
+   58
+  ],
+  "omit": [],
+  "name": "macaron",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   877,
+   1347,
+   60,
+   67
+  ],
+  "omit": [],
+  "name": "scooter",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   965,
+   1346,
+   52,
+   71
+  ],
+  "omit": [],
+  "name": "stopwatch",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   802,
+   1349,
+   67,
+   63
+  ],
+  "omit": [],
+  "name": "mint-paper",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   227,
+   1353,
+   41,
+   65
+  ],
+  "omit": [],
+  "name": "energy",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   142,
+   1354,
+   69,
+   66
+  ],
+  "omit": [],
+  "name": "bolt-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   294,
+   1359,
+   69,
+   65
+  ],
+  "omit": [],
+  "name": "gold-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   448,
+   1380,
+   64,
+   70
+  ],
+  "omit": [],
+  "name": "magenta-token",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   593,
+   1380,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "gray-gem",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   664,
+   1380,
+   60,
+   71
+  ],
+  "omit": [],
+  "name": "cyan-gem",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   736,
+   1383,
+   57,
+   65
+  ],
+  "omit": [],
+  "name": "headphones",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   376,
+   1385,
+   67,
+   60
+  ],
+  "omit": [],
+  "name": "golden-ticket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   78,
+   1387,
+   53,
+   71
+  ],
+  "omit": [],
+  "name": "student-doll",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1587,
+   1390,
+   105,
+   90
+  ],
+  "omit": [],
+  "name": "blue-armband",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   0,
+   1394,
+   69,
+   58
+  ],
+  "omit": [],
+  "name": "wooden-box",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   517,
+   1394,
+   69,
+   45
+  ],
+  "omit": [],
+  "name": "voucher",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1035,
+   1399,
+   68,
+   48
+  ],
+  "omit": [],
+  "name": "banknote-green",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1462,
+   1400,
+   58,
+   66
+  ],
+  "omit": [],
+  "name": "rocket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1173,
+   1407,
+   68,
+   65
+  ],
+  "omit": [],
+  "name": "brown-book",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1320,
+   1407,
+   54,
+   69
+  ],
+  "omit": [],
+  "name": "checkered-flag",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1391,
+   1408,
+   58,
+   66
+  ],
+  "omit": [],
+  "name": "fortune-slip",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1245,
+   1412,
+   65,
+   61
+  ],
+  "omit": [],
+  "name": "clam",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   971,
+   1421,
+   56,
+   67
+  ],
+  "omit": [],
+  "name": "mascot-sprout",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   227,
+   1423,
+   64,
+   71
+  ],
+  "omit": [],
+  "name": "purple-drink",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   161,
+   1425,
+   52,
+   68
+  ],
+  "omit": [],
+  "name": "glass-jar",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   815,
+   1426,
+   69,
+   57
+  ],
+  "omit": [],
+  "name": "fan",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   887,
+   1428,
+   68,
+   58
+  ],
+  "omit": [],
+  "name": "headset",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   309,
+   1430,
+   60,
+   67
+  ],
+  "omit": [],
+  "name": "comic-books",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   396,
+   1455,
+   56,
+   68
+  ],
+  "omit": [],
+  "name": "film-strips",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   533,
+   1454,
+   65,
+   69
+  ],
+  "omit": [],
+  "name": "music-notebook",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   752,
+   1455,
+   56,
+   68
+  ],
+  "omit": [],
+  "name": "stationery-envelope",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   674,
+   1457,
+   68,
+   64
+  ],
+  "omit": [],
+  "name": "mascot-plush",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   463,
+   1459,
+   64,
+   58
+  ],
+  "omit": [],
+  "name": "cake-slice-strawberry",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1101,
+   1470,
+   68,
+   53
+  ],
+  "omit": [],
+  "name": "wrapped-ticket",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1246,
+   1479,
+   63,
+   69
+  ],
+  "omit": [],
+  "name": "corn-dog",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1173,
+   1485,
+   68,
+   58
+  ],
+  "omit": [],
+  "name": "stitched-badge",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1386,
+   1484,
+   69,
+   60
+  ],
+  "omit": [],
+  "name": "sheet-music",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1102,
+   1534,
+   66,
+   71
+  ],
+  "omit": [],
+  "name": "bottled-soda",
+  "group": "Item art"
+ }
+]

@@ -1,0 +1,80 @@
+const {chromium} = require('playwright');
+const assert = require('node:assert/strict');
+const {pathToFileURL} = require('node:url');
+(async () => {
+  const browser = await chromium.launch({executablePath:process.env.CHROME_BIN || undefined,headless:true});
+  try {
+    const page = await browser.newPage({acceptDownloads:true});
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    await page.goto(process.env.BLUE_TEST_URL || pathToFileURL(process.cwd()+'/index.html').href);
+    assert.equal(await page.locator('.card').count(),72);
+    await page.getByRole('button',{name:'Next',exact:true}).click();
+    assert.match(await page.locator('#page').innerText(),/^2 /);
+    await page.locator('#query').fill('quick formation');
+    await page.locator('.card').click();
+    await page.locator('#sample').evaluate(img => img.decode());
+    assert.equal(await page.locator('#name').innerText(),'common-quick-formation');
+    assert.equal(await page.locator('#sample').evaluate(img=>img.naturalWidth),85);
+    if (!process.env.BLUE_TEST_URL) {
+      const pop = page.waitForEvent('popup');
+      await page.locator('#vector').click();
+      const file = await pop;
+      await file.waitForLoadState();
+      assert.equal(await file.locator('svg').count(), 1);
+      await file.close();
+    } else {
+    const save = page.waitForEvent('download');
+    await page.locator('#vector').click();
+    assert.equal((await save).suggestedFilename(),'quick-formation.svg');
+    }
+    await page.keyboard.press('Escape');
+    await page.locator('#query').fill('zzzzmissing');
+    assert.equal(await page.locator('.card').count(),0);
+    await page.locator('#collection').selectOption({label:'Item art'});
+    await page.locator('#query').fill('Keystone Piece');
+    assert.ok(await page.locator('.card').count());
+    await page.locator('#collection').selectOption({label:'Source sheets'});
+    await page.locator('#query').fill('Common');
+    await page.locator('.card').click();
+    await page.locator('#sample').evaluate(img => img.decode());
+    await page.locator('#cx').fill('2091');
+    await page.locator('#cy').fill('673');
+    await page.locator('#cw').fill('79');
+    await page.locator('#ch').fill('83');
+    assert.match(await page.locator('#snippet').inputValue(),/-2091px -673px/);
+    await page.keyboard.press('Escape');
+    await page.locator('#collection').selectOption({label:'UI glyphs'});
+    await page.locator('#query').fill('');
+    await page.setViewportSize({width:360,height:780});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=360));
+    await page.locator('#light').check();
+    const mask = await page.evaluate(async () => {
+      const link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = 'icons.css';
+      await new Promise((resolve,reject) => {
+        link.onload = resolve;
+        link.onerror = reject;
+        document.head.append(link);
+      });
+      const span = document.createElement('span');
+      span.className = 'ba-icon ba-mask ba-common-gifts';
+      document.body.append(span);
+      return getComputedStyle(span).maskImage;
+    });
+    assert.match(mask,/common-gifts.webp/);
+    const count=await page.evaluate(async()=>{
+      const files = [...icons.map(i=>i.file),...icons.flatMap(i=>i.vector?[i.vector]:[]),...sheets.map(s=>'atlas/'+s)];
+      for(let i=0;i<files.length;i+=40){
+        await Promise.all(files.slice(i,i+40).map(async file=>{
+          const img=new Image();img.src=file;await img.decode();
+          if(!img.naturalWidth)throw Error(file);
+        }));
+      }
+      return files.length;
+    });
+    assert.deepEqual(errors,[]);
+    console.log('Chrome decoded',count,'images. Search, item names, paging, dialog, SVG access, CSS mask, atlas crop and mobile layout passed.');
+  } finally {await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1});
