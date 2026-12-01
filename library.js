@@ -69,7 +69,8 @@ function render() {
     thumb.append(image);
     const caption = document.createElement('span');
     caption.className = 'caption';
-    caption.textContent = icon.id;
+    const label = icon.id.replace(/^common-/, '').replaceAll('-', ' ');
+    caption.textContent = label[0].toUpperCase() + label.slice(1);
     button.title = icon.id;
     button.append(thumb, caption);
     button.onclick = () => show(icon);
