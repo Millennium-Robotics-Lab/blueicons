@@ -38,7 +38,13 @@ for (const label of [all, 'UI glyphs', ...groups.filter(g => g !== 'UI glyphs'),
 }
 const normalized = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
 for (const icon of [...icons, ...atlasIcons]) {
-  icon.search = normalized([icon.id, icon.tags, ...icon.origins].join(' '));
+  const sprite = icon.spriteNames?.[0];
+  if (sprite) {
+    const words = sprite.replace(/([a-z0-9])([A-Z])/g, '$1 $2').replaceAll('_', ' ');
+    icon.label = icon.cropStatus === 'mixed' ? 'Mixed sprite crop' :
+      words + (icon.cropStatus === 'detail' ? ' (detail)' : '');
+  }
+  icon.search = normalized([icon.id, icon.tags, icon.label, ...icon.origins].join(' '));
 }
 const common = icon => icon.id.startsWith('common-') && icon.groups.includes('UI glyphs');
 icons.sort((a, b) => Number(common(b)) - Number(common(a)) || a.id.localeCompare(b.id, 'en'));
@@ -86,8 +92,8 @@ function appendBatch() {
     const caption = document.createElement('span');
     caption.className = 'caption';
     const label = icon.id.replace(/^common-/, '').replaceAll('-', ' ');
-    caption.textContent = label[0].toUpperCase() + label.slice(1);
-    button.title = icon.id;
+    caption.textContent = icon.label || label[0].toUpperCase() + label.slice(1);
+    button.title = icon.label || icon.id;
     button.append(thumb, caption);
     button.onclick = () => show(icon);
     batch.append(button);
@@ -127,9 +133,11 @@ function show(icon) {
     crop();
   } : null;
   sample.src = icon.file;
-  byId('name').textContent = icon.id;
+  byId('name').textContent = icon.spriteNames ?
+    (icon.cropStatus === 'mixed' ? 'Mixed sprite crop' : icon.spriteNames[0]) : icon.id;
   const origin = icon.origins[0];
-  const labelSource = origin.startsWith('uis/atlas/') && !isSheet ? 'Blueicons crop label' :
+  const labelSource = icon.spriteNames ?
+    ({sprite: 'JP client sprite name', detail: 'Detail of a JP client sprite', mixed: 'Contains multiple JP client sprites'})[icon.cropStatus] :
     origin.startsWith('Schale DB / ') ? 'Schale DB item name' : 'Source filename';
   byId('meta').textContent = [...icon.groups, ...(icon.size ? [icon.size.join(' × ') + ' px'] : []), labelSource].join(' · ');
   byId('snippet').value = '<img src="' + assetUrl + '" width="24" alt="">';
@@ -145,7 +153,8 @@ function show(icon) {
   }
   byId('vector').hidden = !icon.vector;
   if (icon.vector) byId('vector').href = icon.vector;
-  byId('origins').replaceChildren(...icon.origins.map(path => {
+  const records = [...icon.origins, ...(icon.spriteNames || [])];
+  byId('origins').replaceChildren(...records.map(path => {
     const li = document.createElement('li');
     li.textContent = path;
     return li;

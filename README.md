@@ -48,7 +48,21 @@ The source sheets cover shared menus, combat, controllers, shops, events, raids,
 
 The standalone selection includes files with `icon` in their names, skill and buff folders, school symbols, emoticons, combat styles, equipment, item art, furniture, and named button and arrow assets. The full subtree inventory is in `sources/jp-ui-paths.json`. The selected paths and Git blob hashes are in `sources/jp-selection.json` and `sources/jp-blobs.json`. These inventories describe the JP snapshot. Character portraits, backgrounds, and effects outside the selected paths can still contain visual symbols.
 
-The JP export contains packed PNG sheets without a sprite rectangle table in `uis/atlas/`. We assigned descriptive names to reviewed crops. Some composite sprites, text, panel fragments, and other artwork remain on the sheets. Choose **Source sheets** to inspect original pixels and copy CSS for another rectangle. The gallery accepts source pixel coordinates from the top-left corner.
+### Atlas label audit
+
+The original extraction recorded crop rectangles, excluded components and visual labels. It did not record a justification for each visual identification. The retrospective audit reads the Japanese client’s serialized atlas tables for the same game version. The gallery now displays native sprite identifiers. Existing URLs, CSS classes and search aliases retain their published identifiers.
+
+The audit compares each published crop with the sheet at its recorded coordinates. It checks all four channels for every crop pixel with alpha ≥ 128. A sprite match covers all of the native rectangle’s foreground pixels at that threshold. A detail covers a subset. A mixed crop intersects more than one named sprite. This establishes sprite membership, not a localized button name.
+
+| Result | Crop records |
+| --- | ---: |
+| One sprite, full foreground | 1,061 |
+| Detail of one sprite | 80 |
+| Mixed crop with two named sprites | 3 |
+
+Each [decision record](sources/label-audit.json) includes the previous label, original published ID, crop rectangle, matched client names and foreground counts. The [native tables](sources/jp-atlas-sprites.json) retain the bundle member names, SHA-256 hashes and 2,720 sprite rectangles across all 25 sheets.
+
+Run `python tools/audit_labels.py` to recompute the decisions offline with Pillow. To re-extract the native tables, download the catalog and its two metadata packs into one directory. Install UnityPy 1.25.4 and run `python tools/extract_sprite_names.py /path/to/packs`. The extractor checks the pinned catalog hash and each pack’s size and CRC32. [Catalog](https://prod-clientpatch.bluearchiveyostar.com/r98_m81s8lujoe758v7hx7q3/Android_PatchPack/BundlePackingInfo.json) · [Atlas pack](https://prod-clientpatch.bluearchiveyostar.com/r98_m81s8lujoe758v7hx7q3/Android_PatchPack/FullPatch_148.zip) · [Prologue pack](https://prod-clientpatch.bluearchiveyostar.com/r98_m81s8lujoe758v7hx7q3/Android_PatchPack/FullPatch_Prologue_001.zip)
 
 Every WebP preserves its source colors and aspect ratio. The builder trims transparent margins, normalizes hidden RGB, and hashes the dimensions and RGBA pixels. Exact matches share a file and retain their aliases. Different resolutions, tints, and antialiasing remain separate. Collection counts can overlap when multiple source collections reference the same pixels.
 

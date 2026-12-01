@@ -126,14 +126,29 @@ def build(jp, items):
 
     catalog = list(entries.values())
     (ROOT / 'manifest.json').write_text(json.dumps(catalog, ensure_ascii=False, indent=1))
+    publish_index(catalog)
+
+
+def publish_index(catalog):
+    decisions = {(r['sheet'], tuple(r['crop'])): r for r in read('label-audit.json')['decisions']}
     index = []
     for entry in catalog:
         sources = entry['sources']
         names = {s['name'] for s in sources}
         names.update(i['Name'] for s in sources for i in s.get('items', []))
+        trace = {}
+        for source in sources:
+            if 'rect' not in source:
+                continue
+            decision = decisions[Path(source['path']).name, tuple(source['rect'])]
+            assert decision['file'] == entry['file'] and decision['previousLabel'] == source['name']
+            sprite_names = [match['sprite'] for match in decision['matches']]
+            names.update(sprite_names)
+            if source is sources[0]:
+                trace = dict(spriteNames=sprite_names, cropStatus=decision['status'])
         tags = ' '.join(sorted(names | {s.get('motif', '') for s in sources} |
                                {s.get('schale', '') for s in sources}))
-        index.append(dict(id=entry['id'], file=entry['file'], tags=tags.strip(),
+        index.append(dict(**trace, id=entry['id'], file=entry['file'], tags=tags.strip(),
                           groups=sorted({s['group'] for s in sources}),
                           size=[entry['width'], entry['height']],
                           origins=[s.get('path') or 'Schale DB / ' + s['schale'] for s in sources],

@@ -44,11 +44,11 @@ const {pathToFileURL} = require('node:url');
     assert.deepEqual(await brand.boundingBox(), initialBrand);
     assert.deepEqual(await collections.boundingBox(), initialCollections);
     assert.equal(await firstCard.evaluate(node => node === document.querySelector('.card')), true);
-    assert.equal(await cards.evaluateAll(nodes => new Set(nodes.map(node => node.title)).size), total);
+    assert.equal(await cards.evaluateAll(nodes => new Set(nodes.map(node => node.querySelector('img').src)).size), total);
     await page.locator('#query').fill('quick formation');
     await page.locator('.card').click();
     await page.locator('#sample').evaluate(img => img.decode());
-    assert.equal(await page.locator('#name').innerText(),'common-quick-formation');
+    assert.equal(await page.locator('#name').innerText(),'Common_Icon_Formation_Edit');
     assert.equal(await page.locator('#sample').evaluate(img=>img.naturalWidth),85);
     if (!process.env.BLUE_TEST_URL) {
       const pop = page.waitForEvent('popup');
