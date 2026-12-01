@@ -10,13 +10,21 @@ const {pathToFileURL} = require('node:url');
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(process.env.BLUE_TEST_URL || pathToFileURL(process.cwd()+'/index.html').href);
-    for (const asset of ['library.js','library.css']) {
+    for (const asset of ['library.js','library.css','theme.js']) {
       const digest = createHash('sha256').update(readFileSync(asset)).digest('hex').slice(0,12);
       const reference = asset.endsWith('.js') ? 'script[src]' : 'link[href]';
       assert.ok(await page.locator(reference).evaluateAll((nodes, name) =>
         nodes.some(node => (node.getAttribute('src') || node.getAttribute('href')) === name),
         asset + '?v=' + digest), 'Update the asset version in index.html for ' + asset);
     }
+    const toggle = page.getByRole('switch', {name:'Dark mode'});
+    await page.emulateMedia({colorScheme:'dark'});
+    await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark');
+    assert.ok(await toggle.isChecked());
+    await toggle.uncheck();
+    await page.reload();
+    assert.equal(await toggle.isChecked(), false);
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
     const cards = page.locator('.card');
     const total = parseInt(await page.locator('#count').innerText(), 10);
     const brand = page.locator('.brand');
@@ -74,6 +82,8 @@ const {pathToFileURL} = require('node:url');
     await page.locator('#query').fill('');
     await page.setViewportSize({width:360,height:780});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=360));
+    await toggle.check();
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
     await page.locator('#light').check();
     const mask = await page.evaluate(async () => {
       const link = document.createElement('link');
