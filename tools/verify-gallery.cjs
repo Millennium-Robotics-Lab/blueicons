@@ -8,9 +8,19 @@ const {pathToFileURL} = require('node:url');
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(process.env.BLUE_TEST_URL || pathToFileURL(process.cwd()+'/index.html').href);
-    assert.equal(await page.locator('.card').count(),72);
-    await page.getByRole('button',{name:'Next',exact:true}).click();
-    assert.match(await page.locator('#page').innerText(),/^2 /);
+    const cards = page.locator('.card');
+    const total = parseInt(await page.locator('#count').innerText(), 10);
+    const firstCard = await cards.first().elementHandle();
+    let rendered = await cards.count();
+    assert.ok(rendered > 0 && rendered < total);
+    while (rendered < total) {
+      await cards.last().scrollIntoViewIfNeeded();
+      await page.waitForFunction(previous => document.querySelector('#grid').childElementCount > previous, rendered);
+      rendered = await cards.count();
+    }
+    assert.equal(rendered, total);
+    assert.equal(await firstCard.evaluate(node => node === document.querySelector('.card')), true);
+    assert.equal(await cards.evaluateAll(nodes => new Set(nodes.map(node => node.title)).size), total);
     await page.locator('#query').fill('quick formation');
     await page.locator('.card').click();
     await page.locator('#sample').evaluate(img => img.decode());
@@ -75,6 +85,6 @@ const {pathToFileURL} = require('node:url');
       return files.length;
     });
     assert.deepEqual(errors,[]);
-    console.log('Chrome decoded',count,'images. Search, item names, paging, dialog, SVG access, CSS mask, atlas crop and mobile layout passed.');
+    console.log('Chrome decoded',count,'images. Search, item names, infinite scroll, dialog, SVG access, CSS mask, atlas crop and mobile layout passed.');
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});

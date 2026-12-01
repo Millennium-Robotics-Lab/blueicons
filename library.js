@@ -4,7 +4,7 @@ const collection = byId('collection');
 const query = byId('query');
 const grid = byId('grid');
 const dialog = byId('details');
-const pageSize = 72;
+const batchSize = 72;
 const groups = [...new Set(icons.flatMap(icon => icon.groups))].sort();
 const atlasGroup = 'Source sheets';
 const all = 'All icons';
@@ -33,10 +33,17 @@ for (const icon of [...icons, ...atlasIcons]) {
 }
 const common = icon => icon.id.startsWith('common-') && icon.groups.includes('UI glyphs');
 icons.sort((a, b) => Number(common(b)) - Number(common(a)) || a.id.localeCompare(b.id, 'en'));
-let current = 0;
 let matches = [];
+const moreResults = new IntersectionObserver(entries => {
+  if (entries.some(entry => entry.isIntersecting && entry.target === grid.lastElementChild)) {
+    appendBatch();
+  }
+}, {rootMargin: '0px 0px 400px 0px'});
+
 function filter() {
-  current = 0;
+  moreResults.disconnect();
+  grid.replaceChildren();
+  window.scrollTo(0, 0);
   const group = collection.value;
   byId('active-group').textContent = group;
   for (const [label, button] of categoryButtons) {
@@ -47,17 +54,17 @@ function filter() {
   matches = source.filter(icon =>
     (group === all || icon.groups.includes(group)) && tokens.every(t => icon.search.includes(t))
   );
-  render();
-}
-function render() {
-  const pages = Math.ceil(matches.length / pageSize);
   byId('count').textContent = matches.length.toLocaleString() + ' ' +
     (collection.value === atlasGroup ? 'sheets' : 'icons');
-  byId('page').textContent = pages ? (current + 1) + ' / ' + pages : 'No matches';
-  byId('previous').disabled = current === 0;
-  byId('next').disabled = current + 1 >= pages;
-  grid.replaceChildren();
-  for (const icon of matches.slice(current * pageSize, (current + 1) * pageSize)) {
+  byId('empty').hidden = matches.length > 0;
+  appendBatch();
+}
+
+function appendBatch() {
+  moreResults.disconnect();
+  const start = grid.childElementCount;
+  const batch = document.createDocumentFragment();
+  for (const icon of matches.slice(start, start + batchSize)) {
     const button = document.createElement('button');
     button.className = 'card' + (icon.size ? '' : ' atlas');
     const thumb = document.createElement('span');
@@ -74,8 +81,10 @@ function render() {
     button.title = icon.id;
     button.append(thumb, caption);
     button.onclick = () => show(icon);
-    grid.append(button);
+    batch.append(button);
   }
+  grid.append(batch);
+  if (grid.childElementCount < matches.length) moreResults.observe(grid.lastElementChild);
 }
 function show(icon) {
   const sample = byId('sample');
@@ -152,8 +161,6 @@ byId('copy').onclick = async () => {
 };
 query.oninput = collection.onchange = filter;
 byId('filters').onsubmit = event => event.preventDefault();
-byId('previous').onclick = () => { current--; render(); grid.scrollIntoView(); };
-byId('next').onclick = () => { current++; render(); grid.scrollIntoView(); };
 byId('light').onchange = event => document.body.classList.toggle('light', event.target.checked);
 dialog.querySelector('.close').onclick = () => dialog.close();
 byId('snippet').onclick = event => event.target.select();
