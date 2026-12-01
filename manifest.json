@@ -396,7 +396,7 @@
   ]
  },
  {
-  "id": "common-rabbit",
+  "id": "common-arona",
   "group": "UI glyphs",
   "file": "icons/ui-glyphs/common-rabbit.webp",
   "width": 101,
@@ -411,9 +411,10 @@
      101,
      129
     ],
-    "motif": "rabbit",
-    "name": "common-rabbit",
-    "group": "UI glyphs"
+    "motif": "arona",
+    "name": "common-arona",
+    "group": "UI glyphs",
+    "publishedId": "common-rabbit"
    }
   ]
  },

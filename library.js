@@ -128,7 +128,10 @@ function show(icon) {
   } : null;
   sample.src = icon.file;
   byId('name').textContent = icon.id;
-  byId('meta').textContent = [...icon.groups, ...(icon.size ? [icon.size.join(' × ') + ' px'] : [])].join(' · ');
+  const origin = icon.origins[0];
+  const labelSource = origin.startsWith('uis/atlas/') && !isSheet ? 'Blueicons crop label' :
+    origin.startsWith('Schale DB / ') ? 'Schale DB item name' : 'Source filename';
+  byId('meta').textContent = [...icon.groups, ...(icon.size ? [icon.size.join(' × ') + ' px'] : []), labelSource].join(' · ');
   byId('snippet').value = '<img src="' + assetUrl + '" width="24" alt="">';
   byId('download').href = icon.file;
   for (const [id, format] of [['download', 'image'], ['vector', 'SVG']]) {

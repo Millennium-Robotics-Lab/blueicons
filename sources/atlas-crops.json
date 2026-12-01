@@ -220,7 +220,8 @@
    129
   ],
   "omit": [],
-  "name": "rabbit"
+  "name": "arona",
+  "publishedId": "common-rabbit"
  },
  {
   "sheet": "Common.png",

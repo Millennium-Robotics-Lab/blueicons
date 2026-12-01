@@ -60,6 +60,8 @@ def crops():
             img = Image.fromarray(data)
             name = r.get('reference', r['name'])
             source = dict(path='uis/atlas/' + sheet, rect=r['rect'], motif=r['name'])
+            if 'publishedId' in r:
+                source['publishedId'] = r['publishedId']
             if 'reference' in r:
                 img = Image.open(ROOT / 'sources/reference' / (name + '.png'))
                 source['vector'] = 'vectors/icons/' + name + '.svg'
@@ -102,7 +104,8 @@ def build(jp, items):
         if icon_id in used_ids:
             icon_id += '-' + digest[:8]
         used_ids.add(icon_id)
-        path = f'icons/{slug(group)}/{icon_id}.webp'
+        file_id = source.get('publishedId', icon_id)
+        path = f'icons/{slug(group)}/{file_id}.webp'
         dest = ROOT / path
         dest.parent.mkdir(parents=True, exist_ok=True)
         Image.fromarray(arr).save(dest, lossless=True, method=2)
@@ -142,6 +145,7 @@ def build(jp, items):
     ]
     for entry in catalog:
         names = {s['name'] for s in entry['sources'] if s['group'] == 'UI glyphs'}
+        names.update(s['publishedId'] for s in entry['sources'] if 'publishedId' in s and s['group'] == 'UI glyphs')
         for name in sorted(names):
             css.append(f'.ba-{name} {{ --ba-image:url("{entry["file"]}"); }}')
     (ROOT / 'icons.css').write_text('\n'.join(css) + '\n')

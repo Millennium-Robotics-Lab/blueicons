@@ -10,7 +10,7 @@ const {pathToFileURL} = require('node:url');
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(process.env.BLUE_TEST_URL || pathToFileURL(process.cwd()+'/index.html').href);
-    for (const asset of ['library.js','library.css','theme.js']) {
+    for (const asset of ['catalog.js','library.js','library.css','theme.js']) {
       const digest = createHash('sha256').update(readFileSync(asset)).digest('hex').slice(0,12);
       const reference = asset.endsWith('.js') ? 'script[src]' : 'link[href]';
       assert.ok(await page.locator(reference).evaluateAll((nodes, name) =>
