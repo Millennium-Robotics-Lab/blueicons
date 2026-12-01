@@ -15,6 +15,18 @@ const atlasIcons = sheets.map(sheet => ({
   id: sheet.slice(0, -4), file: 'atlas/' + sheet, groups: [atlasGroup],
   tags: sheet, origins: ['uis/atlas/' + sheet]
 }));
+const categoryButtons = new Map();
+for (const label of [all, 'UI glyphs', ...groups.filter(g => g !== 'UI glyphs'), atlasGroup]) {
+  const button = document.createElement('button');
+  const total = label === atlasGroup ? sheets.length : label === all ? icons.length :
+    icons.filter(icon => icon.groups.includes(label)).length;
+  const count = document.createElement('small');
+  count.textContent = total.toLocaleString();
+  button.append(label, count);
+  button.onclick = () => { collection.value = label; filter(); };
+  byId('categories').append(button);
+  categoryButtons.set(label, button);
+}
 const normalized = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
 for (const icon of [...icons, ...atlasIcons]) {
   icon.search = normalized([icon.id, icon.tags, ...icon.origins].join(' '));
@@ -26,6 +38,10 @@ let matches = [];
 function filter() {
   current = 0;
   const group = collection.value;
+  byId('active-group').textContent = group;
+  for (const [label, button] of categoryButtons) {
+    button.setAttribute('aria-pressed', String(label === group));
+  }
   const tokens = normalized(query.value).trim().split(/\s+/);
   const source = group === atlasGroup ? atlasIcons : icons;
   matches = source.filter(icon =>
@@ -54,6 +70,7 @@ function render() {
     const caption = document.createElement('span');
     caption.className = 'caption';
     caption.textContent = icon.id;
+    button.title = icon.id;
     button.append(thumb, caption);
     button.onclick = () => show(icon);
     grid.append(button);
@@ -62,6 +79,8 @@ function render() {
 function show(icon) {
   const sample = byId('sample');
   const isSheet = !icon.size;
+  const assetUrl = location.protocol === 'file:' ? icon.file : new URL(icon.file, location.href).href;
+  byId('copy').textContent = 'Copy HTML';
   byId('sheet-tools').hidden = !isSheet;
   const fields = ['cx', 'cy', 'cw', 'ch'].map(byId);
   function crop() {
@@ -71,7 +90,7 @@ function show(icon) {
     const preview = byId('crop-preview').firstElementChild;
     preview.hidden = !valid;
     const style = valid ? 'display:inline-block;width:' + w + 'px;height:' + h +
-      'px;background:url(' + icon.file + ') -' + x + 'px -' + y + 'px no-repeat' : '';
+      'px;background:url(' + assetUrl + ') -' + x + 'px -' + y + 'px no-repeat' : '';
     preview.style.cssText = style;
     byId('snippet').value = valid ? '<span aria-hidden="true" style="' + style + '"></span>' :
       'Enter a rectangle inside the sheet.';
@@ -91,7 +110,7 @@ function show(icon) {
   sample.src = icon.file;
   byId('name').textContent = icon.id;
   byId('meta').textContent = [...icon.groups, ...(icon.size ? [icon.size.join(' × ') + ' px'] : [])].join(' · ');
-  byId('snippet').value = '<img src="' + icon.file + '" width="24" alt="">';
+  byId('snippet').value = '<img src="' + assetUrl + '" width="24" alt="">';
   byId('download').href = icon.file;
   for (const [id, format] of [['download', 'image'], ['vector', 'SVG']]) {
     const link = byId(id);
@@ -111,6 +130,25 @@ function show(icon) {
   }));
   dialog.showModal();
 }
+byId('scale').oninput = event => document.body.style.setProperty('--size', event.target.value + 'px');
+document.addEventListener('keydown', event => {
+  if (!dialog.open && event.key === '/' && !event.ctrlKey && !event.metaKey &&
+      !['INPUT', 'SELECT', 'TEXTAREA'].includes(event.target.tagName)) {
+    event.preventDefault();
+    query.focus();
+  }
+});
+byId('copy').onclick = async () => {
+  const input = byId('snippet');
+  try {
+    await navigator.clipboard.writeText(input.value);
+    byId('copy').textContent = 'Copied';
+  } catch {
+    input.focus();
+    input.select();
+    byId('copy').textContent = 'Press Ctrl+C or ⌘C';
+  }
+};
 query.oninput = collection.onchange = filter;
 byId('filters').onsubmit = event => event.preventDefault();
 byId('previous').onclick = () => { current--; render(); grid.scrollIntoView(); };

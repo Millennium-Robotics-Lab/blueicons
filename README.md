@@ -1,5 +1,7 @@
 # Blue Archive icon library
 
+Browse the [hosted icon library](https://millennium-robotics-lab.github.io/blueicons/).
+
 Open `index.html` to browse 7,255 reusable images offline. The gallery starts with 621 UI glyphs. Search by control, screen, source filename, or English item name. Each result includes its dimensions, HTML, and source files. On a web server, the image links download the files. When opened locally, they open the image in a new tab.
 
 ## Use an icon
