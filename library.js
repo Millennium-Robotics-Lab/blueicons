@@ -36,6 +36,18 @@ for (const label of [all, 'UI glyphs', ...groups.filter(g => g !== 'UI glyphs'),
   byId('categories').append(button);
   categoryButtons.set(label, button);
 }
+// Reviewed against the seven exported JP images. The anniversary badges identify the editions.
+// Character references: https://logos.fandom.com/wiki/Blue_Archive/Icons
+// Fifth anniversary icon change: https://www.youtube.com/watch?v=ByxsLHLbq7g
+const appIconCaptions = new Map([
+  ['app-icon-shiroko', 'Shiroko app icon'],
+  ['app-icon-shiroko-old', 'Arona app icon (1st anniversary)'],
+  ['app-icon-shiroko-2nd', 'Shiroko*Terror app icon (2nd anniversary)'],
+  ['app-icon-shiroko-3rd', 'Hina app icon (3rd anniversary)'],
+  ['app-icon-shiroko-4th', 'Seia app icon (4th anniversary)'],
+  ['app-icon-shiroko-5th', 'Kei app icon (5th anniversary)'],
+  ['app-icon-shiroko-r62', 'Shiroko app icon (Railgun collaboration)'],
+]);
 const normalized = value => value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
 for (const icon of [...icons, ...atlasIcons]) {
   const sprite = icon.spriteNames?.[0];
@@ -44,7 +56,12 @@ for (const icon of [...icons, ...atlasIcons]) {
     icon.label = icon.cropStatus === 'mixed' ? 'Mixed sprite crop' :
       words + (icon.cropStatus === 'detail' ? ' (detail)' : '');
   }
-  icon.search = normalized([icon.id, icon.tags, icon.label, ...icon.origins].join(' '));
+  if (appIconCaptions.has(icon.id)) {
+    icon.label = appIconCaptions.get(icon.id);
+    icon.search = normalized(icon.label);
+  } else {
+    icon.search = normalized([icon.id, icon.tags, icon.label, ...icon.origins].join(' '));
+  }
 }
 const common = icon => icon.id.startsWith('common-') && icon.groups.includes('UI glyphs');
 icons.sort((a, b) => Number(common(b)) - Number(common(a)) || a.id.localeCompare(b.id, 'en'));
@@ -134,10 +151,11 @@ function show(icon) {
   } : null;
   sample.src = icon.file;
   byId('name').textContent = icon.spriteNames ?
-    (icon.cropStatus === 'mixed' ? 'Mixed sprite crop' : icon.spriteNames[0]) : icon.id;
+    (icon.cropStatus === 'mixed' ? 'Mixed sprite crop' : icon.spriteNames[0]) : (icon.label || icon.id);
   const origin = icon.origins[0];
   const labelSource = icon.spriteNames ?
     ({sprite: 'JP client sprite name', detail: 'Detail of a JP client sprite', mixed: 'Contains multiple JP client sprites'})[icon.cropStatus] :
+    appIconCaptions.has(icon.id) ? 'Character identified from app artwork' :
     origin.startsWith('Schale DB / ') ? 'Schale DB item name' : 'Source filename';
   byId('meta').textContent = [...icon.groups, ...(icon.size ? [icon.size.join(' × ') + ' px'] : []), labelSource].join(' · ');
   byId('snippet').value = '<img src="' + assetUrl + '" width="24" alt="">';
