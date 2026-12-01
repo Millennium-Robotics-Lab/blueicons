@@ -1,5 +1,7 @@
 const {chromium} = require('playwright');
 const assert = require('node:assert/strict');
+const {readFileSync} = require('node:fs');
+const {createHash} = require('node:crypto');
 const {pathToFileURL} = require('node:url');
 (async () => {
   const browser = await chromium.launch({executablePath:process.env.CHROME_BIN || undefined,headless:true});
@@ -8,6 +10,13 @@ const {pathToFileURL} = require('node:url');
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(process.env.BLUE_TEST_URL || pathToFileURL(process.cwd()+'/index.html').href);
+    for (const asset of ['library.js','library.css']) {
+      const digest = createHash('sha256').update(readFileSync(asset)).digest('hex').slice(0,12);
+      const reference = asset.endsWith('.js') ? 'script[src]' : 'link[href]';
+      assert.ok(await page.locator(reference).evaluateAll((nodes, name) =>
+        nodes.some(node => (node.getAttribute('src') || node.getAttribute('href')) === name),
+        asset + '?v=' + digest), 'Update the asset version in index.html for ' + asset);
+    }
     const cards = page.locator('.card');
     const total = parseInt(await page.locator('#count').innerText(), 10);
     const firstCard = await cards.first().elementHandle();

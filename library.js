@@ -4,6 +4,14 @@ const collection = byId('collection');
 const query = byId('query');
 const grid = byId('grid');
 const dialog = byId('details');
+// Tabs can still have the pagination markup during a Pages deployment.
+const oldPager = document.querySelector('nav[aria-label="Result pages"]');
+const emptyMessage = byId('empty') || document.createElement('p');
+if (oldPager) {
+  emptyMessage.id = 'empty';
+  emptyMessage.textContent = 'No matches. Try another search or collection.';
+  oldPager.replaceWith(emptyMessage);
+}
 const batchSize = 72;
 const groups = [...new Set(icons.flatMap(icon => icon.groups))].sort();
 const atlasGroup = 'Source sheets';
@@ -56,7 +64,7 @@ function filter() {
   );
   byId('count').textContent = matches.length.toLocaleString() + ' ' +
     (collection.value === atlasGroup ? 'sheets' : 'icons');
-  byId('empty').hidden = matches.length > 0;
+  emptyMessage.hidden = matches.length > 0;
   appendBatch();
 }
 
