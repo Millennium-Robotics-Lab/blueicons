@@ -54,6 +54,8 @@ Every WebP preserves its source colors and aspect ratio. The builder trims trans
 
 ## Sources
 
+Read the [About & credits page](https://millennium-robotics-lab.github.io/blueicons/about.html) for the artwork and data credits.
+
 - The JP files come from game client version `1.75.479435`, commit `2f55f4646d1d8deee083d75267cc6b439a9a0a3a`. The repository contains extracted game artwork. [JP asset snapshot](https://github.com/benx1n/BAAssetBundlesJP-Assets/tree/2f55f4646d1d8deee083d75267cc6b439a9a0a3a/uis)
 - The English Schale DB snapshot supplies item IDs, names, categories, and image keys. Each key maps to `https://schaledb.com/images/item/icon/{Icon}.webp`. The local source records preserve the mapping and the downloaded image hashes. [English item data](https://schaledb.com/data/en/items.json)
 - The nine existing formation and café traces come from the earlier `blue-archive-icons` reference pack. The verifier compares every visible reference PNG pixel with its location in the pinned Common sheet. [Common sheet](https://github.com/benx1n/BAAssetBundlesJP-Assets/blob/2f55f4646d1d8deee083d75267cc6b439a9a0a3a/uis/atlas/Common.png)

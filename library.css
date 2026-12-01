@@ -65,3 +65,13 @@ dialog button,.actions a,select{border:1px solid var(--control-line);background:
 .theme-switch input:checked{background:var(--ice)}
 .theme-switch input:checked::before{transform:translateX(12px);background:var(--on-accent)}
 @media(max-width:480px){header{gap:10px;padding-inline:12px}.theme-switch{font-size:12px}}
+
+.about-link{margin-inline-start:auto;font-size:13px}
+.about{border:0}
+.about article{max-width:68ch;margin:0 auto;padding:12px 0 28px}
+.about h1{font-size:clamp(32px,4vw,48px);letter-spacing:-.045em;margin:20px 0 10px}
+.about h2{margin:26px 0 8px}
+.about p,.about dd{line-height:1.65}
+.about dt{font-weight:650}
+.about dd{margin:4px 0 16px}
+@media(max-width:480px){.title{flex-wrap:wrap;gap:8px}.title>span{display:none}}
