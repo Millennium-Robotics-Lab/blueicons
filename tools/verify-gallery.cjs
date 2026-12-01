@@ -19,6 +19,10 @@ const {pathToFileURL} = require('node:url');
     }
     const cards = page.locator('.card');
     const total = parseInt(await page.locator('#count').innerText(), 10);
+    const brand = page.locator('.brand');
+    const collections = page.locator('aside h2');
+    const initialBrand = await brand.boundingBox();
+    const initialCollections = await collections.boundingBox();
     const firstCard = await cards.first().elementHandle();
     let rendered = await cards.count();
     assert.ok(rendered > 0 && rendered < total);
@@ -28,6 +32,9 @@ const {pathToFileURL} = require('node:url');
       rendered = await cards.count();
     }
     assert.equal(rendered, total);
+    assert.ok(await page.locator('main').evaluate(main => main.scrollTop > 0));
+    assert.deepEqual(await brand.boundingBox(), initialBrand);
+    assert.deepEqual(await collections.boundingBox(), initialCollections);
     assert.equal(await firstCard.evaluate(node => node === document.querySelector('.card')), true);
     assert.equal(await cards.evaluateAll(nodes => new Set(nodes.map(node => node.title)).size), total);
     await page.locator('#query').fill('quick formation');

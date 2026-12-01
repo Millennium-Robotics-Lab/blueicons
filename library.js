@@ -3,6 +3,7 @@ const byId = id => document.getElementById(id);
 const collection = byId('collection');
 const query = byId('query');
 const grid = byId('grid');
+const gallery = grid.closest('main');
 const dialog = byId('details');
 // Tabs can still have the pagination markup during a Pages deployment.
 const oldPager = document.querySelector('nav[aria-label="Result pages"]');
@@ -46,12 +47,12 @@ const moreResults = new IntersectionObserver(entries => {
   if (entries.some(entry => entry.isIntersecting && entry.target === grid.lastElementChild)) {
     appendBatch();
   }
-}, {rootMargin: '0px 0px 400px 0px'});
+}, {root: gallery, rootMargin: '0px 0px 400px 0px'});
 
 function filter() {
   moreResults.disconnect();
   grid.replaceChildren();
-  window.scrollTo(0, 0);
+  gallery.scrollTo(0, 0);
   const group = collection.value;
   byId('active-group').textContent = group;
   for (const [label, button] of categoryButtons) {
