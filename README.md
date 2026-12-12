@@ -2,7 +2,7 @@
 
 Browse the [hosted icon library](https://millennium-robotics-lab.github.io/blueicons/).
 
-Open `index.html` to browse 7,255 reusable images offline. The gallery starts with 621 UI glyphs. Search by control, screen, source filename, or English item name. Each result includes its dimensions, HTML, and source files. On a web server, the image links download the files. When opened locally, they open the image in a new tab.
+Open `index.html` to browse 7,430 reusable images offline. The gallery starts with 775 UI glyphs. Search by control, screen, source filename, or English item name. Each result includes its dimensions, HTML, and source files. On a web server, the image links download the files. When opened locally, they open the image in a new tab.
 
 ## Use an icon
 
@@ -38,13 +38,13 @@ The nine formation and café controls also have monochrome SVG adaptations. Copy
 | PNG paths under the pinned JP repository’s `uis/` directory | 15,115 |
 | Standalone JP files selected and packed | 5,116 |
 | Complete source sheets included | 25 of 25 |
-| Individually named crops from those sheets | 1,144 |
+| Individually named crops from those sheets | 1,319 |
 | English Schale DB item records | 1,126 |
 | Distinct Schale DB item image keys included | 1,051 of 1,051 |
-| Source images and crops before pixel deduplication | 7,311 |
-| Unique WebP files | 7,255 |
+| Source images and crops before pixel deduplication | 7,486 |
+| Unique WebP files | 7,430 |
 
-The source sheets cover shared menus, combat, controllers, shops, events, raids, and minigames. The crops include 622 UI glyph records, 238 combat badges, 34 emotes, and 250 item illustrations. Two glyph records have identical pixels, leaving 621 unique images in the UI glyph collection.
+The source sheets cover shared menus, combat, controllers, shops, events, raids, and minigames. The crops include 776 UI glyph records, 238 combat badges, 34 emotes, and 271 item illustrations. Two glyph records have identical pixels, leaving 775 unique images in the UI glyph collection.
 
 The standalone selection includes files with `icon` in their names, skill and buff folders, school symbols, emoticons, combat styles, equipment, item art, furniture, and named button and arrow assets. The full subtree inventory is in `sources/jp-ui-paths.json`. The selected paths and Git blob hashes are in `sources/jp-selection.json` and `sources/jp-blobs.json`. These inventories describe the JP snapshot. Character portraits, backgrounds, and effects outside the selected paths can still contain visual symbols.
 
@@ -56,7 +56,7 @@ The audit compares each published crop with the sheet at its recorded coordinate
 
 | Result | Crop records |
 | --- | ---: |
-| One sprite, full foreground | 1,061 |
+| One sprite, full foreground | 1,236 |
 | Detail of one sprite | 80 |
 | Mixed crop with two named sprites | 3 |
 

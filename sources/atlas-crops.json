@@ -13653,5 +13653,1951 @@
   "omit": [],
   "name": "bottled-soda",
   "group": "Item art"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1884,
+   819,
+   90,
+   90
+  ],
+  "omit": [],
+  "name": "cafe-icon-gift"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1435,
+   1198,
+   14,
+   50
+  ],
+  "omit": [],
+  "name": "cafe-icon-item-info"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2431,
+   78,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "cafe-icon-name-edit"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2485,
+   482,
+   52,
+   54
+  ],
+  "omit": [],
+  "name": "btn-icon-assist"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2368,
+   582,
+   57,
+   57
+  ],
+  "omit": [],
+  "name": "charlist-icon-view-full"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2325,
+   501,
+   57,
+   57
+  ],
+  "omit": [],
+  "name": "charlist-icon-view-small"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2142,
+   923,
+   47,
+   62
+  ],
+  "omit": [],
+  "name": "formation-form-mark-1"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2060,
+   853,
+   47,
+   62
+  ],
+  "omit": [],
+  "name": "formation-form-mark-2"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   859,
+   1665,
+   33,
+   46
+  ],
+  "omit": [],
+  "name": "icon-arrow"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2261,
+   398,
+   58,
+   72
+  ],
+  "omit": [],
+  "name": "icon-asist"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1559,
+   1738,
+   89,
+   114
+  ],
+  "omit": [],
+  "name": "icon-assistant"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2207,
+   246,
+   58,
+   72
+  ],
+  "omit": [],
+  "name": "icon-bot-assist"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2746,
+   1723,
+   58,
+   64
+  ],
+  "omit": [],
+  "name": "icon-bulb"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1213,
+   1680,
+   94,
+   75
+  ],
+  "omit": [],
+  "name": "icon-cv"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2374,
+   107,
+   50,
+   56
+  ],
+  "omit": [],
+  "name": "icon-cardshop-history"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2270,
+   932,
+   60,
+   53
+  ],
+  "omit": [],
+  "name": "icon-check-y-off"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1630,
+   664,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "icon-craft-skip-item",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1797,
+   11,
+   145,
+   44
+  ],
+  "omit": [],
+  "name": "icon-event"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1507,
+   1435,
+   29,
+   29
+  ],
+  "omit": [],
+  "name": "icon-expend"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2311,
+   706,
+   62,
+   67
+  ],
+  "omit": [],
+  "name": "icon-filter-card"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2280,
+   840,
+   34,
+   34
+  ],
+  "omit": [],
+  "name": "icon-filter-card-dot"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2192,
+   394,
+   67,
+   64
+  ],
+  "omit": [],
+  "name": "icon-formation-star-2"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2233,
+   624,
+   67,
+   64
+  ],
+  "omit": [],
+  "name": "icon-formation-star-disable"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1203,
+   762,
+   126,
+   154
+  ],
+  "omit": [],
+  "name": "icon-gacha"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1210,
+   957,
+   126,
+   154
+  ],
+  "omit": [],
+  "name": "icon-gacha2"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2207,
+   320,
+   58,
+   72
+  ],
+  "omit": [],
+  "name": "icon-leader"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1897,
+   1535,
+   80,
+   80
+  ],
+  "omit": [],
+  "name": "icon-mail"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2134,
+   1976,
+   83,
+   72
+  ],
+  "omit": [],
+  "name": "icon-master-coin-monthly-half",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2432,
+   326,
+   53,
+   53
+  ],
+  "omit": [],
+  "name": "icon-menu-small"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2378,
+   3,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "icon-minus"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1979,
+   923,
+   75,
+   74
+  ],
+  "omit": [],
+  "name": "icon-mulligan-2"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1979,
+   999,
+   118,
+   55
+  ],
+  "omit": [],
+  "name": "icon-order"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2478,
+   130,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "icon-pin-02"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2483,
+   78,
+   50,
+   50
+  ],
+  "omit": [],
+  "name": "icon-plus"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1523,
+   1809,
+   33,
+   43
+  ],
+  "omit": [],
+  "name": "icon-rank-info"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2485,
+   182,
+   39,
+   35
+  ],
+  "omit": [],
+  "name": "icon-reddot"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1884,
+   782,
+   39,
+   35
+  ],
+  "omit": [],
+  "name": "icon-reddot2"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2661,
+   1519,
+   59,
+   67
+  ],
+  "omit": [],
+  "name": "icon-report"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2315,
+   157,
+   54,
+   54
+  ],
+  "omit": [],
+  "name": "icon-tag-multi-floor-raid"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2376,
+   291,
+   54,
+   54
+  ],
+  "omit": [],
+  "name": "icon-tag-timeattack"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1687,
+   1502,
+   50,
+   65
+  ],
+  "omit": [],
+  "name": "icon-to-lobby"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2141,
+   1612,
+   86,
+   62
+  ],
+  "omit": [],
+  "name": "log-icon"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1789,
+   387,
+   91,
+   38
+  ],
+  "omit": [],
+  "name": "stage-list-sub-icon"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   1024,
+   5,
+   114,
+   24
+  ],
+  "omit": [],
+  "name": "gacha-icon-pickup"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2437,
+   413,
+   52,
+   54
+  ],
+  "omit": [],
+  "name": "permanent-raid-icon-boss-select"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2324,
+   45,
+   52,
+   54
+  ],
+  "omit": [],
+  "name": "permanent-raid-icon-personal-rank"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2068,
+   1061,
+   76,
+   79
+  ],
+  "omit": [],
+  "name": "school-icon-voice-mail"
+ },
+ {
+  "sheet": "Common.png",
+  "rect": [
+   2193,
+   1248,
+   32,
+   50
+  ],
+  "omit": [],
+  "name": "strategy-icon-enemy-rank"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1984,
+   1898,
+   56,
+   36
+  ],
+  "omit": [],
+  "name": "clue-search-hint-icon-857"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1065,
+   893,
+   69,
+   71
+  ],
+  "omit": [],
+  "name": "common-icon-event-token-1-s6",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   602,
+   1453,
+   69,
+   71
+  ],
+  "omit": [],
+  "name": "common-icon-event-token-2-s53",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1442,
+   1709,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-2-star-10",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   238,
+   1654,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-3-star-10",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1478,
+   1867,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-academy-3-star-10",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1832,
+   1971,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-limited-three-star-1",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1290,
+   1709,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-normal-1",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1665,
+   1734,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-property-3-star-1",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1782,
+   1813,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-property-3-star-10",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1513,
+   1788,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-property-3-star-1-type-1",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1817,
+   1734,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-property-3-star-1-type-2",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1138,
+   1765,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-property-3-star-1-type-3",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   895,
+   1748,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-property-3-star-1-type-4",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1832,
+   1892,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-select-pickup-1",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1029,
+   1607,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-select-pickup-10",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   694,
+   1605,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-select-pickup-selection",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1361,
+   1788,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-selection-0",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   1333,
+   1551,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-start-dash-1",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Event.png",
+  "rect": [
+   846,
+   1590,
+   150,
+   77
+  ],
+  "omit": [],
+  "name": "currency-icon-recruit-ticket-unowned-1",
+  "group": "Item art"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   739,
+   484,
+   13,
+   17
+  ],
+  "omit": [],
+  "name": "icon-arrow"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   734,
+   12,
+   76,
+   82
+  ],
+  "omit": [],
+  "name": "icon-champion-boss"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1027,
+   493,
+   34,
+   21
+  ],
+  "omit": [],
+  "name": "icon-gauge-point"
+ },
+ {
+  "sheet": "Combat.png",
+  "rect": [
+   1619,
+   53,
+   39,
+   43
+  ],
+  "omit": [],
+  "name": "time-icon"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   986,
+   1902,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-ap-00"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   518,
+   116,
+   74,
+   26
+  ],
+  "omit": [],
+  "name": "icon-hot-01"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1108,
+   1984,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-recommend-00"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1052,
+   1852,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-recommend-01"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   716,
+   82,
+   98,
+   32
+  ],
+  "omit": [],
+  "name": "icon-tag-new"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   662,
+   956,
+   98,
+   32
+  ],
+  "omit": [],
+  "name": "icon-tag-reset"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1306,
+   1984,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-time-limit-00"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   1052,
+   1918,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-time-limit-01"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   550,
+   299,
+   228,
+   228
+  ],
+  "omit": [],
+  "name": "step-up-icon-check-00"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   947,
+   695,
+   98,
+   81
+  ],
+  "omit": [],
+  "name": "step-up-icon-check-01"
+ },
+ {
+  "sheet": "CashShop.png",
+  "rect": [
+   474,
+   2,
+   37,
+   37
+  ],
+  "omit": [],
+  "name": "step-up-icon-red-dot"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   406,
+   266,
+   69,
+   48
+  ],
+  "omit": [],
+  "name": "mission-icon-achive"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   441,
+   120,
+   69,
+   48
+  ],
+  "omit": [],
+  "name": "mission-icon-all"
+ },
+ {
+  "sheet": "BattlePass.png",
+  "rect": [
+   476,
+   331,
+   69,
+   48
+  ],
+  "omit": [],
+  "name": "mission-icon-daily"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   551,
+   437,
+   46,
+   46
+  ],
+  "omit": [],
+  "name": "ccg-icon-type-small-damage"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1741,
+   838,
+   46,
+   46
+  ],
+  "omit": [],
+  "name": "ccg-icon-type-small-none"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1793,
+   857,
+   46,
+   46
+  ],
+  "omit": [],
+  "name": "ccg-icon-type-small-spell"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1557,
+   1031,
+   40,
+   55
+  ],
+  "omit": [],
+  "name": "ccg-icon-arrow-change"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1119,
+   676,
+   47,
+   59
+  ],
+  "omit": [],
+  "name": "ccg-icon-battle-log"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1693,
+   838,
+   46,
+   46
+  ],
+  "omit": [],
+  "name": "ccg-icon-battle-log-small"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1240,
+   1048,
+   32,
+   60
+  ],
+  "omit": [],
+  "name": "ccg-icon-battle-pause"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   130,
+   872,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "ccg-icon-big-damage"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   390,
+   790,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "ccg-icon-big-shield"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1228,
+   892,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-check"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   866,
+   730,
+   60,
+   60
+  ],
+  "omit": [],
+  "name": "ccg-icon-close"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1073,
+   643,
+   44,
+   44
+  ],
+  "omit": [],
+  "name": "ccg-icon-count-durability"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1689,
+   936,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-dump"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1635,
+   831,
+   45,
+   45
+  ],
+  "omit": [],
+  "name": "ccg-icon-enemy"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1693,
+   886,
+   48,
+   48
+  ],
+  "omit": [],
+  "name": "ccg-icon-exit"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1623,
+   958,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-normal-battle"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1296,
+   896,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-pass"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1036,
+   689,
+   61,
+   45
+  ],
+  "omit": [],
+  "name": "ccg-icon-reinforce"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1894,
+   1032,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-replace-cards"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1828,
+   971,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-return"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1960,
+   1032,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-revive"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1294,
+   838,
+   56,
+   56
+  ],
+  "omit": [],
+  "name": "ccg-icon-shield"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1762,
+   1002,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-shift"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   678,
+   1300,
+   92,
+   43
+  ],
+  "omit": [],
+  "name": "ccg-icon-sort"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1696,
+   1002,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-toast-heal"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1973,
+   1098,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "ccg-icon-toast-notice"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   866,
+   794,
+   12,
+   12
+  ],
+  "omit": [],
+  "name": "ccg-icon-turn-progress"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1577,
+   900,
+   56,
+   56
+  ],
+  "omit": [],
+  "name": "ccg-icon-view-cost"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1635,
+   878,
+   56,
+   56
+  ],
+  "omit": [],
+  "name": "ccg-icon-view-damage"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   1490,
+   839,
+   56,
+   56
+  ],
+  "omit": [],
+  "name": "ccg-icon-view-heal"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   609,
+   921,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "skillicon-effect"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   349,
+   927,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "skillicon-heal"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   442,
+   1064,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "skillicon-shield"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   826,
+   932,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "skillicon-statbuff"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   479,
+   927,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "skillicon-statdebuff"
+ },
+ {
+  "sheet": "CardGame.png",
+  "rect": [
+   0,
+   735,
+   128,
+   135
+  ],
+  "omit": [],
+  "name": "skillicon-target"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1777,
+   892,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-back-02"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1975,
+   1521,
+   54,
+   54
+  ],
+  "omit": [],
+  "name": "icon-battle-clear"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1843,
+   892,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-check"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1790,
+   1791,
+   55,
+   75
+  ],
+  "omit": [],
+  "name": "icon-core-00"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1426,
+   1246,
+   104,
+   80
+  ],
+  "omit": [],
+  "name": "icon-core-01"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1706,
+   649,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-diamond"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1814,
+   1322,
+   28,
+   33
+  ],
+  "omit": [],
+  "name": "icon-dot-red"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1849,
+   1318,
+   60,
+   29
+  ],
+  "omit": [],
+  "name": "icon-dot-yellow-add"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1777,
+   958,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-enemy"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1975,
+   1465,
+   54,
+   54
+  ],
+  "omit": [],
+  "name": "icon-fierce"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1087,
+   1135,
+   93,
+   82
+  ],
+  "omit": [],
+  "name": "icon-hide-ui"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1893,
+   551,
+   54,
+   7
+  ],
+  "omit": [],
+  "name": "icon-home-01"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1838,
+   694,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-max"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1893,
+   760,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-minus"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1909,
+   958,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-mock-battle"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1772,
+   704,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-party"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1802,
+   1523,
+   52,
+   52
+  ],
+  "omit": [],
+  "name": "icon-plus"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1772,
+   638,
+   64,
+   64
+  ],
+  "omit": [],
+  "name": "icon-plus2"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1526,
+   1156,
+   88,
+   88
+  ],
+  "omit": [],
+  "name": "icon-popup-exit"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1655,
+   1014,
+   75,
+   23
+  ],
+  "omit": [],
+  "name": "icon-setting-01"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1532,
+   1251,
+   102,
+   75
+  ],
+  "omit": [],
+  "name": "icon-show-ui"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1474,
+   803,
+   72,
+   72
+  ],
+  "omit": [],
+  "name": "icon-ticket"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1683,
+   803,
+   56,
+   56
+  ],
+  "omit": [],
+  "name": "icon-upgrade-active"
+ },
+ {
+  "sheet": "Worldraid_854.png",
+  "rect": [
+   1588,
+   1496,
+   56,
+   56
+  ],
+  "omit": [],
+  "name": "icon-upgrade-passive"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   810,
+   633,
+   32,
+   34
+  ],
+  "omit": [],
+  "name": "icon-atk"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   1076,
+   581,
+   41,
+   40
+  ],
+  "omit": [],
+  "name": "icon-damage"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   1464,
+   1243,
+   51,
+   55
+  ],
+  "omit": [],
+  "name": "icon-info"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   721,
+   1430,
+   36,
+   48
+  ],
+  "omit": [],
+  "name": "icon-pause"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   1000,
+   320,
+   30,
+   41
+  ],
+  "omit": [],
+  "name": "icon-speed-01"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   1516,
+   1249,
+   42,
+   49
+  ],
+  "omit": [],
+  "name": "icon-student"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   456,
+   1199,
+   49,
+   43
+  ],
+  "omit": [],
+  "name": "icon-total-damage"
+ },
+ {
+  "sheet": "Janken.png",
+  "rect": [
+   850,
+   404,
+   36,
+   48
+  ],
+  "omit": [],
+  "name": "icon-turn"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   385,
+   104,
+   66,
+   55
+  ],
+  "omit": [],
+  "name": "icon-box"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   0,
+   108,
+   42,
+   42
+  ],
+  "omit": [],
+  "name": "icon-star"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   316,
+   261,
+   26,
+   36
+  ],
+  "omit": [],
+  "name": "icon-team1"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   462,
+   4,
+   26,
+   36
+  ],
+  "omit": [],
+  "name": "icon-team2"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   476,
+   332,
+   26,
+   36
+  ],
+  "omit": [],
+  "name": "icon-team3"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   0,
+   215,
+   85,
+   82
+  ],
+  "omit": [],
+  "name": "navi-gauge-icon"
+ },
+ {
+  "sheet": "Conquest.png",
+  "rect": [
+   87,
+   215,
+   85,
+   82
+  ],
+  "omit": [],
+  "name": "navi-gauge-icon-disable"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1489,
+   807,
+   137,
+   138
+  ],
+  "omit": [],
+  "name": "btn-shoot-icon"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   581,
+   649,
+   64,
+   72
+  ],
+  "omit": [],
+  "name": "icon-fuel"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1220,
+   734,
+   53,
+   49
+  ],
+  "omit": [],
+  "name": "icon-gehenna"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   962,
+   751,
+   46,
+   44
+  ],
+  "omit": [],
+  "name": "icon-trinity"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1384,
+   1619,
+   186,
+   158
+  ],
+  "omit": [],
+  "name": "icon-upgrade-info-2"
+ },
+ {
+  "sheet": "TankRacing.png",
+  "rect": [
+   1288,
+   816,
+   95,
+   31
+  ],
+  "omit": [],
+  "name": "location-icon"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1807,
+   666,
+   166,
+   178
+  ],
+  "omit": [],
+  "name": "roadpuzzle-icon-tile-curve-big"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1807,
+   846,
+   166,
+   178
+  ],
+  "omit": [],
+  "name": "roadpuzzle-icon-tile-curve-small"
+ },
+ {
+  "sheet": "RoadPuzzle.png",
+  "rect": [
+   1639,
+   842,
+   166,
+   182
+  ],
+  "omit": [],
+  "name": "roadpuzzle-icon-tile-straight"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   2004,
+   813,
+   40,
+   31
+  ],
+  "omit": [],
+  "name": "ingame-icon-arrow"
+ },
+ {
+  "sheet": "SpecialOperation.png",
+  "rect": [
+   1890,
+   786,
+   49,
+   54
+  ],
+  "omit": [],
+  "name": "ingame-icon-carrier"
+ },
+ {
+  "sheet": "TBG.png",
+  "rect": [
+   1861,
+   709,
+   66,
+   65
+  ],
+  "omit": [],
+  "name": "card-ability-select-line-icon-1"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   1990,
+   649,
+   52,
+   246
+  ],
+  "omit": [],
+  "name": "icon-arrow"
+ },
+ {
+  "sheet": "SNS.png",
+  "rect": [
+   0,
+   31,
+   236,
+   36
+  ],
+  "omit": [],
+  "name": "icon-none"
  }
 ]

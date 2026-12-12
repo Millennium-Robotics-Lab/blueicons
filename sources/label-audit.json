@@ -283,6 +283,202 @@
    ]
   },
   {
+   "sheet": "Conquest.png",
+   "crop": [
+    385,
+    104,
+    66,
+    55
+   ],
+   "file": "icons/ui-glyphs/conquest-icon-box.webp",
+   "previousLabel": "conquest-icon-box",
+   "originalId": "conquest-icon-box",
+   "status": "sprite",
+   "visiblePixels": 2665,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Conquest_Icon_Box",
+     "rect": [
+      385,
+      104,
+      66,
+      55
+     ],
+     "sharedPixels": 2665,
+     "spritePixels": 2665
+    }
+   ]
+  },
+  {
+   "sheet": "Conquest.png",
+   "crop": [
+    0,
+    108,
+    42,
+    42
+   ],
+   "file": "icons/ui-glyphs/conquest-icon-star.webp",
+   "previousLabel": "conquest-icon-star",
+   "originalId": "conquest-icon-star",
+   "status": "sprite",
+   "visiblePixels": 990,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Conquest_Icon_Star",
+     "rect": [
+      0,
+      108,
+      42,
+      42
+     ],
+     "sharedPixels": 990,
+     "spritePixels": 990
+    }
+   ]
+  },
+  {
+   "sheet": "Conquest.png",
+   "crop": [
+    316,
+    261,
+    26,
+    36
+   ],
+   "file": "icons/ui-glyphs/conquest-icon-team1.webp",
+   "previousLabel": "conquest-icon-team1",
+   "originalId": "conquest-icon-team1",
+   "status": "sprite",
+   "visiblePixels": 286,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Conquest_Icon_Team1",
+     "rect": [
+      316,
+      261,
+      26,
+      36
+     ],
+     "sharedPixels": 286,
+     "spritePixels": 286
+    }
+   ]
+  },
+  {
+   "sheet": "Conquest.png",
+   "crop": [
+    462,
+    4,
+    26,
+    36
+   ],
+   "file": "icons/ui-glyphs/conquest-icon-team2.webp",
+   "previousLabel": "conquest-icon-team2",
+   "originalId": "conquest-icon-team2",
+   "status": "sprite",
+   "visiblePixels": 417,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Conquest_Icon_Team2",
+     "rect": [
+      462,
+      4,
+      26,
+      36
+     ],
+     "sharedPixels": 417,
+     "spritePixels": 417
+    }
+   ]
+  },
+  {
+   "sheet": "Conquest.png",
+   "crop": [
+    476,
+    332,
+    26,
+    36
+   ],
+   "file": "icons/ui-glyphs/conquest-icon-team3.webp",
+   "previousLabel": "conquest-icon-team3",
+   "originalId": "conquest-icon-team3",
+   "status": "sprite",
+   "visiblePixels": 439,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Conquest_Icon_Team3",
+     "rect": [
+      476,
+      332,
+      26,
+      36
+     ],
+     "sharedPixels": 439,
+     "spritePixels": 439
+    }
+   ]
+  },
+  {
+   "sheet": "Conquest.png",
+   "crop": [
+    0,
+    215,
+    85,
+    82
+   ],
+   "file": "icons/ui-glyphs/conquest-navi-gauge-icon.webp",
+   "previousLabel": "conquest-navi-gauge-icon",
+   "originalId": "conquest-navi-gauge-icon",
+   "status": "sprite",
+   "visiblePixels": 2234,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Conquest_Navi_Gauge_Icon",
+     "rect": [
+      0,
+      215,
+      85,
+      82
+     ],
+     "sharedPixels": 2234,
+     "spritePixels": 2234
+    }
+   ]
+  },
+  {
+   "sheet": "Conquest.png",
+   "crop": [
+    87,
+    215,
+    85,
+    82
+   ],
+   "file": "icons/ui-glyphs/conquest-navi-gauge-icon-disable.webp",
+   "previousLabel": "conquest-navi-gauge-icon-disable",
+   "originalId": "conquest-navi-gauge-icon-disable",
+   "status": "sprite",
+   "visiblePixels": 2235,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Conquest_Navi_Gauge_Icon_Disable",
+     "rect": [
+      87,
+      215,
+      85,
+      82
+     ],
+     "sharedPixels": 2235,
+     "spritePixels": 2235
+    }
+   ]
+  },
+  {
    "sheet": "Event.png",
    "crop": [
     1176,
@@ -8291,6 +8487,566 @@
    ]
   },
   {
+   "sheet": "Event.png",
+   "crop": [
+    1984,
+    1898,
+    56,
+    36
+   ],
+   "file": "icons/ui-glyphs/event-clue-search-hint-icon-857.webp",
+   "previousLabel": "event-clue-search-hint-icon-857",
+   "originalId": "event-clue-search-hint-icon-857",
+   "status": "sprite",
+   "visiblePixels": 1594,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "ClueSearch_HintIcon_857",
+     "rect": [
+      1984,
+      1898,
+      56,
+      36
+     ],
+     "sharedPixels": 1594,
+     "spritePixels": 1594
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1065,
+    893,
+    69,
+    71
+   ],
+   "file": "icons/item-art/event-common-icon-event-token-1-s6.webp",
+   "previousLabel": "event-common-icon-event-token-1-s6",
+   "originalId": "event-common-icon-event-token-1-s6",
+   "status": "sprite",
+   "visiblePixels": 2505,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Event_Token_1_S6",
+     "rect": [
+      1065,
+      893,
+      69,
+      71
+     ],
+     "sharedPixels": 2505,
+     "spritePixels": 2505
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    602,
+    1453,
+    69,
+    71
+   ],
+   "file": "icons/item-art/event-common-icon-event-token-2-s53.webp",
+   "previousLabel": "event-common-icon-event-token-2-s53",
+   "originalId": "event-common-icon-event-token-2-s53",
+   "status": "sprite",
+   "visiblePixels": 2609,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Event_Token_2_S53",
+     "rect": [
+      602,
+      1453,
+      69,
+      71
+     ],
+     "sharedPixels": 2609,
+     "spritePixels": 2609
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1442,
+    1709,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-2-star-10.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-2-star-10",
+   "originalId": "event-currency-icon-recruit-ticket-2-star-10",
+   "status": "sprite",
+   "visiblePixels": 9031,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_2Star_10",
+     "rect": [
+      1442,
+      1709,
+      150,
+      77
+     ],
+     "sharedPixels": 9031,
+     "spritePixels": 9031
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    238,
+    1654,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-3-star-10.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-3-star-10",
+   "originalId": "event-currency-icon-recruit-ticket-3-star-10",
+   "status": "sprite",
+   "visiblePixels": 8833,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_3Star_10",
+     "rect": [
+      238,
+      1654,
+      150,
+      77
+     ],
+     "sharedPixels": 8833,
+     "spritePixels": 8833
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1478,
+    1867,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-academy-3-star-10.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-academy-3-star-10",
+   "originalId": "event-currency-icon-recruit-ticket-academy-3-star-10",
+   "status": "sprite",
+   "visiblePixels": 8832,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Academy_3Star_10",
+     "rect": [
+      1478,
+      1867,
+      150,
+      77
+     ],
+     "sharedPixels": 8832,
+     "spritePixels": 8832
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1832,
+    1971,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-limited-three-star-1.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-limited-three-star-1",
+   "originalId": "event-currency-icon-recruit-ticket-limited-three-star-1",
+   "status": "sprite",
+   "visiblePixels": 8833,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_LimitedThreeStar_1",
+     "rect": [
+      1832,
+      1971,
+      150,
+      77
+     ],
+     "sharedPixels": 8833,
+     "spritePixels": 8833
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1290,
+    1709,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-normal-1.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-normal-1",
+   "originalId": "event-currency-icon-recruit-ticket-normal-1",
+   "status": "sprite",
+   "visiblePixels": 9096,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Normal_1",
+     "rect": [
+      1290,
+      1709,
+      150,
+      77
+     ],
+     "sharedPixels": 9096,
+     "spritePixels": 9096
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1665,
+    1734,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-property-3-star-1",
+   "originalId": "event-currency-icon-recruit-ticket-property-3-star-1",
+   "status": "sprite",
+   "visiblePixels": 8833,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Property_3Star_1",
+     "rect": [
+      1665,
+      1734,
+      150,
+      77
+     ],
+     "sharedPixels": 8833,
+     "spritePixels": 8833
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1782,
+    1813,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-10.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-property-3-star-10",
+   "originalId": "event-currency-icon-recruit-ticket-property-3-star-10",
+   "status": "sprite",
+   "visiblePixels": 8836,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Property_3Star_10",
+     "rect": [
+      1782,
+      1813,
+      150,
+      77
+     ],
+     "sharedPixels": 8836,
+     "spritePixels": 8836
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1513,
+    1788,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-1.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-property-3-star-1-type-1",
+   "originalId": "event-currency-icon-recruit-ticket-property-3-star-1-type-1",
+   "status": "sprite",
+   "visiblePixels": 8836,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Property_3Star_1_Type_1",
+     "rect": [
+      1513,
+      1788,
+      150,
+      77
+     ],
+     "sharedPixels": 8836,
+     "spritePixels": 8836
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1817,
+    1734,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-2.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-property-3-star-1-type-2",
+   "originalId": "event-currency-icon-recruit-ticket-property-3-star-1-type-2",
+   "status": "sprite",
+   "visiblePixels": 8834,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Property_3Star_1_Type_2",
+     "rect": [
+      1817,
+      1734,
+      150,
+      77
+     ],
+     "sharedPixels": 8834,
+     "spritePixels": 8834
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1138,
+    1765,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-3.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-property-3-star-1-type-3",
+   "originalId": "event-currency-icon-recruit-ticket-property-3-star-1-type-3",
+   "status": "sprite",
+   "visiblePixels": 8835,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Property_3Star_1_Type_3",
+     "rect": [
+      1138,
+      1765,
+      150,
+      77
+     ],
+     "sharedPixels": 8835,
+     "spritePixels": 8835
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    895,
+    1748,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-4.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-property-3-star-1-type-4",
+   "originalId": "event-currency-icon-recruit-ticket-property-3-star-1-type-4",
+   "status": "sprite",
+   "visiblePixels": 8835,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Property_3Star_1_Type_4",
+     "rect": [
+      895,
+      1748,
+      150,
+      77
+     ],
+     "sharedPixels": 8835,
+     "spritePixels": 8835
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1832,
+    1892,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-select-pickup-1.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-select-pickup-1",
+   "originalId": "event-currency-icon-recruit-ticket-select-pickup-1",
+   "status": "sprite",
+   "visiblePixels": 8832,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_SelectPickup_1",
+     "rect": [
+      1832,
+      1892,
+      150,
+      77
+     ],
+     "sharedPixels": 8832,
+     "spritePixels": 8832
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1029,
+    1607,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-select-pickup-10.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-select-pickup-10",
+   "originalId": "event-currency-icon-recruit-ticket-select-pickup-10",
+   "status": "sprite",
+   "visiblePixels": 8836,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_SelectPickup_10",
+     "rect": [
+      1029,
+      1607,
+      150,
+      77
+     ],
+     "sharedPixels": 8836,
+     "spritePixels": 8836
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    694,
+    1605,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-select-pickup-selection.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-select-pickup-selection",
+   "originalId": "event-currency-icon-recruit-ticket-select-pickup-selection",
+   "status": "sprite",
+   "visiblePixels": 8834,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_SelectPickup_Selection",
+     "rect": [
+      694,
+      1605,
+      150,
+      77
+     ],
+     "sharedPixels": 8834,
+     "spritePixels": 8834
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1361,
+    1788,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-selection-0.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-selection-0",
+   "originalId": "event-currency-icon-recruit-ticket-selection-0",
+   "status": "sprite",
+   "visiblePixels": 8834,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Selection_0",
+     "rect": [
+      1361,
+      1788,
+      150,
+      77
+     ],
+     "sharedPixels": 8834,
+     "spritePixels": 8834
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    1333,
+    1551,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-start-dash-1.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-start-dash-1",
+   "originalId": "event-currency-icon-recruit-ticket-start-dash-1",
+   "status": "sprite",
+   "visiblePixels": 8833,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_StartDash_1",
+     "rect": [
+      1333,
+      1551,
+      150,
+      77
+     ],
+     "sharedPixels": 8833,
+     "spritePixels": 8833
+    }
+   ]
+  },
+  {
+   "sheet": "Event.png",
+   "crop": [
+    846,
+    1590,
+    150,
+    77
+   ],
+   "file": "icons/item-art/event-currency-icon-recruit-ticket-unowned-1.webp",
+   "previousLabel": "event-currency-icon-recruit-ticket-unowned-1",
+   "originalId": "event-currency-icon-recruit-ticket-unowned-1",
+   "status": "sprite",
+   "visiblePixels": 8833,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Currency_Icon_RecruitTicket_Unowned_1",
+     "rect": [
+      846,
+      1590,
+      150,
+      77
+     ],
+     "sharedPixels": 8833,
+     "spritePixels": 8833
+    }
+   ]
+  },
+  {
    "sheet": "TBG.png",
    "crop": [
     3,
@@ -8931,6 +9687,34 @@
      ],
      "sharedPixels": 12694,
      "spritePixels": 12694
+    }
+   ]
+  },
+  {
+   "sheet": "TBG.png",
+   "crop": [
+    1861,
+    709,
+    66,
+    65
+   ],
+   "file": "icons/ui-glyphs/tbg-card-ability-select-line-icon-1.webp",
+   "previousLabel": "tbg-card-ability-select-line-icon-1",
+   "originalId": "tbg-card-ability-select-line-icon-1",
+   "status": "sprite",
+   "visiblePixels": 1948,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Card_Ability_Select_Line_Icon 1",
+     "rect": [
+      1861,
+      709,
+      66,
+      65
+     ],
+     "sharedPixels": 1948,
+     "spritePixels": 1948
     }
    ]
   },
@@ -9831,6 +10615,90 @@
    ]
   },
   {
+   "sheet": "BattlePass.png",
+   "crop": [
+    406,
+    266,
+    69,
+    48
+   ],
+   "file": "icons/ui-glyphs/battle-pass-mission-icon-achive.webp",
+   "previousLabel": "battle-pass-mission-icon-achive",
+   "originalId": "battle-pass-mission-icon-achive",
+   "status": "sprite",
+   "visiblePixels": 1084,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "BattlePass_MissionIcon_Achive",
+     "rect": [
+      406,
+      266,
+      69,
+      48
+     ],
+     "sharedPixels": 1084,
+     "spritePixels": 1084
+    }
+   ]
+  },
+  {
+   "sheet": "BattlePass.png",
+   "crop": [
+    441,
+    120,
+    69,
+    48
+   ],
+   "file": "icons/ui-glyphs/battle-pass-mission-icon-all.webp",
+   "previousLabel": "battle-pass-mission-icon-all",
+   "originalId": "battle-pass-mission-icon-all",
+   "status": "sprite",
+   "visiblePixels": 339,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "BattlePass_MissionIcon_All",
+     "rect": [
+      441,
+      120,
+      69,
+      48
+     ],
+     "sharedPixels": 339,
+     "spritePixels": 339
+    }
+   ]
+  },
+  {
+   "sheet": "BattlePass.png",
+   "crop": [
+    476,
+    331,
+    69,
+    48
+   ],
+   "file": "icons/ui-glyphs/battle-pass-mission-icon-daily.webp",
+   "previousLabel": "battle-pass-mission-icon-daily",
+   "originalId": "battle-pass-mission-icon-daily",
+   "status": "sprite",
+   "visiblePixels": 1160,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "BattlePass_MissionIcon_Daily",
+     "rect": [
+      476,
+      331,
+      69,
+      48
+     ],
+     "sharedPixels": 1160,
+     "spritePixels": 1160
+    }
+   ]
+  },
+  {
    "sheet": "MinigameRhythm.png",
    "crop": [
     0,
@@ -10219,6 +11087,90 @@
      ],
      "sharedPixels": 3275,
      "spritePixels": 3275
+    }
+   ]
+  },
+  {
+   "sheet": "RoadPuzzle.png",
+   "crop": [
+    1807,
+    666,
+    166,
+    178
+   ],
+   "file": "icons/ui-glyphs/road-puzzle-roadpuzzle-icon-tile-curve-big.webp",
+   "previousLabel": "road-puzzle-roadpuzzle-icon-tile-curve-big",
+   "originalId": "road-puzzle-roadpuzzle-icon-tile-curve-big",
+   "status": "sprite",
+   "visiblePixels": 23041,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Roadpuzzle_Icon_Tile_CurveBig",
+     "rect": [
+      1807,
+      666,
+      166,
+      178
+     ],
+     "sharedPixels": 23041,
+     "spritePixels": 23041
+    }
+   ]
+  },
+  {
+   "sheet": "RoadPuzzle.png",
+   "crop": [
+    1807,
+    846,
+    166,
+    178
+   ],
+   "file": "icons/ui-glyphs/road-puzzle-roadpuzzle-icon-tile-curve-small.webp",
+   "previousLabel": "road-puzzle-roadpuzzle-icon-tile-curve-small",
+   "originalId": "road-puzzle-roadpuzzle-icon-tile-curve-small",
+   "status": "sprite",
+   "visiblePixels": 23222,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Roadpuzzle_Icon_Tile_CurveSmall",
+     "rect": [
+      1807,
+      846,
+      166,
+      178
+     ],
+     "sharedPixels": 23222,
+     "spritePixels": 23222
+    }
+   ]
+  },
+  {
+   "sheet": "RoadPuzzle.png",
+   "crop": [
+    1639,
+    842,
+    166,
+    182
+   ],
+   "file": "icons/ui-glyphs/road-puzzle-roadpuzzle-icon-tile-straight.webp",
+   "previousLabel": "road-puzzle-roadpuzzle-icon-tile-straight",
+   "originalId": "road-puzzle-roadpuzzle-icon-tile-straight",
+   "status": "sprite",
+   "visiblePixels": 23632,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Roadpuzzle_Icon_Tile_Straight",
+     "rect": [
+      1639,
+      842,
+      166,
+      182
+     ],
+     "sharedPixels": 23632,
+     "spritePixels": 23632
     }
    ]
   },
@@ -11679,6 +12631,1014 @@
    ]
   },
   {
+   "sheet": "CardGame.png",
+   "crop": [
+    551,
+    437,
+    46,
+    46
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-type-small-damage.webp",
+   "previousLabel": "card-game-ccg-icon-type-small-damage",
+   "originalId": "card-game-ccg-icon-type-small-damage",
+   "status": "sprite",
+   "visiblePixels": 427,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_IconType_Small_Damage",
+     "rect": [
+      551,
+      437,
+      46,
+      46
+     ],
+     "sharedPixels": 427,
+     "spritePixels": 427
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1741,
+    838,
+    46,
+    46
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-type-small-none.webp",
+   "previousLabel": "card-game-ccg-icon-type-small-none",
+   "originalId": "card-game-ccg-icon-type-small-none",
+   "status": "sprite",
+   "visiblePixels": 460,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_IconType_Small_None",
+     "rect": [
+      1741,
+      838,
+      46,
+      46
+     ],
+     "sharedPixels": 460,
+     "spritePixels": 460
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1793,
+    857,
+    46,
+    46
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-type-small-spell.webp",
+   "previousLabel": "card-game-ccg-icon-type-small-spell",
+   "originalId": "card-game-ccg-icon-type-small-spell",
+   "status": "sprite",
+   "visiblePixels": 189,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_IconType_Small_Spell",
+     "rect": [
+      1793,
+      857,
+      46,
+      46
+     ],
+     "sharedPixels": 189,
+     "spritePixels": 189
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1557,
+    1031,
+    40,
+    55
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-arrow-change.webp",
+   "previousLabel": "card-game-ccg-icon-arrow-change",
+   "originalId": "card-game-ccg-icon-arrow-change",
+   "status": "sprite",
+   "visiblePixels": 1020,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_ArrowChange",
+     "rect": [
+      1557,
+      1031,
+      40,
+      55
+     ],
+     "sharedPixels": 1020,
+     "spritePixels": 1020
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1119,
+    676,
+    47,
+    59
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-battle-log.webp",
+   "previousLabel": "card-game-ccg-icon-battle-log",
+   "originalId": "card-game-ccg-icon-battle-log",
+   "status": "sprite",
+   "visiblePixels": 2014,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_BattleLog",
+     "rect": [
+      1119,
+      676,
+      47,
+      59
+     ],
+     "sharedPixels": 2014,
+     "spritePixels": 2014
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1693,
+    838,
+    46,
+    46
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-battle-log-small.webp",
+   "previousLabel": "card-game-ccg-icon-battle-log-small",
+   "originalId": "card-game-ccg-icon-battle-log-small",
+   "status": "sprite",
+   "visiblePixels": 765,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_BattleLog_Small",
+     "rect": [
+      1693,
+      838,
+      46,
+      46
+     ],
+     "sharedPixels": 765,
+     "spritePixels": 765
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1240,
+    1048,
+    32,
+    60
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-battle-pause.webp",
+   "previousLabel": "card-game-ccg-icon-battle-pause",
+   "originalId": "card-game-ccg-icon-battle-pause",
+   "status": "sprite",
+   "visiblePixels": 938,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_BattlePause",
+     "rect": [
+      1240,
+      1048,
+      32,
+      60
+     ],
+     "sharedPixels": 938,
+     "spritePixels": 938
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    130,
+    872,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-big-damage.webp",
+   "previousLabel": "card-game-ccg-icon-big-damage",
+   "originalId": "card-game-ccg-icon-big-damage",
+   "status": "sprite",
+   "visiblePixels": 1331,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Big_Damage",
+     "rect": [
+      130,
+      872,
+      128,
+      135
+     ],
+     "sharedPixels": 1331,
+     "spritePixels": 1331
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    390,
+    790,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-big-shield.webp",
+   "previousLabel": "card-game-ccg-icon-big-shield",
+   "originalId": "card-game-ccg-icon-big-shield",
+   "status": "sprite",
+   "visiblePixels": 1548,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Big_Shield",
+     "rect": [
+      390,
+      790,
+      128,
+      135
+     ],
+     "sharedPixels": 1548,
+     "spritePixels": 1548
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1228,
+    892,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-check.webp",
+   "previousLabel": "card-game-ccg-icon-check",
+   "originalId": "card-game-ccg-icon-check",
+   "status": "sprite",
+   "visiblePixels": 559,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Check",
+     "rect": [
+      1228,
+      892,
+      64,
+      64
+     ],
+     "sharedPixels": 559,
+     "spritePixels": 559
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    866,
+    730,
+    60,
+    60
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-close.webp",
+   "previousLabel": "card-game-ccg-icon-close",
+   "originalId": "card-game-ccg-icon-close",
+   "status": "sprite",
+   "visiblePixels": 1196,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Close",
+     "rect": [
+      866,
+      730,
+      60,
+      60
+     ],
+     "sharedPixels": 1196,
+     "spritePixels": 1196
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1073,
+    643,
+    44,
+    44
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-count-durability.webp",
+   "previousLabel": "card-game-ccg-icon-count-durability",
+   "originalId": "card-game-ccg-icon-count-durability",
+   "status": "sprite",
+   "visiblePixels": 552,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_CountDurability",
+     "rect": [
+      1073,
+      643,
+      44,
+      44
+     ],
+     "sharedPixels": 552,
+     "spritePixels": 552
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1689,
+    936,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-dump.webp",
+   "previousLabel": "card-game-ccg-icon-dump",
+   "originalId": "card-game-ccg-icon-dump",
+   "status": "sprite",
+   "visiblePixels": 1761,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Dump",
+     "rect": [
+      1689,
+      936,
+      64,
+      64
+     ],
+     "sharedPixels": 1761,
+     "spritePixels": 1761
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1635,
+    831,
+    45,
+    45
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-enemy.webp",
+   "previousLabel": "card-game-ccg-icon-enemy",
+   "originalId": "card-game-ccg-icon-enemy",
+   "status": "sprite",
+   "visiblePixels": 1422,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Enemy",
+     "rect": [
+      1635,
+      831,
+      45,
+      45
+     ],
+     "sharedPixels": 1422,
+     "spritePixels": 1422
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1693,
+    886,
+    48,
+    48
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-exit.webp",
+   "previousLabel": "card-game-ccg-icon-exit",
+   "originalId": "card-game-ccg-icon-exit",
+   "status": "sprite",
+   "visiblePixels": 760,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Exit",
+     "rect": [
+      1693,
+      886,
+      48,
+      48
+     ],
+     "sharedPixels": 760,
+     "spritePixels": 760
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1623,
+    958,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-normal-battle.webp",
+   "previousLabel": "card-game-ccg-icon-normal-battle",
+   "originalId": "card-game-ccg-icon-normal-battle",
+   "status": "sprite",
+   "visiblePixels": 1583,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_NormalBattle",
+     "rect": [
+      1623,
+      958,
+      64,
+      64
+     ],
+     "sharedPixels": 1583,
+     "spritePixels": 1583
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1296,
+    896,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-pass.webp",
+   "previousLabel": "card-game-ccg-icon-pass",
+   "originalId": "card-game-ccg-icon-pass",
+   "status": "sprite",
+   "visiblePixels": 749,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Pass",
+     "rect": [
+      1296,
+      896,
+      64,
+      64
+     ],
+     "sharedPixels": 749,
+     "spritePixels": 749
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1036,
+    689,
+    61,
+    45
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-reinforce.webp",
+   "previousLabel": "card-game-ccg-icon-reinforce",
+   "originalId": "card-game-ccg-icon-reinforce",
+   "status": "sprite",
+   "visiblePixels": 1814,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Reinforce",
+     "rect": [
+      1036,
+      689,
+      61,
+      45
+     ],
+     "sharedPixels": 1814,
+     "spritePixels": 1814
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1894,
+    1032,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-replace-cards.webp",
+   "previousLabel": "card-game-ccg-icon-replace-cards",
+   "originalId": "card-game-ccg-icon-replace-cards",
+   "status": "sprite",
+   "visiblePixels": 1188,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_ReplaceCards",
+     "rect": [
+      1894,
+      1032,
+      64,
+      64
+     ],
+     "sharedPixels": 1188,
+     "spritePixels": 1188
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1828,
+    971,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-return.webp",
+   "previousLabel": "card-game-ccg-icon-return",
+   "originalId": "card-game-ccg-icon-return",
+   "status": "sprite",
+   "visiblePixels": 727,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Return",
+     "rect": [
+      1828,
+      971,
+      64,
+      64
+     ],
+     "sharedPixels": 727,
+     "spritePixels": 727
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1960,
+    1032,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-revive.webp",
+   "previousLabel": "card-game-ccg-icon-revive",
+   "originalId": "card-game-ccg-icon-revive",
+   "status": "sprite",
+   "visiblePixels": 1305,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Revive",
+     "rect": [
+      1960,
+      1032,
+      64,
+      64
+     ],
+     "sharedPixels": 1305,
+     "spritePixels": 1305
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1294,
+    838,
+    56,
+    56
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-shield.webp",
+   "previousLabel": "card-game-ccg-icon-shield",
+   "originalId": "card-game-ccg-icon-shield",
+   "status": "sprite",
+   "visiblePixels": 1608,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Shield",
+     "rect": [
+      1294,
+      838,
+      56,
+      56
+     ],
+     "sharedPixels": 1608,
+     "spritePixels": 1608
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1762,
+    1002,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-shift.webp",
+   "previousLabel": "card-game-ccg-icon-shift",
+   "originalId": "card-game-ccg-icon-shift",
+   "status": "sprite",
+   "visiblePixels": 811,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Shift",
+     "rect": [
+      1762,
+      1002,
+      64,
+      64
+     ],
+     "sharedPixels": 811,
+     "spritePixels": 811
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    678,
+    1300,
+    92,
+    43
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-sort.webp",
+   "previousLabel": "card-game-ccg-icon-sort",
+   "originalId": "card-game-ccg-icon-sort",
+   "status": "sprite",
+   "visiblePixels": 1639,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_Sort",
+     "rect": [
+      678,
+      1300,
+      92,
+      43
+     ],
+     "sharedPixels": 1639,
+     "spritePixels": 1639
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1696,
+    1002,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-toast-heal.webp",
+   "previousLabel": "card-game-ccg-icon-toast-heal",
+   "originalId": "card-game-ccg-icon-toast-heal",
+   "status": "sprite",
+   "visiblePixels": 1465,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_ToastHeal",
+     "rect": [
+      1696,
+      1002,
+      64,
+      64
+     ],
+     "sharedPixels": 1465,
+     "spritePixels": 1465
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1973,
+    1098,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-toast-notice.webp",
+   "previousLabel": "card-game-ccg-icon-toast-notice",
+   "originalId": "card-game-ccg-icon-toast-notice",
+   "status": "sprite",
+   "visiblePixels": 585,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_ToastNotice",
+     "rect": [
+      1973,
+      1098,
+      64,
+      64
+     ],
+     "sharedPixels": 585,
+     "spritePixels": 585
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    866,
+    794,
+    12,
+    12
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-turn-progress.webp",
+   "previousLabel": "card-game-ccg-icon-turn-progress",
+   "originalId": "card-game-ccg-icon-turn-progress",
+   "status": "sprite",
+   "visiblePixels": 95,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_TurnProgress",
+     "rect": [
+      866,
+      794,
+      12,
+      12
+     ],
+     "sharedPixels": 95,
+     "spritePixels": 95
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1577,
+    900,
+    56,
+    56
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-view-cost.webp",
+   "previousLabel": "card-game-ccg-icon-view-cost",
+   "originalId": "card-game-ccg-icon-view-cost",
+   "status": "sprite",
+   "visiblePixels": 1631,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_ViewCost",
+     "rect": [
+      1577,
+      900,
+      56,
+      56
+     ],
+     "sharedPixels": 1631,
+     "spritePixels": 1631
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1635,
+    878,
+    56,
+    56
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-view-damage.webp",
+   "previousLabel": "card-game-ccg-icon-view-damage",
+   "originalId": "card-game-ccg-icon-view-damage",
+   "status": "sprite",
+   "visiblePixels": 1600,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_ViewDamage",
+     "rect": [
+      1635,
+      878,
+      56,
+      56
+     ],
+     "sharedPixels": 1600,
+     "spritePixels": 1600
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    1490,
+    839,
+    56,
+    56
+   ],
+   "file": "icons/ui-glyphs/card-game-ccg-icon-view-heal.webp",
+   "previousLabel": "card-game-ccg-icon-view-heal",
+   "originalId": "card-game-ccg-icon-view-heal",
+   "status": "sprite",
+   "visiblePixels": 1606,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CCG_Icon_ViewHeal",
+     "rect": [
+      1490,
+      839,
+      56,
+      56
+     ],
+     "sharedPixels": 1606,
+     "spritePixels": 1606
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    609,
+    921,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-skillicon-effect.webp",
+   "previousLabel": "card-game-skillicon-effect",
+   "originalId": "card-game-skillicon-effect",
+   "status": "sprite",
+   "visiblePixels": 1244,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SKILLICON_EFFECT",
+     "rect": [
+      609,
+      921,
+      128,
+      135
+     ],
+     "sharedPixels": 1244,
+     "spritePixels": 1244
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    349,
+    927,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-skillicon-heal.webp",
+   "previousLabel": "card-game-skillicon-heal",
+   "originalId": "card-game-skillicon-heal",
+   "status": "sprite",
+   "visiblePixels": 2431,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SKILLICON_HEAL",
+     "rect": [
+      349,
+      927,
+      128,
+      135
+     ],
+     "sharedPixels": 2431,
+     "spritePixels": 2431
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    442,
+    1064,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-skillicon-shield.webp",
+   "previousLabel": "card-game-skillicon-shield",
+   "originalId": "card-game-skillicon-shield",
+   "status": "sprite",
+   "visiblePixels": 2595,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SKILLICON_SHIELD",
+     "rect": [
+      442,
+      1064,
+      128,
+      135
+     ],
+     "sharedPixels": 2595,
+     "spritePixels": 2595
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    826,
+    932,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-skillicon-statbuff.webp",
+   "previousLabel": "card-game-skillicon-statbuff",
+   "originalId": "card-game-skillicon-statbuff",
+   "status": "sprite",
+   "visiblePixels": 2844,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SKILLICON_STATBUFF",
+     "rect": [
+      826,
+      932,
+      128,
+      135
+     ],
+     "sharedPixels": 2844,
+     "spritePixels": 2844
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    479,
+    927,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-skillicon-statdebuff.webp",
+   "previousLabel": "card-game-skillicon-statdebuff",
+   "originalId": "card-game-skillicon-statdebuff",
+   "status": "sprite",
+   "visiblePixels": 2956,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SKILLICON_STATDEBUFF",
+     "rect": [
+      479,
+      927,
+      128,
+      135
+     ],
+     "sharedPixels": 2956,
+     "spritePixels": 2956
+    }
+   ]
+  },
+  {
+   "sheet": "CardGame.png",
+   "crop": [
+    0,
+    735,
+    128,
+    135
+   ],
+   "file": "icons/ui-glyphs/card-game-skillicon-target.webp",
+   "previousLabel": "card-game-skillicon-target",
+   "originalId": "card-game-skillicon-target",
+   "status": "sprite",
+   "visiblePixels": 3029,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SKILLICON_TARGET",
+     "rect": [
+      0,
+      735,
+      128,
+      135
+     ],
+     "sharedPixels": 3029,
+     "spritePixels": 3029
+    }
+   ]
+  },
+  {
    "sheet": "Worldraid.png",
    "crop": [
     277,
@@ -12838,6 +14798,678 @@
    ]
   },
   {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1777,
+    892,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-back-02.webp",
+   "previousLabel": "worldraid-854-icon-back-02",
+   "originalId": "worldraid-854-icon-back-02",
+   "status": "sprite",
+   "visiblePixels": 788,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Back_02",
+     "rect": [
+      1777,
+      892,
+      64,
+      64
+     ],
+     "sharedPixels": 788,
+     "spritePixels": 788
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1975,
+    1521,
+    54,
+    54
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-battle-clear.webp",
+   "previousLabel": "worldraid-854-icon-battle-clear",
+   "originalId": "worldraid-854-icon-battle-clear",
+   "status": "sprite",
+   "visiblePixels": 402,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_BattleClear",
+     "rect": [
+      1975,
+      1521,
+      54,
+      54
+     ],
+     "sharedPixels": 402,
+     "spritePixels": 402
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1843,
+    892,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-check.webp",
+   "previousLabel": "worldraid-854-icon-check",
+   "originalId": "worldraid-854-icon-check",
+   "status": "sprite",
+   "visiblePixels": 501,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Check",
+     "rect": [
+      1843,
+      892,
+      64,
+      64
+     ],
+     "sharedPixels": 501,
+     "spritePixels": 501
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1790,
+    1791,
+    55,
+    75
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-core-00.webp",
+   "previousLabel": "worldraid-854-icon-core-00",
+   "originalId": "worldraid-854-icon-core-00",
+   "status": "sprite",
+   "visiblePixels": 1562,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Core_00",
+     "rect": [
+      1790,
+      1791,
+      55,
+      75
+     ],
+     "sharedPixels": 1562,
+     "spritePixels": 1562
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1426,
+    1246,
+    104,
+    80
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-core-01.webp",
+   "previousLabel": "worldraid-854-icon-core-01",
+   "originalId": "worldraid-854-icon-core-01",
+   "status": "sprite",
+   "visiblePixels": 3155,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Core_01",
+     "rect": [
+      1426,
+      1246,
+      104,
+      80
+     ],
+     "sharedPixels": 3155,
+     "spritePixels": 3155
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1706,
+    649,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-diamond.webp",
+   "previousLabel": "worldraid-854-icon-diamond",
+   "originalId": "worldraid-854-icon-diamond",
+   "status": "sprite",
+   "visiblePixels": 1380,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Diamond",
+     "rect": [
+      1706,
+      649,
+      64,
+      64
+     ],
+     "sharedPixels": 1380,
+     "spritePixels": 1380
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1814,
+    1322,
+    28,
+    33
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-dot-red.webp",
+   "previousLabel": "worldraid-854-icon-dot-red",
+   "originalId": "worldraid-854-icon-dot-red",
+   "status": "sprite",
+   "visiblePixels": 558,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_DotRed",
+     "rect": [
+      1814,
+      1322,
+      28,
+      33
+     ],
+     "sharedPixels": 558,
+     "spritePixels": 558
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1849,
+    1318,
+    60,
+    29
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-dot-yellow-add.webp",
+   "previousLabel": "worldraid-854-icon-dot-yellow-add",
+   "originalId": "worldraid-854-icon-dot-yellow-add",
+   "status": "sprite",
+   "visiblePixels": 398,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_DotYellow_Add",
+     "rect": [
+      1849,
+      1318,
+      60,
+      29
+     ],
+     "sharedPixels": 398,
+     "spritePixels": 398
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1777,
+    958,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-enemy.webp",
+   "previousLabel": "worldraid-854-icon-enemy",
+   "originalId": "worldraid-854-icon-enemy",
+   "status": "sprite",
+   "visiblePixels": 1028,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Enemy",
+     "rect": [
+      1777,
+      958,
+      64,
+      64
+     ],
+     "sharedPixels": 1028,
+     "spritePixels": 1028
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1975,
+    1465,
+    54,
+    54
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-fierce.webp",
+   "previousLabel": "worldraid-854-icon-fierce",
+   "originalId": "worldraid-854-icon-fierce",
+   "status": "sprite",
+   "visiblePixels": 793,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Fierce",
+     "rect": [
+      1975,
+      1465,
+      54,
+      54
+     ],
+     "sharedPixels": 793,
+     "spritePixels": 793
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1087,
+    1135,
+    93,
+    82
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-hide-ui.webp",
+   "previousLabel": "worldraid-854-icon-hide-ui",
+   "originalId": "worldraid-854-icon-hide-ui",
+   "status": "sprite",
+   "visiblePixels": 1474,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_HideUI",
+     "rect": [
+      1087,
+      1135,
+      93,
+      82
+     ],
+     "sharedPixels": 1474,
+     "spritePixels": 1474
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1893,
+    551,
+    54,
+    7
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-home-01.webp",
+   "previousLabel": "worldraid-854-icon-home-01",
+   "originalId": "worldraid-854-icon-home-01",
+   "status": "sprite",
+   "visiblePixels": 108,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Home_01",
+     "rect": [
+      1893,
+      551,
+      54,
+      7
+     ],
+     "sharedPixels": 108,
+     "spritePixels": 108
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1838,
+    694,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-max.webp",
+   "previousLabel": "worldraid-854-icon-max",
+   "originalId": "worldraid-854-icon-max",
+   "status": "sprite",
+   "visiblePixels": 511,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Max",
+     "rect": [
+      1838,
+      694,
+      64,
+      64
+     ],
+     "sharedPixels": 511,
+     "spritePixels": 511
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1893,
+    760,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-minus.webp",
+   "previousLabel": "worldraid-854-icon-minus",
+   "originalId": "worldraid-854-icon-minus",
+   "status": "sprite",
+   "visiblePixels": 276,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Minus",
+     "rect": [
+      1893,
+      760,
+      64,
+      64
+     ],
+     "sharedPixels": 276,
+     "spritePixels": 276
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1909,
+    958,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-mock-battle.webp",
+   "previousLabel": "worldraid-854-icon-mock-battle",
+   "originalId": "worldraid-854-icon-mock-battle",
+   "status": "sprite",
+   "visiblePixels": 919,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_MockBattle",
+     "rect": [
+      1909,
+      958,
+      64,
+      64
+     ],
+     "sharedPixels": 919,
+     "spritePixels": 919
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1772,
+    704,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-party.webp",
+   "previousLabel": "worldraid-854-icon-party",
+   "originalId": "worldraid-854-icon-party",
+   "status": "sprite",
+   "visiblePixels": 1125,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Party",
+     "rect": [
+      1772,
+      704,
+      64,
+      64
+     ],
+     "sharedPixels": 1125,
+     "spritePixels": 1125
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1802,
+    1523,
+    52,
+    52
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-plus.webp",
+   "previousLabel": "worldraid-854-icon-plus",
+   "originalId": "worldraid-854-icon-plus",
+   "status": "sprite",
+   "visiblePixels": 719,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Plus",
+     "rect": [
+      1802,
+      1523,
+      52,
+      52
+     ],
+     "sharedPixels": 719,
+     "spritePixels": 719
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1772,
+    638,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-plus2.webp",
+   "previousLabel": "worldraid-854-icon-plus2",
+   "originalId": "worldraid-854-icon-plus2",
+   "status": "sprite",
+   "visiblePixels": 516,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Plus2",
+     "rect": [
+      1772,
+      638,
+      64,
+      64
+     ],
+     "sharedPixels": 516,
+     "spritePixels": 516
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1526,
+    1156,
+    88,
+    88
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-popup-exit.webp",
+   "previousLabel": "worldraid-854-icon-popup-exit",
+   "originalId": "worldraid-854-icon-popup-exit",
+   "status": "sprite",
+   "visiblePixels": 1275,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_PopupExit",
+     "rect": [
+      1526,
+      1156,
+      88,
+      88
+     ],
+     "sharedPixels": 1275,
+     "spritePixels": 1275
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1655,
+    1014,
+    75,
+    23
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-setting-01.webp",
+   "previousLabel": "worldraid-854-icon-setting-01",
+   "originalId": "worldraid-854-icon-setting-01",
+   "status": "sprite",
+   "visiblePixels": 133,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Setting_01",
+     "rect": [
+      1655,
+      1014,
+      75,
+      23
+     ],
+     "sharedPixels": 133,
+     "spritePixels": 133
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1532,
+    1251,
+    102,
+    75
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-show-ui.webp",
+   "previousLabel": "worldraid-854-icon-show-ui",
+   "originalId": "worldraid-854-icon-show-ui",
+   "status": "sprite",
+   "visiblePixels": 1204,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_ShowUI",
+     "rect": [
+      1532,
+      1251,
+      102,
+      75
+     ],
+     "sharedPixels": 1204,
+     "spritePixels": 1204
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1474,
+    803,
+    72,
+    72
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-ticket.webp",
+   "previousLabel": "worldraid-854-icon-ticket",
+   "originalId": "worldraid-854-icon-ticket",
+   "status": "sprite",
+   "visiblePixels": 1608,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Ticket",
+     "rect": [
+      1474,
+      803,
+      72,
+      72
+     ],
+     "sharedPixels": 1608,
+     "spritePixels": 1608
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1683,
+    803,
+    56,
+    56
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-upgrade-active.webp",
+   "previousLabel": "worldraid-854-icon-upgrade-active",
+   "originalId": "worldraid-854-icon-upgrade-active",
+   "status": "sprite",
+   "visiblePixels": 872,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Upgrade_Active",
+     "rect": [
+      1683,
+      803,
+      56,
+      56
+     ],
+     "sharedPixels": 872,
+     "spritePixels": 872
+    }
+   ]
+  },
+  {
+   "sheet": "Worldraid_854.png",
+   "crop": [
+    1588,
+    1496,
+    56,
+    56
+   ],
+   "file": "icons/ui-glyphs/worldraid-854-icon-upgrade-passive.webp",
+   "previousLabel": "worldraid-854-icon-upgrade-passive",
+   "originalId": "worldraid-854-icon-upgrade-passive",
+   "status": "sprite",
+   "visiblePixels": 672,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "WorldRaid854_Icon_Upgrade_Passive",
+     "rect": [
+      1588,
+      1496,
+      56,
+      56
+     ],
+     "sharedPixels": 672,
+     "spritePixels": 672
+    }
+   ]
+  },
+  {
    "sheet": "SNS.png",
    "crop": [
     1817,
@@ -13254,6 +15886,62 @@
      ],
      "sharedPixels": 1581,
      "spritePixels": 1581
+    }
+   ]
+  },
+  {
+   "sheet": "SNS.png",
+   "crop": [
+    1990,
+    649,
+    52,
+    246
+   ],
+   "file": "icons/ui-glyphs/sns-icon-arrow.webp",
+   "previousLabel": "sns-icon-arrow",
+   "originalId": "sns-icon-arrow",
+   "status": "sprite",
+   "visiblePixels": 10373,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SNS_Icon_Arrow",
+     "rect": [
+      1990,
+      649,
+      52,
+      246
+     ],
+     "sharedPixels": 10373,
+     "spritePixels": 10373
+    }
+   ]
+  },
+  {
+   "sheet": "SNS.png",
+   "crop": [
+    0,
+    31,
+    236,
+    36
+   ],
+   "file": "icons/ui-glyphs/sns-icon-none.webp",
+   "previousLabel": "sns-icon-none",
+   "originalId": "sns-icon-none",
+   "status": "sprite",
+   "visiblePixels": 2441,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "SNS_Icon_None",
+     "rect": [
+      0,
+      31,
+      236,
+      36
+     ],
+     "sharedPixels": 2441,
+     "spritePixels": 2441
     }
    ]
   },
@@ -13954,6 +16642,314 @@
      ],
      "sharedPixels": 1083,
      "spritePixels": 1083
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    986,
+    1902,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-ap-00.webp",
+   "previousLabel": "cash-shop-icon-ap-00",
+   "originalId": "cash-shop-icon-ap-00",
+   "status": "sprite",
+   "visiblePixels": 631,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_Ap_00",
+     "rect": [
+      986,
+      1902,
+      64,
+      64
+     ],
+     "sharedPixels": 631,
+     "spritePixels": 631
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    518,
+    116,
+    74,
+    26
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-hot-01.webp",
+   "previousLabel": "cash-shop-icon-hot-01",
+   "originalId": "cash-shop-icon-hot-01",
+   "status": "sprite",
+   "visiblePixels": 852,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_Hot_01",
+     "rect": [
+      518,
+      116,
+      74,
+      26
+     ],
+     "sharedPixels": 852,
+     "spritePixels": 852
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    1108,
+    1984,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-recommend-00.webp",
+   "previousLabel": "cash-shop-icon-recommend-00",
+   "originalId": "cash-shop-icon-recommend-00",
+   "status": "sprite",
+   "visiblePixels": 1060,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_Recommend_00",
+     "rect": [
+      1108,
+      1984,
+      64,
+      64
+     ],
+     "sharedPixels": 1060,
+     "spritePixels": 1060
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    1052,
+    1852,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-recommend-01.webp",
+   "previousLabel": "cash-shop-icon-recommend-01",
+   "originalId": "cash-shop-icon-recommend-01",
+   "status": "sprite",
+   "visiblePixels": 281,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_Recommend_01",
+     "rect": [
+      1052,
+      1852,
+      64,
+      64
+     ],
+     "sharedPixels": 281,
+     "spritePixels": 281
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    716,
+    82,
+    98,
+    32
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-tag-new.webp",
+   "previousLabel": "cash-shop-icon-tag-new",
+   "originalId": "cash-shop-icon-tag-new",
+   "status": "sprite",
+   "visiblePixels": 1788,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_Tag_New",
+     "rect": [
+      716,
+      82,
+      98,
+      32
+     ],
+     "sharedPixels": 1788,
+     "spritePixels": 1788
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    662,
+    956,
+    98,
+    32
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-tag-reset.webp",
+   "previousLabel": "cash-shop-icon-tag-reset",
+   "originalId": "cash-shop-icon-tag-reset",
+   "status": "sprite",
+   "visiblePixels": 2291,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_Tag_Reset",
+     "rect": [
+      662,
+      956,
+      98,
+      32
+     ],
+     "sharedPixels": 2291,
+     "spritePixels": 2291
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    1306,
+    1984,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-time-limit-00.webp",
+   "previousLabel": "cash-shop-icon-time-limit-00",
+   "originalId": "cash-shop-icon-time-limit-00",
+   "status": "sprite",
+   "visiblePixels": 990,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_TimeLimit_00",
+     "rect": [
+      1306,
+      1984,
+      64,
+      64
+     ],
+     "sharedPixels": 990,
+     "spritePixels": 990
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    1052,
+    1918,
+    64,
+    64
+   ],
+   "file": "icons/ui-glyphs/cash-shop-icon-time-limit-01.webp",
+   "previousLabel": "cash-shop-icon-time-limit-01",
+   "originalId": "cash-shop-icon-time-limit-01",
+   "status": "sprite",
+   "visiblePixels": 995,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "CashShop_Icon_TimeLimit_01",
+     "rect": [
+      1052,
+      1918,
+      64,
+      64
+     ],
+     "sharedPixels": 995,
+     "spritePixels": 995
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    550,
+    299,
+    228,
+    228
+   ],
+   "file": "icons/ui-glyphs/cash-shop-step-up-icon-check-00.webp",
+   "previousLabel": "cash-shop-step-up-icon-check-00",
+   "originalId": "cash-shop-step-up-icon-check-00",
+   "status": "sprite",
+   "visiblePixels": 4123,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "StepUp_Icon_Check_00",
+     "rect": [
+      550,
+      299,
+      228,
+      228
+     ],
+     "sharedPixels": 4123,
+     "spritePixels": 4123
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    947,
+    695,
+    98,
+    81
+   ],
+   "file": "icons/ui-glyphs/cash-shop-step-up-icon-check-01.webp",
+   "previousLabel": "cash-shop-step-up-icon-check-01",
+   "originalId": "cash-shop-step-up-icon-check-01",
+   "status": "sprite",
+   "visiblePixels": 2069,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "StepUp_Icon_Check_01",
+     "rect": [
+      947,
+      695,
+      98,
+      81
+     ],
+     "sharedPixels": 2069,
+     "spritePixels": 2069
+    }
+   ]
+  },
+  {
+   "sheet": "CashShop.png",
+   "crop": [
+    474,
+    2,
+    37,
+    37
+   ],
+   "file": "icons/ui-glyphs/cash-shop-step-up-icon-red-dot.webp",
+   "previousLabel": "cash-shop-step-up-icon-red-dot",
+   "originalId": "cash-shop-step-up-icon-red-dot",
+   "status": "sprite",
+   "visiblePixels": 748,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "StepUp_Icon_RedDot",
+     "rect": [
+      474,
+      2,
+      37,
+      37
+     ],
+     "sharedPixels": 748,
+     "spritePixels": 748
     }
    ]
   },
@@ -15078,6 +18074,230 @@
    ]
   },
   {
+   "sheet": "Janken.png",
+   "crop": [
+    810,
+    633,
+    32,
+    34
+   ],
+   "file": "icons/ui-glyphs/janken-icon-atk.webp",
+   "previousLabel": "janken-icon-atk",
+   "originalId": "janken-icon-atk",
+   "status": "sprite",
+   "visiblePixels": 373,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_Atk",
+     "rect": [
+      810,
+      633,
+      32,
+      34
+     ],
+     "sharedPixels": 373,
+     "spritePixels": 373
+    }
+   ]
+  },
+  {
+   "sheet": "Janken.png",
+   "crop": [
+    1076,
+    581,
+    41,
+    40
+   ],
+   "file": "icons/ui-glyphs/janken-icon-damage.webp",
+   "previousLabel": "janken-icon-damage",
+   "originalId": "janken-icon-damage",
+   "status": "sprite",
+   "visiblePixels": 890,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_Damage",
+     "rect": [
+      1076,
+      581,
+      41,
+      40
+     ],
+     "sharedPixels": 890,
+     "spritePixels": 890
+    }
+   ]
+  },
+  {
+   "sheet": "Janken.png",
+   "crop": [
+    1464,
+    1243,
+    51,
+    55
+   ],
+   "file": "icons/ui-glyphs/janken-icon-info.webp",
+   "previousLabel": "janken-icon-info",
+   "originalId": "janken-icon-info",
+   "status": "sprite",
+   "visiblePixels": 886,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_Info",
+     "rect": [
+      1464,
+      1243,
+      51,
+      55
+     ],
+     "sharedPixels": 886,
+     "spritePixels": 886
+    }
+   ]
+  },
+  {
+   "sheet": "Janken.png",
+   "crop": [
+    721,
+    1430,
+    36,
+    48
+   ],
+   "file": "icons/ui-glyphs/janken-icon-pause.webp",
+   "previousLabel": "janken-icon-pause",
+   "originalId": "janken-icon-pause",
+   "status": "sprite",
+   "visiblePixels": 864,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_Pause",
+     "rect": [
+      721,
+      1430,
+      36,
+      48
+     ],
+     "sharedPixels": 864,
+     "spritePixels": 864
+    }
+   ]
+  },
+  {
+   "sheet": "Janken.png",
+   "crop": [
+    1000,
+    320,
+    30,
+    41
+   ],
+   "file": "icons/ui-glyphs/janken-icon-speed-01.webp",
+   "previousLabel": "janken-icon-speed-01",
+   "originalId": "janken-icon-speed-01",
+   "status": "sprite",
+   "visiblePixels": 639,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_Speed_01",
+     "rect": [
+      1000,
+      320,
+      30,
+      41
+     ],
+     "sharedPixels": 639,
+     "spritePixels": 639
+    }
+   ]
+  },
+  {
+   "sheet": "Janken.png",
+   "crop": [
+    1516,
+    1249,
+    42,
+    49
+   ],
+   "file": "icons/ui-glyphs/janken-icon-student.webp",
+   "previousLabel": "janken-icon-student",
+   "originalId": "janken-icon-student",
+   "status": "sprite",
+   "visiblePixels": 1191,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_Student",
+     "rect": [
+      1516,
+      1249,
+      42,
+      49
+     ],
+     "sharedPixels": 1191,
+     "spritePixels": 1191
+    }
+   ]
+  },
+  {
+   "sheet": "Janken.png",
+   "crop": [
+    456,
+    1199,
+    49,
+    43
+   ],
+   "file": "icons/ui-glyphs/janken-icon-total-damage.webp",
+   "previousLabel": "janken-icon-total-damage",
+   "originalId": "janken-icon-total-damage",
+   "status": "sprite",
+   "visiblePixels": 1105,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_TotalDamage",
+     "rect": [
+      456,
+      1199,
+      49,
+      43
+     ],
+     "sharedPixels": 1105,
+     "spritePixels": 1105
+    }
+   ]
+  },
+  {
+   "sheet": "Janken.png",
+   "crop": [
+    850,
+    404,
+    36,
+    48
+   ],
+   "file": "icons/ui-glyphs/janken-icon-turn.webp",
+   "previousLabel": "janken-icon-turn",
+   "originalId": "janken-icon-turn",
+   "status": "sprite",
+   "visiblePixels": 1041,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Janken_Icon_Turn",
+     "rect": [
+      850,
+      404,
+      36,
+      48
+     ],
+     "sharedPixels": 1041,
+     "spritePixels": 1041
+    }
+   ]
+  },
+  {
    "sheet": "ControllerKeyImage.png",
    "crop": [
     295,
@@ -15942,6 +19162,174 @@
      ],
      "sharedPixels": 35301,
      "spritePixels": 35301
+    }
+   ]
+  },
+  {
+   "sheet": "TankRacing.png",
+   "crop": [
+    1489,
+    807,
+    137,
+    138
+   ],
+   "file": "icons/ui-glyphs/tank-racing-btn-shoot-icon.webp",
+   "previousLabel": "tank-racing-btn-shoot-icon",
+   "originalId": "tank-racing-btn-shoot-icon",
+   "status": "sprite",
+   "visiblePixels": 3412,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "TankRacing_Btn_ShootIcon",
+     "rect": [
+      1489,
+      807,
+      137,
+      138
+     ],
+     "sharedPixels": 3412,
+     "spritePixels": 3412
+    }
+   ]
+  },
+  {
+   "sheet": "TankRacing.png",
+   "crop": [
+    581,
+    649,
+    64,
+    72
+   ],
+   "file": "icons/ui-glyphs/tank-racing-icon-fuel.webp",
+   "previousLabel": "tank-racing-icon-fuel",
+   "originalId": "tank-racing-icon-fuel",
+   "status": "sprite",
+   "visiblePixels": 2994,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "TankRacing_Icon_Fuel",
+     "rect": [
+      581,
+      649,
+      64,
+      72
+     ],
+     "sharedPixels": 2994,
+     "spritePixels": 2994
+    }
+   ]
+  },
+  {
+   "sheet": "TankRacing.png",
+   "crop": [
+    1220,
+    734,
+    53,
+    49
+   ],
+   "file": "icons/ui-glyphs/tank-racing-icon-gehenna.webp",
+   "previousLabel": "tank-racing-icon-gehenna",
+   "originalId": "tank-racing-icon-gehenna",
+   "status": "sprite",
+   "visiblePixels": 774,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "TankRacing_Icon_Gehenna",
+     "rect": [
+      1220,
+      734,
+      53,
+      49
+     ],
+     "sharedPixels": 774,
+     "spritePixels": 774
+    }
+   ]
+  },
+  {
+   "sheet": "TankRacing.png",
+   "crop": [
+    962,
+    751,
+    46,
+    44
+   ],
+   "file": "icons/ui-glyphs/tank-racing-icon-trinity.webp",
+   "previousLabel": "tank-racing-icon-trinity",
+   "originalId": "tank-racing-icon-trinity",
+   "status": "sprite",
+   "visiblePixels": 766,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "TankRacing_Icon_Trinity",
+     "rect": [
+      962,
+      751,
+      46,
+      44
+     ],
+     "sharedPixels": 766,
+     "spritePixels": 766
+    }
+   ]
+  },
+  {
+   "sheet": "TankRacing.png",
+   "crop": [
+    1384,
+    1619,
+    186,
+    158
+   ],
+   "file": "icons/ui-glyphs/tank-racing-icon-upgrade-info-2.webp",
+   "previousLabel": "tank-racing-icon-upgrade-info-2",
+   "originalId": "tank-racing-icon-upgrade-info-2",
+   "status": "sprite",
+   "visiblePixels": 23437,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "TankRacing_Icon_UpgradeInfo_2",
+     "rect": [
+      1384,
+      1619,
+      186,
+      158
+     ],
+     "sharedPixels": 23437,
+     "spritePixels": 23437
+    }
+   ]
+  },
+  {
+   "sheet": "TankRacing.png",
+   "crop": [
+    1288,
+    816,
+    95,
+    31
+   ],
+   "file": "icons/ui-glyphs/tank-racing-location-icon.webp",
+   "previousLabel": "tank-racing-location-icon",
+   "originalId": "tank-racing-location-icon",
+   "status": "sprite",
+   "visiblePixels": 1491,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "TankRacing_LocationIcon",
+     "rect": [
+      1288,
+      816,
+      95,
+      31
+     ],
+     "sharedPixels": 1491,
+     "spritePixels": 1491
     }
    ]
   },
@@ -22628,6 +26016,1350 @@
      ],
      "sharedPixels": 217,
      "spritePixels": 2641
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1884,
+    819,
+    90,
+    90
+   ],
+   "file": "icons/ui-glyphs/common-cafe-icon-gift.webp",
+   "previousLabel": "common-cafe-icon-gift",
+   "originalId": "common-cafe-icon-gift",
+   "status": "sprite",
+   "visiblePixels": 4630,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Cafe_Icon_Gift",
+     "rect": [
+      1884,
+      819,
+      90,
+      90
+     ],
+     "sharedPixels": 4630,
+     "spritePixels": 4630
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1435,
+    1198,
+    14,
+    50
+   ],
+   "file": "icons/ui-glyphs/common-cafe-icon-item-info.webp",
+   "previousLabel": "common-cafe-icon-item-info",
+   "originalId": "common-cafe-icon-item-info",
+   "status": "sprite",
+   "visiblePixels": 533,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Cafe_Icon_ItemInfo",
+     "rect": [
+      1435,
+      1198,
+      14,
+      50
+     ],
+     "sharedPixels": 533,
+     "spritePixels": 533
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2431,
+    78,
+    50,
+    50
+   ],
+   "file": "icons/ui-glyphs/common-cafe-icon-name-edit.webp",
+   "previousLabel": "common-cafe-icon-name-edit",
+   "originalId": "common-cafe-icon-name-edit",
+   "status": "sprite",
+   "visiblePixels": 914,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Cafe_Icon_NameEdit",
+     "rect": [
+      2431,
+      78,
+      50,
+      50
+     ],
+     "sharedPixels": 914,
+     "spritePixels": 914
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2485,
+    482,
+    52,
+    54
+   ],
+   "file": "icons/ui-glyphs/common-btn-icon-assist.webp",
+   "previousLabel": "common-btn-icon-assist",
+   "originalId": "common-btn-icon-assist",
+   "status": "sprite",
+   "visiblePixels": 1129,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_BtnIcon_Assist",
+     "rect": [
+      2485,
+      482,
+      52,
+      54
+     ],
+     "sharedPixels": 1129,
+     "spritePixels": 1129
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2368,
+    582,
+    57,
+    57
+   ],
+   "file": "icons/ui-glyphs/common-charlist-icon-view-full.webp",
+   "previousLabel": "common-charlist-icon-view-full",
+   "originalId": "common-charlist-icon-view-full",
+   "status": "sprite",
+   "visiblePixels": 2810,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Charlist_Icon_ViewFull",
+     "rect": [
+      2368,
+      582,
+      57,
+      57
+     ],
+     "sharedPixels": 2810,
+     "spritePixels": 2810
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2325,
+    501,
+    57,
+    57
+   ],
+   "file": "icons/ui-glyphs/common-charlist-icon-view-small.webp",
+   "previousLabel": "common-charlist-icon-view-small",
+   "originalId": "common-charlist-icon-view-small",
+   "status": "sprite",
+   "visiblePixels": 2679,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Charlist_Icon_ViewSmall",
+     "rect": [
+      2325,
+      501,
+      57,
+      57
+     ],
+     "sharedPixels": 2679,
+     "spritePixels": 2679
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2142,
+    923,
+    47,
+    62
+   ],
+   "file": "icons/ui-glyphs/common-formation-form-mark-1.webp",
+   "previousLabel": "common-formation-form-mark-1",
+   "originalId": "common-formation-form-mark-1",
+   "status": "sprite",
+   "visiblePixels": 2429,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Formation_FormMark_1",
+     "rect": [
+      2142,
+      923,
+      47,
+      62
+     ],
+     "sharedPixels": 2429,
+     "spritePixels": 2429
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2060,
+    853,
+    47,
+    62
+   ],
+   "file": "icons/ui-glyphs/common-formation-form-mark-2.webp",
+   "previousLabel": "common-formation-form-mark-2",
+   "originalId": "common-formation-form-mark-2",
+   "status": "sprite",
+   "visiblePixels": 2431,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Formation_FormMark_2",
+     "rect": [
+      2060,
+      853,
+      47,
+      62
+     ],
+     "sharedPixels": 2431,
+     "spritePixels": 2431
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    859,
+    1665,
+    33,
+    46
+   ],
+   "file": "icons/ui-glyphs/common-icon-arrow.webp",
+   "previousLabel": "common-icon-arrow",
+   "originalId": "common-icon-arrow",
+   "status": "sprite",
+   "visiblePixels": 892,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Arrow",
+     "rect": [
+      859,
+      1665,
+      33,
+      46
+     ],
+     "sharedPixels": 892,
+     "spritePixels": 892
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2261,
+    398,
+    58,
+    72
+   ],
+   "file": "icons/ui-glyphs/common-icon-asist.webp",
+   "previousLabel": "common-icon-asist",
+   "originalId": "common-icon-asist",
+   "status": "sprite",
+   "visiblePixels": 4054,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Asist",
+     "rect": [
+      2261,
+      398,
+      58,
+      72
+     ],
+     "sharedPixels": 4054,
+     "spritePixels": 4054
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1559,
+    1738,
+    89,
+    114
+   ],
+   "file": "icons/ui-glyphs/common-icon-assistant.webp",
+   "previousLabel": "common-icon-assistant",
+   "originalId": "common-icon-assistant",
+   "status": "sprite",
+   "visiblePixels": 9140,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Assistant",
+     "rect": [
+      1559,
+      1738,
+      89,
+      114
+     ],
+     "sharedPixels": 9140,
+     "spritePixels": 9140
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2207,
+    246,
+    58,
+    72
+   ],
+   "file": "icons/ui-glyphs/common-icon-bot-assist.webp",
+   "previousLabel": "common-icon-bot-assist",
+   "originalId": "common-icon-bot-assist",
+   "status": "sprite",
+   "visiblePixels": 4050,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_BotAssist",
+     "rect": [
+      2207,
+      246,
+      58,
+      72
+     ],
+     "sharedPixels": 4050,
+     "spritePixels": 4050
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2746,
+    1723,
+    58,
+    64
+   ],
+   "file": "icons/ui-glyphs/common-icon-bulb.webp",
+   "previousLabel": "common-icon-bulb",
+   "originalId": "common-icon-bulb",
+   "status": "sprite",
+   "visiblePixels": 1253,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Bulb",
+     "rect": [
+      2746,
+      1723,
+      58,
+      64
+     ],
+     "sharedPixels": 1253,
+     "spritePixels": 1253
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1213,
+    1680,
+    94,
+    75
+   ],
+   "file": "icons/ui-glyphs/common-icon-cv.webp",
+   "previousLabel": "common-icon-cv",
+   "originalId": "common-icon-cv",
+   "status": "sprite",
+   "visiblePixels": 3639,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_CV",
+     "rect": [
+      1213,
+      1680,
+      94,
+      75
+     ],
+     "sharedPixels": 3639,
+     "spritePixels": 3639
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2374,
+    107,
+    50,
+    56
+   ],
+   "file": "icons/ui-glyphs/common-icon-cardshop-history.webp",
+   "previousLabel": "common-icon-cardshop-history",
+   "originalId": "common-icon-cardshop-history",
+   "status": "sprite",
+   "visiblePixels": 1978,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Cardshop_History",
+     "rect": [
+      2374,
+      107,
+      50,
+      56
+     ],
+     "sharedPixels": 1978,
+     "spritePixels": 1978
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2270,
+    932,
+    60,
+    53
+   ],
+   "file": "icons/ui-glyphs/common-icon-check-y-off.webp",
+   "previousLabel": "common-icon-check-y-off",
+   "originalId": "common-icon-check-y-off",
+   "status": "sprite",
+   "visiblePixels": 14,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Check_Y_Off",
+     "rect": [
+      2270,
+      932,
+      60,
+      53
+     ],
+     "sharedPixels": 14,
+     "spritePixels": 14
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1630,
+    664,
+    150,
+    77
+   ],
+   "file": "icons/item-art/common-icon-craft-skip-item.webp",
+   "previousLabel": "common-icon-craft-skip-item",
+   "originalId": "common-icon-craft-skip-item",
+   "status": "sprite",
+   "visiblePixels": 9692,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_CraftSkipItem",
+     "rect": [
+      1630,
+      664,
+      150,
+      77
+     ],
+     "sharedPixels": 9692,
+     "spritePixels": 9692
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1797,
+    11,
+    145,
+    44
+   ],
+   "file": "icons/ui-glyphs/common-icon-event.webp",
+   "previousLabel": "common-icon-event",
+   "originalId": "common-icon-event",
+   "status": "sprite",
+   "visiblePixels": 5373,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Event",
+     "rect": [
+      1797,
+      11,
+      145,
+      44
+     ],
+     "sharedPixels": 5373,
+     "spritePixels": 5373
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1507,
+    1435,
+    29,
+    29
+   ],
+   "file": "icons/ui-glyphs/common-icon-expend.webp",
+   "previousLabel": "common-icon-expend",
+   "originalId": "common-icon-expend",
+   "status": "sprite",
+   "visiblePixels": 474,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Expend",
+     "rect": [
+      1507,
+      1435,
+      29,
+      29
+     ],
+     "sharedPixels": 474,
+     "spritePixels": 474
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2311,
+    706,
+    62,
+    67
+   ],
+   "file": "icons/ui-glyphs/common-icon-filter-card.webp",
+   "previousLabel": "common-icon-filter-card",
+   "originalId": "common-icon-filter-card",
+   "status": "sprite",
+   "visiblePixels": 2033,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Filter_Card",
+     "rect": [
+      2311,
+      706,
+      62,
+      67
+     ],
+     "sharedPixels": 2033,
+     "spritePixels": 2033
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2280,
+    840,
+    34,
+    34
+   ],
+   "file": "icons/ui-glyphs/common-icon-filter-card-dot.webp",
+   "previousLabel": "common-icon-filter-card-dot",
+   "originalId": "common-icon-filter-card-dot",
+   "status": "sprite",
+   "visiblePixels": 784,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Filter_Card_Dot",
+     "rect": [
+      2280,
+      840,
+      34,
+      34
+     ],
+     "sharedPixels": 784,
+     "spritePixels": 784
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2192,
+    394,
+    67,
+    64
+   ],
+   "file": "icons/ui-glyphs/common-icon-formation-star-2.webp",
+   "previousLabel": "common-icon-formation-star-2",
+   "originalId": "common-icon-formation-star-2",
+   "status": "sprite",
+   "visiblePixels": 2366,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Formation_Star_2",
+     "rect": [
+      2192,
+      394,
+      67,
+      64
+     ],
+     "sharedPixels": 2366,
+     "spritePixels": 2366
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2233,
+    624,
+    67,
+    64
+   ],
+   "file": "icons/ui-glyphs/common-icon-formation-star-disable.webp",
+   "previousLabel": "common-icon-formation-star-disable",
+   "originalId": "common-icon-formation-star-disable",
+   "status": "sprite",
+   "visiblePixels": 2301,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Formation_Star_Disable",
+     "rect": [
+      2233,
+      624,
+      67,
+      64
+     ],
+     "sharedPixels": 2301,
+     "spritePixels": 2301
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1203,
+    762,
+    126,
+    154
+   ],
+   "file": "icons/ui-glyphs/common-icon-gacha.webp",
+   "previousLabel": "common-icon-gacha",
+   "originalId": "common-icon-gacha",
+   "status": "sprite",
+   "visiblePixels": 9479,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Gacha",
+     "rect": [
+      1203,
+      762,
+      126,
+      154
+     ],
+     "sharedPixels": 9479,
+     "spritePixels": 9479
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1210,
+    957,
+    126,
+    154
+   ],
+   "file": "icons/ui-glyphs/common-icon-gacha2.webp",
+   "previousLabel": "common-icon-gacha2",
+   "originalId": "common-icon-gacha2",
+   "status": "sprite",
+   "visiblePixels": 11827,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Gacha2",
+     "rect": [
+      1210,
+      957,
+      126,
+      154
+     ],
+     "sharedPixels": 11827,
+     "spritePixels": 11827
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2207,
+    320,
+    58,
+    72
+   ],
+   "file": "icons/ui-glyphs/common-icon-leader.webp",
+   "previousLabel": "common-icon-leader",
+   "originalId": "common-icon-leader",
+   "status": "sprite",
+   "visiblePixels": 3653,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Leader",
+     "rect": [
+      2207,
+      320,
+      58,
+      72
+     ],
+     "sharedPixels": 3653,
+     "spritePixels": 3653
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1897,
+    1535,
+    80,
+    80
+   ],
+   "file": "icons/ui-glyphs/common-icon-mail.webp",
+   "previousLabel": "common-icon-mail",
+   "originalId": "common-icon-mail",
+   "status": "sprite",
+   "visiblePixels": 2395,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Mail",
+     "rect": [
+      1897,
+      1535,
+      80,
+      80
+     ],
+     "sharedPixels": 2395,
+     "spritePixels": 2395
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2134,
+    1976,
+    83,
+    72
+   ],
+   "file": "icons/item-art/common-icon-master-coin-monthly-half.webp",
+   "previousLabel": "common-icon-master-coin-monthly-half",
+   "originalId": "common-icon-master-coin-monthly-half",
+   "status": "sprite",
+   "visiblePixels": 4101,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_MasterCoin_Monthly_Half",
+     "rect": [
+      2134,
+      1976,
+      83,
+      72
+     ],
+     "sharedPixels": 4101,
+     "spritePixels": 4101
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2432,
+    326,
+    53,
+    53
+   ],
+   "file": "icons/ui-glyphs/common-icon-menu-small.webp",
+   "previousLabel": "common-icon-menu-small",
+   "originalId": "common-icon-menu-small",
+   "status": "sprite",
+   "visiblePixels": 1800,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Menu_Small",
+     "rect": [
+      2432,
+      326,
+      53,
+      53
+     ],
+     "sharedPixels": 1800,
+     "spritePixels": 1800
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2378,
+    3,
+    50,
+    50
+   ],
+   "file": "icons/ui-glyphs/common-icon-minus.webp",
+   "previousLabel": "common-icon-minus",
+   "originalId": "common-icon-minus",
+   "status": "sprite",
+   "visiblePixels": 535,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Minus",
+     "rect": [
+      2378,
+      3,
+      50,
+      50
+     ],
+     "sharedPixels": 535,
+     "spritePixels": 535
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1979,
+    923,
+    75,
+    74
+   ],
+   "file": "icons/ui-glyphs/common-icon-mulligan-2.webp",
+   "previousLabel": "common-icon-mulligan-2",
+   "originalId": "common-icon-mulligan-2",
+   "status": "sprite",
+   "visiblePixels": 2999,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Mulligan_2",
+     "rect": [
+      1979,
+      923,
+      75,
+      74
+     ],
+     "sharedPixels": 2999,
+     "spritePixels": 2999
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1979,
+    999,
+    118,
+    55
+   ],
+   "file": "icons/ui-glyphs/common-icon-order.webp",
+   "previousLabel": "common-icon-order",
+   "originalId": "common-icon-order",
+   "status": "sprite",
+   "visiblePixels": 2939,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Order",
+     "rect": [
+      1979,
+      999,
+      118,
+      55
+     ],
+     "sharedPixels": 2939,
+     "spritePixels": 2939
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2478,
+    130,
+    50,
+    50
+   ],
+   "file": "icons/ui-glyphs/common-icon-pin-02.webp",
+   "previousLabel": "common-icon-pin-02",
+   "originalId": "common-icon-pin-02",
+   "status": "sprite",
+   "visiblePixels": 1201,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Pin_02",
+     "rect": [
+      2478,
+      130,
+      50,
+      50
+     ],
+     "sharedPixels": 1201,
+     "spritePixels": 1201
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2483,
+    78,
+    50,
+    50
+   ],
+   "file": "icons/ui-glyphs/common-icon-plus.webp",
+   "previousLabel": "common-icon-plus",
+   "originalId": "common-icon-plus",
+   "status": "sprite",
+   "visiblePixels": 805,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Plus",
+     "rect": [
+      2483,
+      78,
+      50,
+      50
+     ],
+     "sharedPixels": 805,
+     "spritePixels": 805
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1523,
+    1809,
+    33,
+    43
+   ],
+   "file": "icons/ui-glyphs/common-icon-rank-info.webp",
+   "previousLabel": "common-icon-rank-info",
+   "originalId": "common-icon-rank-info",
+   "status": "sprite",
+   "visiblePixels": 868,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_RankInfo",
+     "rect": [
+      1523,
+      1809,
+      33,
+      43
+     ],
+     "sharedPixels": 868,
+     "spritePixels": 868
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2485,
+    182,
+    39,
+    35
+   ],
+   "file": "icons/ui-glyphs/common-icon-reddot.webp",
+   "previousLabel": "common-icon-reddot",
+   "originalId": "common-icon-reddot",
+   "status": "sprite",
+   "visiblePixels": 770,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Reddot",
+     "rect": [
+      2485,
+      182,
+      39,
+      35
+     ],
+     "sharedPixels": 770,
+     "spritePixels": 770
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1884,
+    782,
+    39,
+    35
+   ],
+   "file": "icons/ui-glyphs/common-icon-reddot2.webp",
+   "previousLabel": "common-icon-reddot2",
+   "originalId": "common-icon-reddot2",
+   "status": "sprite",
+   "visiblePixels": 766,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Reddot2",
+     "rect": [
+      1884,
+      782,
+      39,
+      35
+     ],
+     "sharedPixels": 766,
+     "spritePixels": 766
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2661,
+    1519,
+    59,
+    67
+   ],
+   "file": "icons/ui-glyphs/common-icon-report.webp",
+   "previousLabel": "common-icon-report",
+   "originalId": "common-icon-report",
+   "status": "sprite",
+   "visiblePixels": 2132,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Report",
+     "rect": [
+      2661,
+      1519,
+      59,
+      67
+     ],
+     "sharedPixels": 2132,
+     "spritePixels": 2132
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2315,
+    157,
+    54,
+    54
+   ],
+   "file": "icons/ui-glyphs/common-icon-tag-multi-floor-raid.webp",
+   "previousLabel": "common-icon-tag-multi-floor-raid",
+   "originalId": "common-icon-tag-multi-floor-raid",
+   "status": "sprite",
+   "visiblePixels": 599,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Tag_MultiFloorRaid",
+     "rect": [
+      2315,
+      157,
+      54,
+      54
+     ],
+     "sharedPixels": 599,
+     "spritePixels": 599
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2376,
+    291,
+    54,
+    54
+   ],
+   "file": "icons/ui-glyphs/common-icon-tag-timeattack.webp",
+   "previousLabel": "common-icon-tag-timeattack",
+   "originalId": "common-icon-tag-timeattack",
+   "status": "sprite",
+   "visiblePixels": 796,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_Tag_Timeattack",
+     "rect": [
+      2376,
+      291,
+      54,
+      54
+     ],
+     "sharedPixels": 796,
+     "spritePixels": 796
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1687,
+    1502,
+    50,
+    65
+   ],
+   "file": "icons/ui-glyphs/common-icon-to-lobby.webp",
+   "previousLabel": "common-icon-to-lobby",
+   "originalId": "common-icon-to-lobby",
+   "status": "sprite",
+   "visiblePixels": 1307,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Icon_ToLobby",
+     "rect": [
+      1687,
+      1502,
+      50,
+      65
+     ],
+     "sharedPixels": 1307,
+     "spritePixels": 1307
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2141,
+    1612,
+    86,
+    62
+   ],
+   "file": "icons/ui-glyphs/common-log-icon.webp",
+   "previousLabel": "common-log-icon",
+   "originalId": "common-log-icon",
+   "status": "sprite",
+   "visiblePixels": 2854,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_Log_Icon",
+     "rect": [
+      2141,
+      1612,
+      86,
+      62
+     ],
+     "sharedPixels": 2854,
+     "spritePixels": 2854
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1789,
+    387,
+    91,
+    38
+   ],
+   "file": "icons/ui-glyphs/common-stage-list-sub-icon.webp",
+   "previousLabel": "common-stage-list-sub-icon",
+   "originalId": "common-stage-list-sub-icon",
+   "status": "sprite",
+   "visiblePixels": 1981,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Common_StageList_subIcon",
+     "rect": [
+      1789,
+      387,
+      91,
+      38
+     ],
+     "sharedPixels": 1981,
+     "spritePixels": 1981
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    1024,
+    5,
+    114,
+    24
+   ],
+   "file": "icons/ui-glyphs/common-gacha-icon-pickup.webp",
+   "previousLabel": "common-gacha-icon-pickup",
+   "originalId": "common-gacha-icon-pickup",
+   "status": "sprite",
+   "visiblePixels": 1089,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Gacha_Icon_Pickup",
+     "rect": [
+      1024,
+      5,
+      114,
+      24
+     ],
+     "sharedPixels": 1089,
+     "spritePixels": 1089
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2437,
+    413,
+    52,
+    54
+   ],
+   "file": "icons/ui-glyphs/common-permanent-raid-icon-boss-select.webp",
+   "previousLabel": "common-permanent-raid-icon-boss-select",
+   "originalId": "common-permanent-raid-icon-boss-select",
+   "status": "sprite",
+   "visiblePixels": 1316,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "PermanentRaid_Icon_BossSelect",
+     "rect": [
+      2437,
+      413,
+      52,
+      54
+     ],
+     "sharedPixels": 1316,
+     "spritePixels": 1316
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2324,
+    45,
+    52,
+    54
+   ],
+   "file": "icons/ui-glyphs/common-permanent-raid-icon-personal-rank.webp",
+   "previousLabel": "common-permanent-raid-icon-personal-rank",
+   "originalId": "common-permanent-raid-icon-personal-rank",
+   "status": "sprite",
+   "visiblePixels": 1164,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "PermanentRaid_Icon_PersonalRank",
+     "rect": [
+      2324,
+      45,
+      52,
+      54
+     ],
+     "sharedPixels": 1164,
+     "spritePixels": 1164
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2068,
+    1061,
+    76,
+    79
+   ],
+   "file": "icons/ui-glyphs/common-school-icon-voice-mail.webp",
+   "previousLabel": "common-school-icon-voice-mail",
+   "originalId": "common-school-icon-voice-mail",
+   "status": "sprite",
+   "visiblePixels": 2488,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "School_Icon_VoiceMail",
+     "rect": [
+      2068,
+      1061,
+      76,
+      79
+     ],
+     "sharedPixels": 2488,
+     "spritePixels": 2488
+    }
+   ]
+  },
+  {
+   "sheet": "Common.png",
+   "crop": [
+    2193,
+    1248,
+    32,
+    50
+   ],
+   "file": "icons/ui-glyphs/common-strategy-icon-enemy-rank.webp",
+   "previousLabel": "common-strategy-icon-enemy-rank",
+   "originalId": "common-strategy-icon-enemy-rank",
+   "status": "sprite",
+   "visiblePixels": 865,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Strategy_Icon_EnemyRank",
+     "rect": [
+      2193,
+      1248,
+      32,
+      50
+     ],
+     "sharedPixels": 865,
+     "spritePixels": 865
     }
    ]
   },
@@ -31788,6 +36520,118 @@
    ]
   },
   {
+   "sheet": "Combat.png",
+   "crop": [
+    739,
+    484,
+    13,
+    17
+   ],
+   "file": "icons/ui-glyphs/combat-icon-arrow.webp",
+   "previousLabel": "combat-icon-arrow",
+   "originalId": "combat-icon-arrow",
+   "status": "sprite",
+   "visiblePixels": 118,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Combat_Icon_Arrow",
+     "rect": [
+      739,
+      484,
+      13,
+      17
+     ],
+     "sharedPixels": 118,
+     "spritePixels": 118
+    }
+   ]
+  },
+  {
+   "sheet": "Combat.png",
+   "crop": [
+    734,
+    12,
+    76,
+    82
+   ],
+   "file": "icons/ui-glyphs/combat-icon-champion-boss.webp",
+   "previousLabel": "combat-icon-champion-boss",
+   "originalId": "combat-icon-champion-boss",
+   "status": "sprite",
+   "visiblePixels": 3773,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Combat_Icon_ChampionBoss",
+     "rect": [
+      734,
+      12,
+      76,
+      82
+     ],
+     "sharedPixels": 3773,
+     "spritePixels": 3773
+    }
+   ]
+  },
+  {
+   "sheet": "Combat.png",
+   "crop": [
+    1027,
+    493,
+    34,
+    21
+   ],
+   "file": "icons/ui-glyphs/combat-icon-gauge-point.webp",
+   "previousLabel": "combat-icon-gauge-point",
+   "originalId": "combat-icon-gauge-point",
+   "status": "sprite",
+   "visiblePixels": 493,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Combat_Icon_GaugePoint",
+     "rect": [
+      1027,
+      493,
+      34,
+      21
+     ],
+     "sharedPixels": 493,
+     "spritePixels": 493
+    }
+   ]
+  },
+  {
+   "sheet": "Combat.png",
+   "crop": [
+    1619,
+    53,
+    39,
+    43
+   ],
+   "file": "icons/ui-glyphs/combat-time-icon.webp",
+   "previousLabel": "combat-time-icon",
+   "originalId": "combat-time-icon",
+   "status": "sprite",
+   "visiblePixels": 1101,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Combat_Time_Icon",
+     "rect": [
+      1619,
+      53,
+      39,
+      43
+     ],
+     "sharedPixels": 1101,
+     "spritePixels": 1101
+    }
+   ]
+  },
+  {
    "sheet": "SpecialOperation.png",
    "crop": [
     1950,
@@ -32064,6 +36908,62 @@
      ],
      "sharedPixels": 565,
      "spritePixels": 565
+    }
+   ]
+  },
+  {
+   "sheet": "SpecialOperation.png",
+   "crop": [
+    2004,
+    813,
+    40,
+    31
+   ],
+   "file": "icons/ui-glyphs/special-operation-ingame-icon-arrow.webp",
+   "previousLabel": "special-operation-ingame-icon-arrow",
+   "originalId": "special-operation-ingame-icon-arrow",
+   "status": "sprite",
+   "visiblePixels": 696,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Ingame_Icon_Arrow",
+     "rect": [
+      2004,
+      813,
+      40,
+      31
+     ],
+     "sharedPixels": 696,
+     "spritePixels": 696
+    }
+   ]
+  },
+  {
+   "sheet": "SpecialOperation.png",
+   "crop": [
+    1890,
+    786,
+    49,
+    54
+   ],
+   "file": "icons/ui-glyphs/special-operation-ingame-icon-carrier.webp",
+   "previousLabel": "special-operation-ingame-icon-carrier",
+   "originalId": "special-operation-ingame-icon-carrier",
+   "status": "sprite",
+   "visiblePixels": 1450,
+   "outsidePixels": 0,
+   "matches": [
+    {
+     "sprite": "Ingame_Icon_Carrier",
+     "rect": [
+      1890,
+      786,
+      49,
+      54
+     ],
+     "sharedPixels": 1450,
+     "spritePixels": 1450
     }
    ]
   }

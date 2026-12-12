@@ -125979,5 +125979,3855 @@
     "group": "Interface assets"
    }
   ]
+ },
+ {
+  "id": "common-cafe-icon-gift",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-cafe-icon-gift.webp",
+  "width": 90,
+  "height": 90,
+  "pixelHash": "5b9759fb2e004e9fd309950c721988350cf4beb339462802a2abd38d5148c6ee",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1884,
+     819,
+     90,
+     90
+    ],
+    "motif": "cafe-icon-gift",
+    "name": "common-cafe-icon-gift",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-cafe-icon-item-info",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-cafe-icon-item-info.webp",
+  "width": 14,
+  "height": 49,
+  "pixelHash": "158bbd1f5c943bd88ea878f4b56cbc19947c6a3036e5132ad3c9322da25a6511",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1435,
+     1198,
+     14,
+     50
+    ],
+    "motif": "cafe-icon-item-info",
+    "name": "common-cafe-icon-item-info",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-cafe-icon-name-edit",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-cafe-icon-name-edit.webp",
+  "width": 49,
+  "height": 49,
+  "pixelHash": "c76126a7a63b0bef9bc55561d2258cf3ce49d3c172ff92f55070a66f4c75a2e5",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2431,
+     78,
+     50,
+     50
+    ],
+    "motif": "cafe-icon-name-edit",
+    "name": "common-cafe-icon-name-edit",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-btn-icon-assist",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-btn-icon-assist.webp",
+  "width": 52,
+  "height": 54,
+  "pixelHash": "6b0eb9bddfb643f58bcd7da0d962226ce49e6380014e9cbef573ec740a9eba64",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2485,
+     482,
+     52,
+     54
+    ],
+    "motif": "btn-icon-assist",
+    "name": "common-btn-icon-assist",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-charlist-icon-view-full",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-charlist-icon-view-full.webp",
+  "width": 57,
+  "height": 57,
+  "pixelHash": "b9b1478ed90fc568e550add6203ddfefac0e3a5420ad2632d07d0326321020e5",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2368,
+     582,
+     57,
+     57
+    ],
+    "motif": "charlist-icon-view-full",
+    "name": "common-charlist-icon-view-full",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-charlist-icon-view-small",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-charlist-icon-view-small.webp",
+  "width": 57,
+  "height": 57,
+  "pixelHash": "13314b40f3601bf1c2afd3f17cad43bf761c66c93082bf94d52cc206e8369153",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2325,
+     501,
+     57,
+     57
+    ],
+    "motif": "charlist-icon-view-small",
+    "name": "common-charlist-icon-view-small",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-formation-form-mark-1",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-formation-form-mark-1.webp",
+  "width": 47,
+  "height": 62,
+  "pixelHash": "6c420aacdae6bc7d8d20b02ddbe9598c026111e1f62b564e21514b1dcda46762",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2142,
+     923,
+     47,
+     62
+    ],
+    "motif": "formation-form-mark-1",
+    "name": "common-formation-form-mark-1",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-formation-form-mark-2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-formation-form-mark-2.webp",
+  "width": 47,
+  "height": 62,
+  "pixelHash": "09bec258c50b1da312c42be0f5e495564b58ff1b4f1b9ed4e145942b91893d1c",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2060,
+     853,
+     47,
+     62
+    ],
+    "motif": "formation-form-mark-2",
+    "name": "common-formation-form-mark-2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-arrow",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-arrow.webp",
+  "width": 33,
+  "height": 46,
+  "pixelHash": "1e30c8a45f016d1bed6fe9d05a1db22dbd025d6033fc749ef6a63a5fd42994e7",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     859,
+     1665,
+     33,
+     46
+    ],
+    "motif": "icon-arrow",
+    "name": "common-icon-arrow",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-asist",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-asist.webp",
+  "width": 58,
+  "height": 71,
+  "pixelHash": "71fd6c2bb04231f08a3e1b10232e51e7e59481bfb41c3ccde9ace444fc354338",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2261,
+     398,
+     58,
+     72
+    ],
+    "motif": "icon-asist",
+    "name": "common-icon-asist",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-assistant",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-assistant.webp",
+  "width": 89,
+  "height": 114,
+  "pixelHash": "6c60cc9db6df53280b5a94a3fc006cc261dc79bf9c602d3fce11464c50787f8f",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1559,
+     1738,
+     89,
+     114
+    ],
+    "motif": "icon-assistant",
+    "name": "common-icon-assistant",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-bot-assist",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-bot-assist.webp",
+  "width": 58,
+  "height": 72,
+  "pixelHash": "67438f4a0da84efe091c9f8848b4a803ad0ebcc2185d4608d3c2a451fac3dae0",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2207,
+     246,
+     58,
+     72
+    ],
+    "motif": "icon-bot-assist",
+    "name": "common-icon-bot-assist",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-bulb",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-bulb.webp",
+  "width": 58,
+  "height": 64,
+  "pixelHash": "fc0ef7cec6294d181de11c3ed1626a285864b5675d7078a12e581cf74d2c8b5c",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2746,
+     1723,
+     58,
+     64
+    ],
+    "motif": "icon-bulb",
+    "name": "common-icon-bulb",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-cv",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-cv.webp",
+  "width": 94,
+  "height": 75,
+  "pixelHash": "49606ec7e9eee9eac320913433fb312cad2c18d43f4c0a81032f36b4d6dfa4fd",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1213,
+     1680,
+     94,
+     75
+    ],
+    "motif": "icon-cv",
+    "name": "common-icon-cv",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-cardshop-history",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-cardshop-history.webp",
+  "width": 50,
+  "height": 56,
+  "pixelHash": "ecb07b6d93c2115c316dd2884bdbadf090c5ca95fbb9f4cf3787cd3ff2b0da6d",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2374,
+     107,
+     50,
+     56
+    ],
+    "motif": "icon-cardshop-history",
+    "name": "common-icon-cardshop-history",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-check-y-off",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-check-y-off.webp",
+  "width": 60,
+  "height": 53,
+  "pixelHash": "9052b94690ac9c1b9ce48f521b50af933a0ac2c0374a0173fa3db9f4515a8b9c",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2270,
+     932,
+     60,
+     53
+    ],
+    "motif": "icon-check-y-off",
+    "name": "common-icon-check-y-off",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-craft-skip-item",
+  "group": "Item art",
+  "file": "icons/item-art/common-icon-craft-skip-item.webp",
+  "width": 144,
+  "height": 72,
+  "pixelHash": "f853458adf570166dd0d0a977641e7b3c26cda0c06fa38c906756bbd7b12b8b6",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1630,
+     664,
+     150,
+     77
+    ],
+    "motif": "icon-craft-skip-item",
+    "name": "common-icon-craft-skip-item",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-event",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-event.webp",
+  "width": 145,
+  "height": 44,
+  "pixelHash": "27231d11953da36553c3092db17a5d597d7b56dbf7ed8b78a06c5975c34f90c6",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1797,
+     11,
+     145,
+     44
+    ],
+    "motif": "icon-event",
+    "name": "common-icon-event",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-expend",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-expend.webp",
+  "width": 29,
+  "height": 29,
+  "pixelHash": "fcf9a7446ffbf41e9d1123a8ab4f31f00fe084dc068ce157cad00aea5ecb77cf",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1507,
+     1435,
+     29,
+     29
+    ],
+    "motif": "icon-expend",
+    "name": "common-icon-expend",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-filter-card",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-filter-card.webp",
+  "width": 62,
+  "height": 65,
+  "pixelHash": "7db9581358c2f991fd93f14e57d463011241cc06e196233b438c89fbf9b1472c",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2311,
+     706,
+     62,
+     67
+    ],
+    "motif": "icon-filter-card",
+    "name": "common-icon-filter-card",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-filter-card-dot",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-filter-card-dot.webp",
+  "width": 34,
+  "height": 34,
+  "pixelHash": "c6459e5d86e73b549dc9a43bc31fdf048d58bdef268bfcadae9796010f3dcf5c",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2280,
+     840,
+     34,
+     34
+    ],
+    "motif": "icon-filter-card-dot",
+    "name": "common-icon-filter-card-dot",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-formation-star-2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-formation-star-2.webp",
+  "width": 67,
+  "height": 64,
+  "pixelHash": "0b2daaf8ebd0810e635077136dbeb7ce57adf82039b2f31580ad17e042dc3736",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2192,
+     394,
+     67,
+     64
+    ],
+    "motif": "icon-formation-star-2",
+    "name": "common-icon-formation-star-2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-formation-star-disable",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-formation-star-disable.webp",
+  "width": 67,
+  "height": 63,
+  "pixelHash": "e18686032d0df694f9fd95e72eabe1a4e012c083662fa89b01f769da53122e63",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2233,
+     624,
+     67,
+     64
+    ],
+    "motif": "icon-formation-star-disable",
+    "name": "common-icon-formation-star-disable",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-gacha",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-gacha.webp",
+  "width": 102,
+  "height": 154,
+  "pixelHash": "5e8661a087c9c76b5c94f75fc0388bedce09506223e6eb95a343539882088afd",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1203,
+     762,
+     126,
+     154
+    ],
+    "motif": "icon-gacha",
+    "name": "common-icon-gacha",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-gacha2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-gacha2.webp",
+  "width": 126,
+  "height": 144,
+  "pixelHash": "67f01010316510db6c65d4141caaa4cda750e908d3efaded5350e3663c45d058",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1210,
+     957,
+     126,
+     154
+    ],
+    "motif": "icon-gacha2",
+    "name": "common-icon-gacha2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-leader",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-leader.webp",
+  "width": 58,
+  "height": 72,
+  "pixelHash": "0a517226f25280c0a84b013f8c00517c1ef5b3d8f9b66c4dea6e87a772e99e25",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2207,
+     320,
+     58,
+     72
+    ],
+    "motif": "icon-leader",
+    "name": "common-icon-leader",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-mail",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-mail.webp",
+  "width": 72,
+  "height": 60,
+  "pixelHash": "1af812daf0a7b2a5380e6e3e82714dcf59369099dcc1a354db714549233df2df",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1897,
+     1535,
+     80,
+     80
+    ],
+    "motif": "icon-mail",
+    "name": "common-icon-mail",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-master-coin-monthly-half",
+  "group": "Item art",
+  "file": "icons/item-art/common-icon-master-coin-monthly-half.webp",
+  "width": 83,
+  "height": 72,
+  "pixelHash": "a92a3d13f26b3c734129f98d62dc054715f46b9d8fc04471926093c9506a26ae",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2134,
+     1976,
+     83,
+     72
+    ],
+    "motif": "icon-master-coin-monthly-half",
+    "name": "common-icon-master-coin-monthly-half",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-menu-small",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-menu-small.webp",
+  "width": 53,
+  "height": 53,
+  "pixelHash": "67f2956ed785a56b3783ba591485552b2a86948c0dd6d34dda0fb58b6e02cc26",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2432,
+     326,
+     53,
+     53
+    ],
+    "motif": "icon-menu-small",
+    "name": "common-icon-menu-small",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-minus",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-minus.webp",
+  "width": 49,
+  "height": 46,
+  "pixelHash": "479b09d6d5f1a2108c7d91241dcd26ab421afc0dbcdd5833984a43e8091c1db2",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2378,
+     3,
+     50,
+     50
+    ],
+    "motif": "icon-minus",
+    "name": "common-icon-minus",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-mulligan-2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-mulligan-2.webp",
+  "width": 68,
+  "height": 69,
+  "pixelHash": "0f4325e1666575f48884794800526caab0bc115dbc947ad8b2f4ddfb730e79bf",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1979,
+     923,
+     75,
+     74
+    ],
+    "motif": "icon-mulligan-2",
+    "name": "common-icon-mulligan-2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-order",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-order.webp",
+  "width": 118,
+  "height": 55,
+  "pixelHash": "d5930a0d9d788e2f1ef9bdd1e004530e6ef55722cae7a4046145820f7d9bfaa3",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1979,
+     999,
+     118,
+     55
+    ],
+    "motif": "icon-order",
+    "name": "common-icon-order",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-pin-02",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-pin-02.webp",
+  "width": 50,
+  "height": 50,
+  "pixelHash": "7c50fbfa9bb5bae1708f4d5eb8ec945f2111bee636c981579613018f8f2643b4",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2478,
+     130,
+     50,
+     50
+    ],
+    "motif": "icon-pin-02",
+    "name": "common-icon-pin-02",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-plus",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-plus.webp",
+  "width": 49,
+  "height": 50,
+  "pixelHash": "dec90244763831cb2a09014706532e5e7d80f1b1f8050e973ff12825af330396",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2483,
+     78,
+     50,
+     50
+    ],
+    "motif": "icon-plus",
+    "name": "common-icon-plus",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-rank-info",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-rank-info.webp",
+  "width": 33,
+  "height": 43,
+  "pixelHash": "75a10cff95854e2c93744cec496849b9f42f31ba77dda14aa98abc06763f586e",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1523,
+     1809,
+     33,
+     43
+    ],
+    "motif": "icon-rank-info",
+    "name": "common-icon-rank-info",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-reddot",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-reddot.webp",
+  "width": 39,
+  "height": 35,
+  "pixelHash": "20690a68fe8fae8df0481544a224dd267895423c9091a3a5fc9e9d3e3c83a356",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2485,
+     182,
+     39,
+     35
+    ],
+    "motif": "icon-reddot",
+    "name": "common-icon-reddot",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-reddot2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-reddot2.webp",
+  "width": 39,
+  "height": 35,
+  "pixelHash": "5792509f289060ec469a3a4842933df480230c09e15f377ea26ffc0358f9de06",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1884,
+     782,
+     39,
+     35
+    ],
+    "motif": "icon-reddot2",
+    "name": "common-icon-reddot2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-report",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-report.webp",
+  "width": 59,
+  "height": 67,
+  "pixelHash": "330f5d02fcd98071317a9d6ec41739016ff609c3b7d572846a9f9e2d3a8946eb",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2661,
+     1519,
+     59,
+     67
+    ],
+    "motif": "icon-report",
+    "name": "common-icon-report",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-tag-multi-floor-raid",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-tag-multi-floor-raid.webp",
+  "width": 54,
+  "height": 47,
+  "pixelHash": "77d13e4b8032c8d52f41e94bbdb188afe95a3dba2d495a56dc1c56ffa7783dfe",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2315,
+     157,
+     54,
+     54
+    ],
+    "motif": "icon-tag-multi-floor-raid",
+    "name": "common-icon-tag-multi-floor-raid",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-tag-timeattack",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-tag-timeattack.webp",
+  "width": 54,
+  "height": 54,
+  "pixelHash": "d1c0e470aa03c2f62aa06e3c03ba08a04cfd33764472b8e2cf9deef694a78bbe",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2376,
+     291,
+     54,
+     54
+    ],
+    "motif": "icon-tag-timeattack",
+    "name": "common-icon-tag-timeattack",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-icon-to-lobby",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-icon-to-lobby.webp",
+  "width": 50,
+  "height": 65,
+  "pixelHash": "6fa38ec7ee42974f31829be0e26d548b6149914907339a4bf773cae97b740eeb",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1687,
+     1502,
+     50,
+     65
+    ],
+    "motif": "icon-to-lobby",
+    "name": "common-icon-to-lobby",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-log-icon",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-log-icon.webp",
+  "width": 86,
+  "height": 62,
+  "pixelHash": "f31e24069a9bcd90e3b23960b4340e08fe9cc6832b5b20badb874da4ea7d5cac",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2141,
+     1612,
+     86,
+     62
+    ],
+    "motif": "log-icon",
+    "name": "common-log-icon",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-stage-list-sub-icon",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-stage-list-sub-icon.webp",
+  "width": 91,
+  "height": 38,
+  "pixelHash": "bea0d1dfabd45daf68714591bac656550eb17f6e869010836cdf5bcae60643f7",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1789,
+     387,
+     91,
+     38
+    ],
+    "motif": "stage-list-sub-icon",
+    "name": "common-stage-list-sub-icon",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-gacha-icon-pickup",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-gacha-icon-pickup.webp",
+  "width": 114,
+  "height": 24,
+  "pixelHash": "e083f384612786115802e40bd1e0ca5940b885a8a22a852fee3b5ac8a9404bfd",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     1024,
+     5,
+     114,
+     24
+    ],
+    "motif": "gacha-icon-pickup",
+    "name": "common-gacha-icon-pickup",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-permanent-raid-icon-boss-select",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-permanent-raid-icon-boss-select.webp",
+  "width": 52,
+  "height": 45,
+  "pixelHash": "c1a1d2af47e9653961ff4349e062976b7f818bd84c9f13bd869d7296142fcf80",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2437,
+     413,
+     52,
+     54
+    ],
+    "motif": "permanent-raid-icon-boss-select",
+    "name": "common-permanent-raid-icon-boss-select",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-permanent-raid-icon-personal-rank",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-permanent-raid-icon-personal-rank.webp",
+  "width": 49,
+  "height": 49,
+  "pixelHash": "2db7d1056d3048be7c737d27fab98bce0b2c181de1bb6de93e0fdcfcf6848660",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2324,
+     45,
+     52,
+     54
+    ],
+    "motif": "permanent-raid-icon-personal-rank",
+    "name": "common-permanent-raid-icon-personal-rank",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-school-icon-voice-mail",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-school-icon-voice-mail.webp",
+  "width": 76,
+  "height": 79,
+  "pixelHash": "07a3213915fe1f04f2283c06c579546cf4db2c643e4e99977f21523dca39e203",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2068,
+     1061,
+     76,
+     79
+    ],
+    "motif": "school-icon-voice-mail",
+    "name": "common-school-icon-voice-mail",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "common-strategy-icon-enemy-rank",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/common-strategy-icon-enemy-rank.webp",
+  "width": 32,
+  "height": 49,
+  "pixelHash": "3e7eadbe4276dd51d5fa8dea332eefeb8963ee7155b5eb4c43781e9161ad6b3f",
+  "sources": [
+   {
+    "path": "uis/atlas/Common.png",
+    "rect": [
+     2193,
+     1248,
+     32,
+     50
+    ],
+    "motif": "strategy-icon-enemy-rank",
+    "name": "common-strategy-icon-enemy-rank",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "event-clue-search-hint-icon-857",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/event-clue-search-hint-icon-857.webp",
+  "width": 56,
+  "height": 36,
+  "pixelHash": "a25434867f1c2f116ca6dd6e1cefd6fd649064503323ca955590c4f8e93e03b7",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1984,
+     1898,
+     56,
+     36
+    ],
+    "motif": "clue-search-hint-icon-857",
+    "name": "event-clue-search-hint-icon-857",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "event-common-icon-event-token-1-s6",
+  "group": "Item art",
+  "file": "icons/item-art/event-common-icon-event-token-1-s6.webp",
+  "width": 65,
+  "height": 52,
+  "pixelHash": "a0e7f735e35aeb3567e821fac5eeed69defc38a7c2d34cf572416ce9e73c639a",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1065,
+     893,
+     69,
+     71
+    ],
+    "motif": "common-icon-event-token-1-s6",
+    "name": "event-common-icon-event-token-1-s6",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-common-icon-event-token-2-s53",
+  "group": "Item art",
+  "file": "icons/item-art/event-common-icon-event-token-2-s53.webp",
+  "width": 60,
+  "height": 71,
+  "pixelHash": "479017ba69d5083d2fbcdc69bc57377ef37e6f7130d367f92a468b46214122ab",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     602,
+     1453,
+     69,
+     71
+    ],
+    "motif": "common-icon-event-token-2-s53",
+    "name": "event-common-icon-event-token-2-s53",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-2-star-10",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-2-star-10.webp",
+  "width": 144,
+  "height": 75,
+  "pixelHash": "f2d229d39bd0510d6a580e53f122d81b5d09b79903b205f53fadf7211041ca0c",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1442,
+     1709,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-2-star-10",
+    "name": "event-currency-icon-recruit-ticket-2-star-10",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-3-star-10",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-3-star-10.webp",
+  "width": 150,
+  "height": 77,
+  "pixelHash": "bf00509565ea8306c48e744181ce92a4658fb374f93b98505cde37a2a960460e",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     238,
+     1654,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-3-star-10",
+    "name": "event-currency-icon-recruit-ticket-3-star-10",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-academy-3-star-10",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-academy-3-star-10.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "05d8ce701f43ccc7125159bae71e80bf199cbd8107b55844052644bd03b3fc3d",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1478,
+     1867,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-academy-3-star-10",
+    "name": "event-currency-icon-recruit-ticket-academy-3-star-10",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-limited-three-star-1",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-limited-three-star-1.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "9d35d7a9c5c16bcc0d9d2f734ece36e35d62497b3219d6e72432f85e455eab22",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1832,
+     1971,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-limited-three-star-1",
+    "name": "event-currency-icon-recruit-ticket-limited-three-star-1",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-normal-1",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-normal-1.webp",
+  "width": 150,
+  "height": 77,
+  "pixelHash": "b769e95442f005cee562fcb16a4d0bb68ff5db7905058ab16a71bcd9dc3113cc",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1290,
+     1709,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-normal-1",
+    "name": "event-currency-icon-recruit-ticket-normal-1",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-property-3-star-1",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "55fd2ac5b84c11690bab81b67cc5d8d5bbfe7a8872853c8209d8ac722488f7fe",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1665,
+     1734,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-property-3-star-1",
+    "name": "event-currency-icon-recruit-ticket-property-3-star-1",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-property-3-star-10",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-10.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "9b977b9f661eb59eb75e17e704d1ea1633a27fcac32e5f3ca5811bf10a8d3eed",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1782,
+     1813,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-property-3-star-10",
+    "name": "event-currency-icon-recruit-ticket-property-3-star-10",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-property-3-star-1-type-1",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-1.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "d3f04ad768fcbe874342796d8772f5416bda8c9b1c7cfc7fcc51cd770f23ef70",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1513,
+     1788,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-property-3-star-1-type-1",
+    "name": "event-currency-icon-recruit-ticket-property-3-star-1-type-1",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-property-3-star-1-type-2",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-2.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "d7df9a0ddb261c39a0a3fb46d11cc26845868528eee62a8d75ffe72c92c60f17",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1817,
+     1734,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-property-3-star-1-type-2",
+    "name": "event-currency-icon-recruit-ticket-property-3-star-1-type-2",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-property-3-star-1-type-3",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-3.webp",
+  "width": 148,
+  "height": 77,
+  "pixelHash": "9dd430cc19517f3b5229d0cc9c0946a5861f52938ab39dee71ab8ffee71c1897",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1138,
+     1765,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-property-3-star-1-type-3",
+    "name": "event-currency-icon-recruit-ticket-property-3-star-1-type-3",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-property-3-star-1-type-4",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-property-3-star-1-type-4.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "f39e28cd411c05bb8d48054aacde350d4beb7c98772f75791c4d60db97199605",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     895,
+     1748,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-property-3-star-1-type-4",
+    "name": "event-currency-icon-recruit-ticket-property-3-star-1-type-4",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-select-pickup-1",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-select-pickup-1.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "a5f1adb63e9558cc75d01fee579750d54e207b5bab8f64a2e5ac2a3e8a7c9039",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1832,
+     1892,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-select-pickup-1",
+    "name": "event-currency-icon-recruit-ticket-select-pickup-1",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-select-pickup-10",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-select-pickup-10.webp",
+  "width": 148,
+  "height": 77,
+  "pixelHash": "61a9c18eefea89cc45c4f32058eab5b855030b2c00e10f024302fb9b64e9fc8d",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1029,
+     1607,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-select-pickup-10",
+    "name": "event-currency-icon-recruit-ticket-select-pickup-10",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-select-pickup-selection",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-select-pickup-selection.webp",
+  "width": 150,
+  "height": 77,
+  "pixelHash": "2645a1555226aac03e6318726f12e9c5ddaa698218bfdf2d6c6da9eeda3de00b",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     694,
+     1605,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-select-pickup-selection",
+    "name": "event-currency-icon-recruit-ticket-select-pickup-selection",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-selection-0",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-selection-0.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "b6ab86d1d0b1d88741407200c83df95208c48254d2b39cb062b72e819e88850f",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1361,
+     1788,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-selection-0",
+    "name": "event-currency-icon-recruit-ticket-selection-0",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-start-dash-1",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-start-dash-1.webp",
+  "width": 147,
+  "height": 77,
+  "pixelHash": "564795d1b544fe306cdf870cc103e1d6f3a1bb45ce1bbb5280d7188d93013459",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     1333,
+     1551,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-start-dash-1",
+    "name": "event-currency-icon-recruit-ticket-start-dash-1",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "event-currency-icon-recruit-ticket-unowned-1",
+  "group": "Item art",
+  "file": "icons/item-art/event-currency-icon-recruit-ticket-unowned-1.webp",
+  "width": 150,
+  "height": 77,
+  "pixelHash": "74df779ca7304a32cf061c817ce9e44ef0896b49f9aeec544aebed61c477ffaa",
+  "sources": [
+   {
+    "path": "uis/atlas/Event.png",
+    "rect": [
+     846,
+     1590,
+     150,
+     77
+    ],
+    "motif": "currency-icon-recruit-ticket-unowned-1",
+    "name": "event-currency-icon-recruit-ticket-unowned-1",
+    "group": "Item art"
+   }
+  ]
+ },
+ {
+  "id": "combat-icon-arrow",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/combat-icon-arrow.webp",
+  "width": 13,
+  "height": 17,
+  "pixelHash": "b10061a5dd0cb15aac7788ac0f08d42eac249a41b5b8ebe7ed9191ea768654c9",
+  "sources": [
+   {
+    "path": "uis/atlas/Combat.png",
+    "rect": [
+     739,
+     484,
+     13,
+     17
+    ],
+    "motif": "icon-arrow",
+    "name": "combat-icon-arrow",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "combat-icon-champion-boss",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/combat-icon-champion-boss.webp",
+  "width": 76,
+  "height": 82,
+  "pixelHash": "3ec3e3ccdf97343105db2348f13162ef199639dfa87ce5a751c6284471fa2d71",
+  "sources": [
+   {
+    "path": "uis/atlas/Combat.png",
+    "rect": [
+     734,
+     12,
+     76,
+     82
+    ],
+    "motif": "icon-champion-boss",
+    "name": "combat-icon-champion-boss",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "combat-icon-gauge-point",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/combat-icon-gauge-point.webp",
+  "width": 34,
+  "height": 21,
+  "pixelHash": "90136778587952c1d43cea5e0459c37303f70f9673e9af0b2f76976e58cc628d",
+  "sources": [
+   {
+    "path": "uis/atlas/Combat.png",
+    "rect": [
+     1027,
+     493,
+     34,
+     21
+    ],
+    "motif": "icon-gauge-point",
+    "name": "combat-icon-gauge-point",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "combat-time-icon",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/combat-time-icon.webp",
+  "width": 39,
+  "height": 43,
+  "pixelHash": "1136406a93bc42833f5576d7a97973746d7b86e0aedefc0c0dd469775abec1ce",
+  "sources": [
+   {
+    "path": "uis/atlas/Combat.png",
+    "rect": [
+     1619,
+     53,
+     39,
+     43
+    ],
+    "motif": "time-icon",
+    "name": "combat-time-icon",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-ap-00",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-ap-00.webp",
+  "width": 60,
+  "height": 62,
+  "pixelHash": "ada4571a2dce5f7434054ade0ead654914c1e477fb67ba35f189e6b305a12431",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     986,
+     1902,
+     64,
+     64
+    ],
+    "motif": "icon-ap-00",
+    "name": "cash-shop-icon-ap-00",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-hot-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-hot-01.webp",
+  "width": 74,
+  "height": 26,
+  "pixelHash": "369aaee299ec30b3ae4633ccddaee2a8701a6adc0cc3819c6860ba27de57ccaf",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     518,
+     116,
+     74,
+     26
+    ],
+    "motif": "icon-hot-01",
+    "name": "cash-shop-icon-hot-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-recommend-00",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-recommend-00.webp",
+  "width": 59,
+  "height": 39,
+  "pixelHash": "d83118c40bf37caf8275dd27b4f09999d6c2c6a19e0733144ffc285f8a206864",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     1108,
+     1984,
+     64,
+     64
+    ],
+    "motif": "icon-recommend-00",
+    "name": "cash-shop-icon-recommend-00",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-recommend-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-recommend-01.webp",
+  "width": 52,
+  "height": 40,
+  "pixelHash": "d86159d4c393d8ba27da93373a259d84b8516d2dec606904710afa89f26d3269",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     1052,
+     1852,
+     64,
+     64
+    ],
+    "motif": "icon-recommend-01",
+    "name": "cash-shop-icon-recommend-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-tag-new",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-tag-new.webp",
+  "width": 75,
+  "height": 30,
+  "pixelHash": "8aad18faf7759659694a6721738c923b37ee65a3a78d7d426492f89c790c9f71",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     716,
+     82,
+     98,
+     32
+    ],
+    "motif": "icon-tag-new",
+    "name": "cash-shop-icon-tag-new",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-tag-reset",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-tag-reset.webp",
+  "width": 94,
+  "height": 28,
+  "pixelHash": "a79a8ee49a9a2ca4189e6950b8a1ac2da4a0c75f41c29be8094fb16d99deead1",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     662,
+     956,
+     98,
+     32
+    ],
+    "motif": "icon-tag-reset",
+    "name": "cash-shop-icon-tag-reset",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-time-limit-00",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-time-limit-00.webp",
+  "width": 63,
+  "height": 60,
+  "pixelHash": "27e933c0863307c177bb265ee1e29d03d0f374804d9125374af1d2f8a9516364",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     1306,
+     1984,
+     64,
+     64
+    ],
+    "motif": "icon-time-limit-00",
+    "name": "cash-shop-icon-time-limit-00",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-icon-time-limit-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-icon-time-limit-01.webp",
+  "width": 55,
+  "height": 58,
+  "pixelHash": "4af7734ac5209438f672329c0fadd77c92f8a45c8d695a7a7e127f5a3c897779",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     1052,
+     1918,
+     64,
+     64
+    ],
+    "motif": "icon-time-limit-01",
+    "name": "cash-shop-icon-time-limit-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-step-up-icon-check-00",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-step-up-icon-check-00.webp",
+  "width": 228,
+  "height": 228,
+  "pixelHash": "e2143ecac837afd6538bd5ef8b80b254c48f8dd404ceb1dda4b6a9ccd1ba7167",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     550,
+     299,
+     228,
+     228
+    ],
+    "motif": "step-up-icon-check-00",
+    "name": "cash-shop-step-up-icon-check-00",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-step-up-icon-check-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-step-up-icon-check-01.webp",
+  "width": 98,
+  "height": 81,
+  "pixelHash": "386faef159069542c33e6c5cf128e4ba22d6fb653943124e65cd967e98524d2e",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     947,
+     695,
+     98,
+     81
+    ],
+    "motif": "step-up-icon-check-01",
+    "name": "cash-shop-step-up-icon-check-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "cash-shop-step-up-icon-red-dot",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/cash-shop-step-up-icon-red-dot.webp",
+  "width": 37,
+  "height": 37,
+  "pixelHash": "98ed60b5cc7b4c16c3e2cb9dbed5a385b11d9620e4ba224fa1fb8a9b1014c26f",
+  "sources": [
+   {
+    "path": "uis/atlas/CashShop.png",
+    "rect": [
+     474,
+     2,
+     37,
+     37
+    ],
+    "motif": "step-up-icon-red-dot",
+    "name": "cash-shop-step-up-icon-red-dot",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "battle-pass-mission-icon-achive",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/battle-pass-mission-icon-achive.webp",
+  "width": 57,
+  "height": 48,
+  "pixelHash": "d9a824278bc4feab6191523e39890325f215dff242004605745801f154a5a933",
+  "sources": [
+   {
+    "path": "uis/atlas/BattlePass.png",
+    "rect": [
+     406,
+     266,
+     69,
+     48
+    ],
+    "motif": "mission-icon-achive",
+    "name": "battle-pass-mission-icon-achive",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "battle-pass-mission-icon-all",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/battle-pass-mission-icon-all.webp",
+  "width": 53,
+  "height": 34,
+  "pixelHash": "e4580b4b3431f859a29b9b7941eb78866d5105fde80b65eb99002263248b8a45",
+  "sources": [
+   {
+    "path": "uis/atlas/BattlePass.png",
+    "rect": [
+     441,
+     120,
+     69,
+     48
+    ],
+    "motif": "mission-icon-all",
+    "name": "battle-pass-mission-icon-all",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "battle-pass-mission-icon-daily",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/battle-pass-mission-icon-daily.webp",
+  "width": 57,
+  "height": 42,
+  "pixelHash": "b0379550f8d115905a4215b8037512c39ed9645269074f4d4f395ca41fd49bd6",
+  "sources": [
+   {
+    "path": "uis/atlas/BattlePass.png",
+    "rect": [
+     476,
+     331,
+     69,
+     48
+    ],
+    "motif": "mission-icon-daily",
+    "name": "battle-pass-mission-icon-daily",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-type-small-damage",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-type-small-damage.webp",
+  "width": 45,
+  "height": 37,
+  "pixelHash": "17715f1c7ca6b602f28e1ef48f43aa21066fd5a2ed1abd4bb8fff69076f63f57",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     551,
+     437,
+     46,
+     46
+    ],
+    "motif": "ccg-icon-type-small-damage",
+    "name": "card-game-ccg-icon-type-small-damage",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-type-small-none",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-type-small-none.webp",
+  "width": 43,
+  "height": 39,
+  "pixelHash": "c709b6d394f1e0190bbd68110741a28449a9778078d1ef264f70bf5743f945d0",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1741,
+     838,
+     46,
+     46
+    ],
+    "motif": "ccg-icon-type-small-none",
+    "name": "card-game-ccg-icon-type-small-none",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-type-small-spell",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-type-small-spell.webp",
+  "width": 30,
+  "height": 35,
+  "pixelHash": "f4fc456071b3538962eb18e9a5c489b3c12c2173828d75dae63a7e57fe9f586e",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1793,
+     857,
+     46,
+     46
+    ],
+    "motif": "ccg-icon-type-small-spell",
+    "name": "card-game-ccg-icon-type-small-spell",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-arrow-change",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-arrow-change.webp",
+  "width": 40,
+  "height": 55,
+  "pixelHash": "f68a8a1df5f81e39fd857703214361f34819f09930612d33b694888c726541fe",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1557,
+     1031,
+     40,
+     55
+    ],
+    "motif": "ccg-icon-arrow-change",
+    "name": "card-game-ccg-icon-arrow-change",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-battle-log",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-battle-log.webp",
+  "width": 47,
+  "height": 59,
+  "pixelHash": "6b8f8d3e56ff9e95127c3751bffa17d3ffad47a3d56c22e9052fedc56be83ab7",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1119,
+     676,
+     47,
+     59
+    ],
+    "motif": "ccg-icon-battle-log",
+    "name": "card-game-ccg-icon-battle-log",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-battle-log-small",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-battle-log-small.webp",
+  "width": 46,
+  "height": 46,
+  "pixelHash": "5525a5d5e039183c6cc83e782a74301624ec6dcd5c9375dbdea8e8aaec4c9dbf",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1693,
+     838,
+     46,
+     46
+    ],
+    "motif": "ccg-icon-battle-log-small",
+    "name": "card-game-ccg-icon-battle-log-small",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-battle-pause",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-battle-pause.webp",
+  "width": 32,
+  "height": 60,
+  "pixelHash": "a58b4899b4f66f4b53e736518d3d1f04b9d8c1bb6346fdb01fdd0edc4d06d047",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1240,
+     1048,
+     32,
+     60
+    ],
+    "motif": "ccg-icon-battle-pause",
+    "name": "card-game-ccg-icon-battle-pause",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-big-damage",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-big-damage.webp",
+  "width": 90,
+  "height": 81,
+  "pixelHash": "c2fab86824f31fea64830ab3e35f43ec0ee33568cb7f865ee9714a2d5469cbdf",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     130,
+     872,
+     128,
+     135
+    ],
+    "motif": "ccg-icon-big-damage",
+    "name": "card-game-ccg-icon-big-damage",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-big-shield",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-big-shield.webp",
+  "width": 116,
+  "height": 123,
+  "pixelHash": "bd1ba4c73060dd7e19d95ac6815984723d963b08965665fbc1a0cc7e1773c44c",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     390,
+     790,
+     128,
+     135
+    ],
+    "motif": "ccg-icon-big-shield",
+    "name": "card-game-ccg-icon-big-shield",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-check",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-check.webp",
+  "width": 56,
+  "height": 38,
+  "pixelHash": "9f3df8293ea2db32fef23a88cf6ff912d205b1d7ab9ff58b31fb03f795a8fb6a",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1228,
+     892,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-check",
+    "name": "card-game-ccg-icon-check",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-close",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-close.webp",
+  "width": 60,
+  "height": 60,
+  "pixelHash": "a06960c3b9b3bcffccf9f399034b854645d76a262ae81f1d8d9336d778a639a3",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     866,
+     730,
+     60,
+     60
+    ],
+    "motif": "ccg-icon-close",
+    "name": "card-game-ccg-icon-close",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-count-durability",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-count-durability.webp",
+  "width": 28,
+  "height": 33,
+  "pixelHash": "174cd0ce99ac2dd37837b886d612fe757f091473b0a73cf3908d7e961b9de43b",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1073,
+     643,
+     44,
+     44
+    ],
+    "motif": "ccg-icon-count-durability",
+    "name": "card-game-ccg-icon-count-durability",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-dump",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-dump.webp",
+  "width": 60,
+  "height": 63,
+  "pixelHash": "f6a46adda8906b365d7e13e1b825f50fb6b10d0911ec75c4dc5424904e13056d",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1689,
+     936,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-dump",
+    "name": "card-game-ccg-icon-dump",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-enemy",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-enemy.webp",
+  "width": 45,
+  "height": 45,
+  "pixelHash": "471b01a076e23c9be6e74df00d287eae2be304af940bc23327326679a8498402",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1635,
+     831,
+     45,
+     45
+    ],
+    "motif": "ccg-icon-enemy",
+    "name": "card-game-ccg-icon-enemy",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-exit",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-exit.webp",
+  "width": 48,
+  "height": 48,
+  "pixelHash": "586d3690af774d79ba9e12ab1a68c7bc6077ce05bcaf77d84dac35666f79b7c8",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1693,
+     886,
+     48,
+     48
+    ],
+    "motif": "ccg-icon-exit",
+    "name": "card-game-ccg-icon-exit",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-normal-battle",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-normal-battle.webp",
+  "width": 55,
+  "height": 54,
+  "pixelHash": "68adf224b9909028b4020bd473eb483c81ee96934f8a4edf5830104a874a40eb",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1623,
+     958,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-normal-battle",
+    "name": "card-game-ccg-icon-normal-battle",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-pass",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-pass.webp",
+  "width": 54,
+  "height": 52,
+  "pixelHash": "bdb2516ede40940be747f48d693b5db3bdda006ac785ad21348c53b506771713",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1296,
+     896,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-pass",
+    "name": "card-game-ccg-icon-pass",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-reinforce",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-reinforce.webp",
+  "width": 61,
+  "height": 45,
+  "pixelHash": "7c86edbed65bb38ee976401ea96bec3d82603e0618a508528433ba3567a2f842",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1036,
+     689,
+     61,
+     45
+    ],
+    "motif": "ccg-icon-reinforce",
+    "name": "card-game-ccg-icon-reinforce",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-replace-cards",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-replace-cards.webp",
+  "width": 63,
+  "height": 64,
+  "pixelHash": "5115d5e16d43d7a13a43e2d504f9d411cced307c951c06cd5a509d638e6686bc",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1894,
+     1032,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-replace-cards",
+    "name": "card-game-ccg-icon-replace-cards",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-return",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-return.webp",
+  "width": 64,
+  "height": 64,
+  "pixelHash": "b5759ed86b983bfd1e1518f7ee53f75dbb7a8ce76046c3e3e666750209956400",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1828,
+     971,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-return",
+    "name": "card-game-ccg-icon-return",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-revive",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-revive.webp",
+  "width": 61,
+  "height": 62,
+  "pixelHash": "c937534b49a6c654cc0c4de485fd8c992b4b3c3dc50d1f5376a125038b29f2f5",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1960,
+     1032,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-revive",
+    "name": "card-game-ccg-icon-revive",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-shield",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-shield.webp",
+  "width": 56,
+  "height": 54,
+  "pixelHash": "28fc6934d4c1e3e801aad5fbdf3fcfa65d76f33083f8d0beff0b3646da333dd9",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1294,
+     838,
+     56,
+     56
+    ],
+    "motif": "ccg-icon-shield",
+    "name": "card-game-ccg-icon-shield",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-shift",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-shift.webp",
+  "width": 64,
+  "height": 63,
+  "pixelHash": "41941f31d6dfd80e82d2cbe3388ec8df07c335f11b3a29236ebc18e3c2f5f273",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1762,
+     1002,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-shift",
+    "name": "card-game-ccg-icon-shift",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-sort",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-sort.webp",
+  "width": 92,
+  "height": 43,
+  "pixelHash": "456111efa52b3931b368de24f93eec09953195119d06469b83d00f83797ee641",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     678,
+     1300,
+     92,
+     43
+    ],
+    "motif": "ccg-icon-sort",
+    "name": "card-game-ccg-icon-sort",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-toast-heal",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-toast-heal.webp",
+  "width": 64,
+  "height": 61,
+  "pixelHash": "e17fa32ea5ba25a6541b9ce24e454724bae33833fd43e9aa8582fe5226d68a29",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1696,
+     1002,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-toast-heal",
+    "name": "card-game-ccg-icon-toast-heal",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-toast-notice",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-toast-notice.webp",
+  "width": 40,
+  "height": 62,
+  "pixelHash": "5abdc2834d4982e1f4612de944825a0c74f893a01d5b9d321340a24189c31708",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1973,
+     1098,
+     64,
+     64
+    ],
+    "motif": "ccg-icon-toast-notice",
+    "name": "card-game-ccg-icon-toast-notice",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-turn-progress",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-turn-progress.webp",
+  "width": 12,
+  "height": 12,
+  "pixelHash": "10ca04a8f2931855e5ef611cbdbfa5c1742e84398978ef218edb019c3243d4b3",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     866,
+     794,
+     12,
+     12
+    ],
+    "motif": "ccg-icon-turn-progress",
+    "name": "card-game-ccg-icon-turn-progress",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-view-cost",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-view-cost.webp",
+  "width": 51,
+  "height": 54,
+  "pixelHash": "2ffd71cbbdbc498a8bc4d0532ac36c7fe381c3ec10446c221bc50d350e1f39e6",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1577,
+     900,
+     56,
+     56
+    ],
+    "motif": "ccg-icon-view-cost",
+    "name": "card-game-ccg-icon-view-cost",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-view-damage",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-view-damage.webp",
+  "width": 53,
+  "height": 49,
+  "pixelHash": "a85ad5e64f3bffcdfa0b6043c3e7a3302de3e73b76eb0b17a14b2863cfb1ea5b",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1635,
+     878,
+     56,
+     56
+    ],
+    "motif": "ccg-icon-view-damage",
+    "name": "card-game-ccg-icon-view-damage",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-ccg-icon-view-heal",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-ccg-icon-view-heal.webp",
+  "width": 55,
+  "height": 49,
+  "pixelHash": "42e120bb9865b16fe0d100e9a5dae538dd3aeb42358bb2a51c42fd5c7a37c6d3",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     1490,
+     839,
+     56,
+     56
+    ],
+    "motif": "ccg-icon-view-heal",
+    "name": "card-game-ccg-icon-view-heal",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-skillicon-effect",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-skillicon-effect.webp",
+  "width": 125,
+  "height": 98,
+  "pixelHash": "5e7bca74fa3254b0ff83e910232b4200a77ba15924829097d92b5dc3fce2c1d0",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     609,
+     921,
+     128,
+     135
+    ],
+    "motif": "skillicon-effect",
+    "name": "card-game-skillicon-effect",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-skillicon-heal",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-skillicon-heal.webp",
+  "width": 128,
+  "height": 128,
+  "pixelHash": "ad43f7c04a4ef80a1056ace41935a7edf9637994b93744a6499efc1c598e94e2",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     349,
+     927,
+     128,
+     135
+    ],
+    "motif": "skillicon-heal",
+    "name": "card-game-skillicon-heal",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-skillicon-shield",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-skillicon-shield.webp",
+  "width": 121,
+  "height": 93,
+  "pixelHash": "9ef1feeb58ecd98d694d58ae3c189b6d039912f5bae142ed3f0b2db13e9debf6",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     442,
+     1064,
+     128,
+     135
+    ],
+    "motif": "skillicon-shield",
+    "name": "card-game-skillicon-shield",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-skillicon-statbuff",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-skillicon-statbuff.webp",
+  "width": 128,
+  "height": 131,
+  "pixelHash": "d2398b5660856d7439d3a577dcb611e8d471b6d3d58f1e9e73d58fe21649d871",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     826,
+     932,
+     128,
+     135
+    ],
+    "motif": "skillicon-statbuff",
+    "name": "card-game-skillicon-statbuff",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-skillicon-statdebuff",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-skillicon-statdebuff.webp",
+  "width": 128,
+  "height": 125,
+  "pixelHash": "eaa2c6efbe49cd860f35c981d42e388d77c8c53c825af9c8eb60ad693feedbd6",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     479,
+     927,
+     128,
+     135
+    ],
+    "motif": "skillicon-statdebuff",
+    "name": "card-game-skillicon-statdebuff",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "card-game-skillicon-target",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/card-game-skillicon-target.webp",
+  "width": 115,
+  "height": 114,
+  "pixelHash": "d35237d5bc2130da730ef89b83e06d89cbc020466c239362802d81e71c4ca2a1",
+  "sources": [
+   {
+    "path": "uis/atlas/CardGame.png",
+    "rect": [
+     0,
+     735,
+     128,
+     135
+    ],
+    "motif": "skillicon-target",
+    "name": "card-game-skillicon-target",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-back-02",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-back-02.webp",
+  "width": 64,
+  "height": 64,
+  "pixelHash": "5d720f0ebc1f0822d3ee11cf24909a1f5cc2cee5fea51ad1c60554f4c0e442b0",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1777,
+     892,
+     64,
+     64
+    ],
+    "motif": "icon-back-02",
+    "name": "worldraid-854-icon-back-02",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-battle-clear",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-battle-clear.webp",
+  "width": 54,
+  "height": 43,
+  "pixelHash": "63add2c8e8148f88b8f920960af52baae0c5620554df10f38043af3850cb57ac",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1975,
+     1521,
+     54,
+     54
+    ],
+    "motif": "icon-battle-clear",
+    "name": "worldraid-854-icon-battle-clear",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-check",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-check.webp",
+  "width": 62,
+  "height": 64,
+  "pixelHash": "c5fcc693bc47a68de85199681b6363d2c3a9627285c3d91bb8eee8754f314573",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1843,
+     892,
+     64,
+     64
+    ],
+    "motif": "icon-check",
+    "name": "worldraid-854-icon-check",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-core-00",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-core-00.webp",
+  "width": 54,
+  "height": 74,
+  "pixelHash": "1689d9fee7558279746e11c3f6d5cec1a2387e8daac982464ee757f55675321f",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1790,
+     1791,
+     55,
+     75
+    ],
+    "motif": "icon-core-00",
+    "name": "worldraid-854-icon-core-00",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-core-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-core-01.webp",
+  "width": 104,
+  "height": 80,
+  "pixelHash": "96630d2de2d07b230de52b90868ec1cd6ef6dd026cfe2bdddaf8a704e5a437d4",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1426,
+     1246,
+     104,
+     80
+    ],
+    "motif": "icon-core-01",
+    "name": "worldraid-854-icon-core-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-diamond",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-diamond.webp",
+  "width": 62,
+  "height": 64,
+  "pixelHash": "e1139006b63a7c9d16f563be09db75c1882fd4db6b91ee71953ea4cfbea6726d",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1706,
+     649,
+     64,
+     64
+    ],
+    "motif": "icon-diamond",
+    "name": "worldraid-854-icon-diamond",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-dot-red",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-dot-red.webp",
+  "width": 28,
+  "height": 33,
+  "pixelHash": "365694f37419cb646e228942eac537cb25d47fa44d3c1f7c3a1dd93ead68afbc",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1814,
+     1322,
+     28,
+     33
+    ],
+    "motif": "icon-dot-red",
+    "name": "worldraid-854-icon-dot-red",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-dot-yellow-add",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-dot-yellow-add.webp",
+  "width": 60,
+  "height": 29,
+  "pixelHash": "898faf4380d765c5702af5d936739a8760c7a79ab7ab943a363ccefae3c05170",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1849,
+     1318,
+     60,
+     29
+    ],
+    "motif": "icon-dot-yellow-add",
+    "name": "worldraid-854-icon-dot-yellow-add",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-enemy",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-enemy.webp",
+  "width": 60,
+  "height": 59,
+  "pixelHash": "d59f7c8ecb73bcbfed5ba3022b3ed608c7e8e4e13ac9509f3a454ba090fa75c1",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1777,
+     958,
+     64,
+     64
+    ],
+    "motif": "icon-enemy",
+    "name": "worldraid-854-icon-enemy",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-fierce",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-fierce.webp",
+  "width": 42,
+  "height": 53,
+  "pixelHash": "45da6890ec704725903173d914eb267421857474446a108d8267bb0da51f520e",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1975,
+     1465,
+     54,
+     54
+    ],
+    "motif": "icon-fierce",
+    "name": "worldraid-854-icon-fierce",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-hide-ui",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-hide-ui.webp",
+  "width": 93,
+  "height": 82,
+  "pixelHash": "6b5717a6f146747290d71be9f8e84781dd0ead22d8110c861f434da6e2b0f563",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1087,
+     1135,
+     93,
+     82
+    ],
+    "motif": "icon-hide-ui",
+    "name": "worldraid-854-icon-hide-ui",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-home-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-home-01.webp",
+  "width": 54,
+  "height": 7,
+  "pixelHash": "5b3c48c3bb38f9facefc371b222124b73e67e02b7c87b7a2b8d2a627df75eea2",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1893,
+     551,
+     54,
+     7
+    ],
+    "motif": "icon-home-01",
+    "name": "worldraid-854-icon-home-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-max",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-max.webp",
+  "width": 56,
+  "height": 55,
+  "pixelHash": "1ba722d1fc05cd2bd423d32744a10e0f5e9939ef5151bf532f6154004c590072",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1838,
+     694,
+     64,
+     64
+    ],
+    "motif": "icon-max",
+    "name": "worldraid-854-icon-max",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-minus",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-minus.webp",
+  "width": 59,
+  "height": 48,
+  "pixelHash": "86f953ba5a11bc74b48ea6c654ea0828d6346f09d808423e10c9e1f2446bd0b4",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1893,
+     760,
+     64,
+     64
+    ],
+    "motif": "icon-minus",
+    "name": "worldraid-854-icon-minus",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-mock-battle",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-mock-battle.webp",
+  "width": 50,
+  "height": 59,
+  "pixelHash": "8a0d968ec82a505964aceef913425f64006c4f5938d8680274327d6477e147ee",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1909,
+     958,
+     64,
+     64
+    ],
+    "motif": "icon-mock-battle",
+    "name": "worldraid-854-icon-mock-battle",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-party",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-party.webp",
+  "width": 60,
+  "height": 58,
+  "pixelHash": "1af81e92d445a14540a8d56ea2bcd9dfc070934cc123f000c31aa8b9de600a81",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1772,
+     704,
+     64,
+     64
+    ],
+    "motif": "icon-party",
+    "name": "worldraid-854-icon-party",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-plus",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-plus.webp",
+  "width": 52,
+  "height": 52,
+  "pixelHash": "024acb9f2aa346a9d45fc71f7b70ad19ed527e5fd5bfceaf53ce5189f9eaafce",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1802,
+     1523,
+     52,
+     52
+    ],
+    "motif": "icon-plus",
+    "name": "worldraid-854-icon-plus",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-plus2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-plus2.webp",
+  "width": 58,
+  "height": 55,
+  "pixelHash": "1af59c6b4d672ac8195b828df0f5db50337cfe45a9bb1c497ab124d534fd00d1",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1772,
+     638,
+     64,
+     64
+    ],
+    "motif": "icon-plus2",
+    "name": "worldraid-854-icon-plus2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-popup-exit",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-popup-exit.webp",
+  "width": 88,
+  "height": 88,
+  "pixelHash": "517140c5b27d1c5cbeed13a875555006205af28aeac60d7a5af8e0f9cbd74430",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1526,
+     1156,
+     88,
+     88
+    ],
+    "motif": "icon-popup-exit",
+    "name": "worldraid-854-icon-popup-exit",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-setting-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-setting-01.webp",
+  "width": 75,
+  "height": 23,
+  "pixelHash": "1fe8d0806c6381fb745342b3940569aeeef2fa51a426f283a82f3a21b2593f1f",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1655,
+     1014,
+     75,
+     23
+    ],
+    "motif": "icon-setting-01",
+    "name": "worldraid-854-icon-setting-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-show-ui",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-show-ui.webp",
+  "width": 102,
+  "height": 75,
+  "pixelHash": "4c98dcddede4f7b10f56b64ab7b9ba0b37e4f1f51e3747a4bc93ba857747d52b",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1532,
+     1251,
+     102,
+     75
+    ],
+    "motif": "icon-show-ui",
+    "name": "worldraid-854-icon-show-ui",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-ticket",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-ticket.webp",
+  "width": 65,
+  "height": 57,
+  "pixelHash": "faa88c4c64024ab7945adf70ccf5311f3ae47aa2b90be4c46fa300be3dc1ed5e",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1474,
+     803,
+     72,
+     72
+    ],
+    "motif": "icon-ticket",
+    "name": "worldraid-854-icon-ticket",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-upgrade-active",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-upgrade-active.webp",
+  "width": 47,
+  "height": 48,
+  "pixelHash": "b15ef9bd4347fabb2dc5ef179bf329f26fadad47cde1349faa6eef7c5e0ed19b",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1683,
+     803,
+     56,
+     56
+    ],
+    "motif": "icon-upgrade-active",
+    "name": "worldraid-854-icon-upgrade-active",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "worldraid-854-icon-upgrade-passive",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/worldraid-854-icon-upgrade-passive.webp",
+  "width": 43,
+  "height": 50,
+  "pixelHash": "433c70b8ef3e1b824bb306cf306fe9597b241ebae0f6ac641341715f8b204f01",
+  "sources": [
+   {
+    "path": "uis/atlas/Worldraid_854.png",
+    "rect": [
+     1588,
+     1496,
+     56,
+     56
+    ],
+    "motif": "icon-upgrade-passive",
+    "name": "worldraid-854-icon-upgrade-passive",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-atk",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-atk.webp",
+  "width": 32,
+  "height": 34,
+  "pixelHash": "5d8a7d238afea20119ddbca68a82ec97e470751bfdc4426a08f7a7d5db58f0f6",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     810,
+     633,
+     32,
+     34
+    ],
+    "motif": "icon-atk",
+    "name": "janken-icon-atk",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-damage",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-damage.webp",
+  "width": 41,
+  "height": 40,
+  "pixelHash": "e1baaec855d83aa862a4ec468a17409a768601b42c99d6cdcb4c18efa643376f",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     1076,
+     581,
+     41,
+     40
+    ],
+    "motif": "icon-damage",
+    "name": "janken-icon-damage",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-info",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-info.webp",
+  "width": 51,
+  "height": 55,
+  "pixelHash": "f350e5df7275c0fba3e1c6919c5a054e5abfda5c3e0ad73d03b491ded0789db8",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     1464,
+     1243,
+     51,
+     55
+    ],
+    "motif": "icon-info",
+    "name": "janken-icon-info",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-pause",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-pause.webp",
+  "width": 36,
+  "height": 48,
+  "pixelHash": "c7a519e7e93dfd84e19a35da49e5193ce0d34dca42076a58baa9d9e266557c85",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     721,
+     1430,
+     36,
+     48
+    ],
+    "motif": "icon-pause",
+    "name": "janken-icon-pause",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-speed-01",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-speed-01.webp",
+  "width": 30,
+  "height": 41,
+  "pixelHash": "6f5feada414945a0b238d831d27a06fa297a49543a6367600694089a2f366775",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     1000,
+     320,
+     30,
+     41
+    ],
+    "motif": "icon-speed-01",
+    "name": "janken-icon-speed-01",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-student",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-student.webp",
+  "width": 42,
+  "height": 49,
+  "pixelHash": "7e783c67ca154be97e9172c578be532ef4709b4f3b8a426356dc75799a4daeda",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     1516,
+     1249,
+     42,
+     49
+    ],
+    "motif": "icon-student",
+    "name": "janken-icon-student",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-total-damage",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-total-damage.webp",
+  "width": 49,
+  "height": 43,
+  "pixelHash": "f15af20bbec16ab81e0799d79699ad3b36399fc78271a66966c5dc28f7a88371",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     456,
+     1199,
+     49,
+     43
+    ],
+    "motif": "icon-total-damage",
+    "name": "janken-icon-total-damage",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "janken-icon-turn",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/janken-icon-turn.webp",
+  "width": 36,
+  "height": 48,
+  "pixelHash": "fa212fa100b9f9e834e1e01625958a85a2269e5a05dbc85e5b0d0b4f23d4617e",
+  "sources": [
+   {
+    "path": "uis/atlas/Janken.png",
+    "rect": [
+     850,
+     404,
+     36,
+     48
+    ],
+    "motif": "icon-turn",
+    "name": "janken-icon-turn",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "conquest-icon-box",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/conquest-icon-box.webp",
+  "width": 66,
+  "height": 55,
+  "pixelHash": "2a7a3d410b16e2c39bf9377cbce706f8d96e2db2fbac8d5aeb2c07de7a202bee",
+  "sources": [
+   {
+    "path": "uis/atlas/Conquest.png",
+    "rect": [
+     385,
+     104,
+     66,
+     55
+    ],
+    "motif": "icon-box",
+    "name": "conquest-icon-box",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "conquest-icon-star",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/conquest-icon-star.webp",
+  "width": 42,
+  "height": 42,
+  "pixelHash": "104f0d1b2cc496b0397a274b28787a829ae9482b0ffb3c1c28aefaea870efe59",
+  "sources": [
+   {
+    "path": "uis/atlas/Conquest.png",
+    "rect": [
+     0,
+     108,
+     42,
+     42
+    ],
+    "motif": "icon-star",
+    "name": "conquest-icon-star",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "conquest-icon-team1",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/conquest-icon-team1.webp",
+  "width": 20,
+  "height": 34,
+  "pixelHash": "be5ecb4606ef9712dc68dfc4eb9c4bf240afa75d1ad2d89c94d0a16eacab0f35",
+  "sources": [
+   {
+    "path": "uis/atlas/Conquest.png",
+    "rect": [
+     316,
+     261,
+     26,
+     36
+    ],
+    "motif": "icon-team1",
+    "name": "conquest-icon-team1",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "conquest-icon-team2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/conquest-icon-team2.webp",
+  "width": 25,
+  "height": 32,
+  "pixelHash": "de45da842b3c18147a959c8c2f8020d47f22dfd28bf95a61bc5ba9bd34153532",
+  "sources": [
+   {
+    "path": "uis/atlas/Conquest.png",
+    "rect": [
+     462,
+     4,
+     26,
+     36
+    ],
+    "motif": "icon-team2",
+    "name": "conquest-icon-team2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "conquest-icon-team3",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/conquest-icon-team3.webp",
+  "width": 25,
+  "height": 32,
+  "pixelHash": "9df3de98588918ad506e26756c2629f04b2a895576c19eb78d4d167601e40ffc",
+  "sources": [
+   {
+    "path": "uis/atlas/Conquest.png",
+    "rect": [
+     476,
+     332,
+     26,
+     36
+    ],
+    "motif": "icon-team3",
+    "name": "conquest-icon-team3",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "conquest-navi-gauge-icon",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/conquest-navi-gauge-icon.webp",
+  "width": 73,
+  "height": 60,
+  "pixelHash": "948bb51d38e54e760f1e61cf0a3e8c8769920560499c4752ff37f1205dcc715f",
+  "sources": [
+   {
+    "path": "uis/atlas/Conquest.png",
+    "rect": [
+     0,
+     215,
+     85,
+     82
+    ],
+    "motif": "navi-gauge-icon",
+    "name": "conquest-navi-gauge-icon",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "conquest-navi-gauge-icon-disable",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/conquest-navi-gauge-icon-disable.webp",
+  "width": 85,
+  "height": 73,
+  "pixelHash": "8f1eced5bc58f17d39fbb479dd4264fae83ab860e80ba640804243de7b5dea2b",
+  "sources": [
+   {
+    "path": "uis/atlas/Conquest.png",
+    "rect": [
+     87,
+     215,
+     85,
+     82
+    ],
+    "motif": "navi-gauge-icon-disable",
+    "name": "conquest-navi-gauge-icon-disable",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "tank-racing-btn-shoot-icon",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/tank-racing-btn-shoot-icon.webp",
+  "width": 137,
+  "height": 138,
+  "pixelHash": "7e5f0c381c43c27651e02a5e4516977787f5c6fc7c8af75d2b9f997edd044610",
+  "sources": [
+   {
+    "path": "uis/atlas/TankRacing.png",
+    "rect": [
+     1489,
+     807,
+     137,
+     138
+    ],
+    "motif": "btn-shoot-icon",
+    "name": "tank-racing-btn-shoot-icon",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "tank-racing-icon-fuel",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/tank-racing-icon-fuel.webp",
+  "width": 64,
+  "height": 72,
+  "pixelHash": "f77b88a09d77e888fcc7990ba0ea83d6e5a8ffca8b544f007ac3411dc1474a2e",
+  "sources": [
+   {
+    "path": "uis/atlas/TankRacing.png",
+    "rect": [
+     581,
+     649,
+     64,
+     72
+    ],
+    "motif": "icon-fuel",
+    "name": "tank-racing-icon-fuel",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "tank-racing-icon-gehenna",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/tank-racing-icon-gehenna.webp",
+  "width": 53,
+  "height": 48,
+  "pixelHash": "d38ec8ca414ae62c6d76940fbbf431e4ee2c6d07d0338609353d4f24cc424ea6",
+  "sources": [
+   {
+    "path": "uis/atlas/TankRacing.png",
+    "rect": [
+     1220,
+     734,
+     53,
+     49
+    ],
+    "motif": "icon-gehenna",
+    "name": "tank-racing-icon-gehenna",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "tank-racing-icon-trinity",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/tank-racing-icon-trinity.webp",
+  "width": 46,
+  "height": 44,
+  "pixelHash": "42473f65589bcf47b54a93322b0ac7c57ebc8d33eb2c37ecd68fb72597775e13",
+  "sources": [
+   {
+    "path": "uis/atlas/TankRacing.png",
+    "rect": [
+     962,
+     751,
+     46,
+     44
+    ],
+    "motif": "icon-trinity",
+    "name": "tank-racing-icon-trinity",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "tank-racing-icon-upgrade-info-2",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/tank-racing-icon-upgrade-info-2.webp",
+  "width": 186,
+  "height": 158,
+  "pixelHash": "690ec071df5e0f51c45d2ce5958e97c87883be0f733f09a2b9cfe21f0cfcf9a3",
+  "sources": [
+   {
+    "path": "uis/atlas/TankRacing.png",
+    "rect": [
+     1384,
+     1619,
+     186,
+     158
+    ],
+    "motif": "icon-upgrade-info-2",
+    "name": "tank-racing-icon-upgrade-info-2",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "tank-racing-location-icon",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/tank-racing-location-icon.webp",
+  "width": 95,
+  "height": 31,
+  "pixelHash": "b248f4d1d178392a996163337855efa375f08e1300a54ccebc9095ac3868a3df",
+  "sources": [
+   {
+    "path": "uis/atlas/TankRacing.png",
+    "rect": [
+     1288,
+     816,
+     95,
+     31
+    ],
+    "motif": "location-icon",
+    "name": "tank-racing-location-icon",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "road-puzzle-roadpuzzle-icon-tile-curve-big",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/road-puzzle-roadpuzzle-icon-tile-curve-big.webp",
+  "width": 166,
+  "height": 178,
+  "pixelHash": "29980e8c32c0a600892141e514f40ff3e9660236ab6ddabca210bb164bdc54c2",
+  "sources": [
+   {
+    "path": "uis/atlas/RoadPuzzle.png",
+    "rect": [
+     1807,
+     666,
+     166,
+     178
+    ],
+    "motif": "roadpuzzle-icon-tile-curve-big",
+    "name": "road-puzzle-roadpuzzle-icon-tile-curve-big",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "road-puzzle-roadpuzzle-icon-tile-curve-small",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/road-puzzle-roadpuzzle-icon-tile-curve-small.webp",
+  "width": 166,
+  "height": 178,
+  "pixelHash": "b809d17e78cfd48a27cdea612e704153bb4a799a76981c153abb3cf512367d07",
+  "sources": [
+   {
+    "path": "uis/atlas/RoadPuzzle.png",
+    "rect": [
+     1807,
+     846,
+     166,
+     178
+    ],
+    "motif": "roadpuzzle-icon-tile-curve-small",
+    "name": "road-puzzle-roadpuzzle-icon-tile-curve-small",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "road-puzzle-roadpuzzle-icon-tile-straight",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/road-puzzle-roadpuzzle-icon-tile-straight.webp",
+  "width": 166,
+  "height": 182,
+  "pixelHash": "ee7789c83189e79f1c4e243cb7a161b34bd1597db0d11d83b5166bf213cfd405",
+  "sources": [
+   {
+    "path": "uis/atlas/RoadPuzzle.png",
+    "rect": [
+     1639,
+     842,
+     166,
+     182
+    ],
+    "motif": "roadpuzzle-icon-tile-straight",
+    "name": "road-puzzle-roadpuzzle-icon-tile-straight",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "special-operation-ingame-icon-arrow",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/special-operation-ingame-icon-arrow.webp",
+  "width": 40,
+  "height": 31,
+  "pixelHash": "5cd4181fdd8a99145aed3549703075184e0747f6feaa61cb27dba835a35ecb28",
+  "sources": [
+   {
+    "path": "uis/atlas/SpecialOperation.png",
+    "rect": [
+     2004,
+     813,
+     40,
+     31
+    ],
+    "motif": "ingame-icon-arrow",
+    "name": "special-operation-ingame-icon-arrow",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "special-operation-ingame-icon-carrier",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/special-operation-ingame-icon-carrier.webp",
+  "width": 49,
+  "height": 54,
+  "pixelHash": "5b1524ce9e498d5d22d9dc5fa4d1f392a95c60d7ab7db7fbad214b9a2d51c132",
+  "sources": [
+   {
+    "path": "uis/atlas/SpecialOperation.png",
+    "rect": [
+     1890,
+     786,
+     49,
+     54
+    ],
+    "motif": "ingame-icon-carrier",
+    "name": "special-operation-ingame-icon-carrier",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "tbg-card-ability-select-line-icon-1",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/tbg-card-ability-select-line-icon-1.webp",
+  "width": 66,
+  "height": 65,
+  "pixelHash": "e8d16132ea9bd3797c6770e94dd5bfb4ac52b5825dcf222adc4bff292a76bce3",
+  "sources": [
+   {
+    "path": "uis/atlas/TBG.png",
+    "rect": [
+     1861,
+     709,
+     66,
+     65
+    ],
+    "motif": "card-ability-select-line-icon-1",
+    "name": "tbg-card-ability-select-line-icon-1",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "sns-icon-arrow",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/sns-icon-arrow.webp",
+  "width": 52,
+  "height": 246,
+  "pixelHash": "67ce00e3a4ef9424825f3f057aad807d84860b056197d3aaa0e7721a40606eb0",
+  "sources": [
+   {
+    "path": "uis/atlas/SNS.png",
+    "rect": [
+     1990,
+     649,
+     52,
+     246
+    ],
+    "motif": "icon-arrow",
+    "name": "sns-icon-arrow",
+    "group": "UI glyphs"
+   }
+  ]
+ },
+ {
+  "id": "sns-icon-none",
+  "group": "UI glyphs",
+  "file": "icons/ui-glyphs/sns-icon-none.webp",
+  "width": 236,
+  "height": 36,
+  "pixelHash": "ac252a4ef41329bee08dccf719ea2322be3a3c6c765ef35ffbd966666d3222d2",
+  "sources": [
+   {
+    "path": "uis/atlas/SNS.png",
+    "rect": [
+     0,
+     31,
+     236,
+     36
+    ],
+    "motif": "icon-none",
+    "name": "sns-icon-none",
+    "group": "UI glyphs"
+   }
+  ]
  }
 ]
