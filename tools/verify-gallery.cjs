@@ -58,10 +58,18 @@ const {pathToFileURL} = require('node:url');
       assert.equal(await file.locator('svg').count(), 1);
       await file.close();
     } else {
+    assert.match(await page.locator('#snippet').inputValue(), /cdn\.jsdelivr\.net\/gh\/Millennium-Robotics-Lab\/blueicons@main\//);
+    const pngSave = page.waitForEvent('download');
+    await page.locator('#download-png').click();
+    assert.equal((await pngSave).suggestedFilename(), 'common-quick-formation.png');
     const save = page.waitForEvent('download');
     await page.locator('#vector').click();
     assert.equal((await save).suggestedFilename(),'quick-formation.svg');
     }
+    await page.locator('#cdn-menu > summary').click();
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('#cdn-menu').evaluate(d => d.open), false);
+    assert.equal(await page.locator('#details').evaluate(d => d.open), true);
     await page.keyboard.press('Escape');
     await page.locator('#query').fill('zzzzmissing');
     assert.equal(await page.locator('.card').count(),0);

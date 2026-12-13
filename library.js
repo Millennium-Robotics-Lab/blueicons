@@ -118,11 +118,102 @@ function appendBatch() {
   grid.append(batch);
   if (grid.childElementCount < matches.length) moreResults.observe(grid.lastElementChild);
 }
+const cdnBase = 'https://cdn.jsdelivr.net/gh/Millennium-Robotics-Lab/blueicons@main/';
+const pagesBase = 'https://millennium-robotics-lab.github.io/blueicons/';
+const isLocal = location.protocol === 'file:';
+const menus = [...dialog.querySelectorAll('.menu')];
+const flashTimers = new WeakMap();
+let activeIcon = null;
+
+function closeMenus(except) {
+  for (const menu of menus) {
+    if (menu !== except) menu.open = false;
+  }
+}
+function closeMenu(menu) {
+  menu.open = false;
+  menu.firstElementChild.focus();
+}
+function flash(button, message, restore, icon = activeIcon) {
+  if (activeIcon !== icon) return;
+  clearTimeout(flashTimers.get(button));
+  button.textContent = message;
+  flashTimers.set(button, setTimeout(() => { button.textContent = restore; }, 1600));
+}
+async function copyText(text, button, restore, icon = activeIcon) {
+  try {
+    await navigator.clipboard.writeText(text);
+    flash(button, 'Copied', restore, icon);
+  } catch {
+    if (button === byId('copy')) {
+      const input = byId('snippet');
+      input.focus();
+      input.select();
+      flash(button, 'Press Ctrl+C or ⌘C', restore, icon);
+      return;
+    }
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.style.cssText = 'position:fixed;opacity:0;pointer-events:none';
+    dialog.append(area);
+    area.select();
+    const ok = document.execCommand('copy');
+    area.remove();
+    button.focus();
+    flash(button, ok ? 'Copied' : 'Failed', restore, icon);
+  }
+}
+async function copyAsyncText(textPromise, button, restore, icon) {
+  try {
+    if (typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
+      await navigator.clipboard.write([
+        new ClipboardItem({'text/plain': textPromise.then(t => new Blob([t], {type: 'text/plain'}))})
+      ]);
+      flash(button, 'Copied', restore, icon);
+      return;
+    }
+    await copyText(await textPromise, button, restore, icon);
+  } catch {
+    try {
+      await copyText(await textPromise, button, restore, icon);
+    } catch {
+      flash(button, 'Failed', restore, icon);
+    }
+  }
+}
+async function fetchOk(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(response.status);
+  return response;
+}
+async function imageToPngBlob(img) {
+  await img.decode();
+  const canvas = document.createElement('canvas');
+  canvas.width = img.naturalWidth;
+  canvas.height = img.naturalHeight;
+  canvas.getContext('2d').drawImage(img, 0, 0);
+  return new Promise((resolve, reject) =>
+    canvas.toBlob(blob => blob ? resolve(blob) : reject(new Error('PNG export failed')), 'image/png')
+  );
+}
+function blobToDataUrl(blob) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = () => reject(reader.error);
+    reader.readAsDataURL(blob);
+  });
+}
+
 function show(icon) {
+  activeIcon = icon;
+  closeMenus();
   const sample = byId('sample');
   const isSheet = !icon.size;
-  const assetUrl = location.protocol === 'file:' ? icon.file : new URL(icon.file, location.href).href;
+  const assetUrl = isLocal ? icon.file : cdnBase + icon.file;
   byId('copy').textContent = 'Copy HTML';
+  byId('cdn-menu').firstElementChild.textContent = 'Copy CDN';
+  byId('copy-menu').firstElementChild.textContent = 'Copy';
   byId('sheet-tools').hidden = !isSheet;
   const fields = ['cx', 'cy', 'cw', 'ch'].map(byId);
   function crop() {
@@ -131,10 +222,10 @@ function show(icon) {
       x + w <= sample.naturalWidth && y + h <= sample.naturalHeight;
     const preview = byId('crop-preview').firstElementChild;
     preview.hidden = !valid;
-    const style = valid ? 'display:inline-block;width:' + w + 'px;height:' + h +
-      'px;background:url(' + assetUrl + ') -' + x + 'px -' + y + 'px no-repeat' : '';
-    preview.style.cssText = style;
-    byId('snippet').value = valid ? '<span aria-hidden="true" style="' + style + '"></span>' :
+    const cropCss = url => 'display:inline-block;width:' + w + 'px;height:' + h +
+      'px;background:url(' + url + ') -' + x + 'px -' + y + 'px no-repeat';
+    preview.style.cssText = valid ? cropCss(icon.file) : '';
+    byId('snippet').value = valid ? '<span aria-hidden="true" style="' + cropCss(assetUrl) + '"></span>' :
       'Enter a rectangle inside the sheet.';
   }
   fields.forEach((field, i) => { field.oninput = crop; field.value = i < 2 ? 0 : 64; });
@@ -159,14 +250,25 @@ function show(icon) {
     origin.startsWith('Schale DB / ') ? 'Schale DB item name' : 'Source filename';
   byId('meta').textContent = [...icon.groups, ...(icon.size ? [icon.size.join(' × ') + ' px'] : []), labelSource].join(' · ');
   byId('snippet').value = '<img src="' + assetUrl + '" width="24" alt="">';
+  const hasCssClass = !isSheet && icon.groups.includes('UI glyphs');
+  byId('copy-css').hidden = !hasCssClass;
+  byId('copy-image').hidden = isLocal;
+  byId('copy-data-url').hidden = isLocal;
+  byId('copy-svg').hidden = isLocal || !icon.vector;
+  byId('copy-menu').hidden = isLocal && !hasCssClass;
   byId('download').href = icon.file;
-  for (const [id, format] of [['download', 'image'], ['vector', 'SVG']]) {
+  byId('download-png').hidden = isLocal || isSheet;
+  const webpLabel = isSheet ? 'PNG' : 'WebP';
+  for (const [id, format] of [['download', webpLabel], ['vector', 'SVG']]) {
     const link = byId(id);
-    if (location.protocol === 'file:') {
+    if (isLocal) {
       link.removeAttribute('download');
       link.target = '_blank';
       link.rel = 'noopener';
       link.textContent = 'Open ' + format;
+    } else {
+      link.setAttribute('download', '');
+      link.textContent = 'Save ' + format;
     }
   }
   byId('vector').hidden = !icon.vector;
@@ -179,6 +281,82 @@ function show(icon) {
   }));
   dialog.showModal();
 }
+for (const menu of menus) {
+  menu.addEventListener('toggle', () => { if (menu.open) closeMenus(menu); });
+}
+dialog.addEventListener('click', event => {
+  const menu = event.target.closest('.menu');
+  if (!menu) closeMenus();
+  else if (event.target.closest('summary')) closeMenus(menu);
+});
+dialog.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  const open = menus.find(menu => menu.open);
+  if (open) {
+    event.preventDefault();
+    closeMenu(open);
+  }
+});
+dialog.addEventListener('close', () => closeMenus());
+byId('copy-jsdelivr').onclick = () => {
+  const icon = activeIcon;
+  closeMenu(byId('cdn-menu'));
+  if (icon) copyText(cdnBase + icon.file, byId('cdn-menu').firstElementChild, 'Copy CDN', icon);
+};
+byId('copy-pages').onclick = () => {
+  const icon = activeIcon;
+  closeMenu(byId('cdn-menu'));
+  if (icon) copyText(pagesBase + icon.file, byId('cdn-menu').firstElementChild, 'Copy CDN', icon);
+};
+byId('copy-css').onclick = () => {
+  const icon = activeIcon;
+  closeMenu(byId('copy-menu'));
+  if (icon) copyText('<span class="ba-icon ba-' + icon.id + '" aria-hidden="true"></span>', byId('copy-menu').firstElementChild, 'Copy', icon);
+};
+byId('copy-image').onclick = async () => {
+  const icon = activeIcon;
+  const trigger = byId('copy-menu').firstElementChild;
+  closeMenu(byId('copy-menu'));
+  if (!icon) return;
+  try {
+    await navigator.clipboard.write([new ClipboardItem({'image/png': imageToPngBlob(byId('sample'))})]);
+    flash(trigger, 'Copied', 'Copy', icon);
+  } catch {
+    flash(trigger, 'Unsupported', 'Copy', icon);
+  }
+};
+byId('copy-data-url').onclick = () => {
+  const icon = activeIcon;
+  const trigger = byId('copy-menu').firstElementChild;
+  closeMenu(byId('copy-menu'));
+  if (!icon) return;
+  const promise = fetchOk(icon.file).then(r => r.blob()).then(blobToDataUrl);
+  copyAsyncText(promise, trigger, 'Copy', icon);
+};
+byId('copy-svg').onclick = () => {
+  const icon = activeIcon;
+  const trigger = byId('copy-menu').firstElementChild;
+  closeMenu(byId('copy-menu'));
+  if (!icon?.vector) return;
+  const promise = fetchOk(icon.vector).then(r => r.text());
+  copyAsyncText(promise, trigger, 'Copy', icon);
+};
+byId('download-png').onclick = async () => {
+  const icon = activeIcon;
+  const button = byId('download-png');
+  if (!icon) return;
+  try {
+    const blob = await imageToPngBlob(byId('sample'));
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = icon.file.split('/').pop().replace(/\.[^.]+$/, '') + '.png';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  } catch {
+    flash(button, 'Failed', 'Save PNG', icon);
+  }
+};
 byId('scale').oninput = event => document.body.style.setProperty('--size', event.target.value + 'px');
 document.addEventListener('keydown', event => {
   if (!dialog.open && event.key === '/' && !event.ctrlKey && !event.metaKey &&
@@ -187,17 +365,7 @@ document.addEventListener('keydown', event => {
     query.focus();
   }
 });
-byId('copy').onclick = async () => {
-  const input = byId('snippet');
-  try {
-    await navigator.clipboard.writeText(input.value);
-    byId('copy').textContent = 'Copied';
-  } catch {
-    input.focus();
-    input.select();
-    byId('copy').textContent = 'Press Ctrl+C or ⌘C';
-  }
-};
+byId('copy').onclick = () => copyText(byId('snippet').value, byId('copy'), 'Copy HTML');
 query.oninput = collection.onchange = filter;
 byId('filters').onsubmit = event => event.preventDefault();
 byId('light').onchange = event => document.body.classList.toggle('light', event.target.checked);
